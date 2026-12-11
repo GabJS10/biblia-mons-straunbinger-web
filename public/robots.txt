@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /mis-resaltados/
+Disallow: /api/
+
+Sitemap: https://bibliamonstraubinger.com/sitemap-index.xml
