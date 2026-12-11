@@ -5,9 +5,12 @@ import AuthWidget from '../components/AuthWidget.astro';
 
 interface Props {
   title?: string;
+  description?: string;
 }
 
-const { title = 'Biblia Straubinger' } = Astro.props;
+const base = 'La Santa Biblia traducida y comentada por Mons. Juan Straubinger: texto completo con sus notas, en línea.';
+const { title = 'Biblia Straubinger', description = Astro.props.title ? `${Astro.props.title}. ${base}` : base } = Astro.props;
+const canonical = new URL(Astro.url.pathname, Astro.site);
 ---
 
 <!doctype html>
@@ -18,6 +21,8 @@ const { title = 'Biblia Straubinger' } = Astro.props;
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="generator" content={Astro.generator} />
     <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
     {/* Aplica el tema guardado ANTES del primer render para evitar el flash of
         wrong theme. `is:inline` deja el script tal cual en el <head> y bloquea
         el pintado hasta ejecutarse. */}
