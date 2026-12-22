@@ -6,10 +6,10 @@
  * El sitio sigue siendo 100% estático: `getStaticPaths` materializa estas
  * rutas como archivos JSON en `dist/` durante el build, no como API dinámica.
  *
- * Lo consume la tarjeta compartible ("Mis resaltados") para obtener el texto
- * real de cualquier libro/capítulo sin cargar toda la Biblia en esa página.
- * Por eso el payload es minimal: SOLO `{ verses: [{ number, text }] }` (sin
- * notas ni metadata), lo único que necesita la cita de la tarjeta.
+ * Lo consumen la tarjeta compartible ("Mis resaltados") y la liturgia del día
+ * (`/liturgia/`) para obtener el texto real de cualquier capítulo sin cargar
+ * toda la Biblia. Payload: `{ verses: [{ number, text, notes? }] }`; `notes`
+ * trae los comentarios de Straubinger y solo aparece si el versículo los tiene.
  */
 import type { APIRoute, GetStaticPaths } from 'astro';
 import { getCollection } from 'astro:content';
@@ -23,14 +23,19 @@ export const getStaticPaths: GetStaticPaths = async () => {
       // `highlights.chapter`, así que el cliente puede pedir la URL directa.
       params: { slug: entry.id, chapter: chapter.label ?? String(chapter.chapter) },
       props: {
-        verses: chapter.verses.map((v) => ({ number: v.number, text: v.text })),
+        verses: chapter.verses.map((v) => {
+          const notes = v.footnoteRefs
+            .map((id) => entry.data.footnotes[String(id)])
+            .filter((note) => note !== undefined);
+          return { number: v.number, text: v.text, ...(notes.length > 0 && { notes }) };
+        }),
       },
     })),
   );
 };
 
 export const GET: APIRoute = ({ props }) => {
-  const { verses } = props as { verses: { number: number; text: string }[] };
+  const { verses } = props as { verses: { number: number; text: string; notes?: string[] }[] };
   return new Response(JSON.stringify({ verses }), {
     headers: { 'Content-Type': 'application/json' },
   });
