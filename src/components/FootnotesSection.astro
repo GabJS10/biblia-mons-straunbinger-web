@@ -6,6 +6,8 @@
  * referenciada (por un verso o una sección); no lista todo el diccionario
  * `footnotes` del libro. Las notas llegan ya ordenadas por primera aparición y
  * con su número local resuelto (ver `buildChapterFlow`).
+ *
+ * Con JavaScript queda oculta: `NotePanel` toma de aquí el texto de cada nota.
  */
 import type { ReferencedNote } from '../lib/chapterFlow';
 
@@ -45,6 +47,10 @@ const toSup = (n: number) =>
 }
 
 <style>
+  :global(html.js) .footnotes {
+    display: none;
+  }
+
   .footnotes {
     margin-top: 3.5rem;
     padding-top: 1.75rem;

@@ -59,7 +59,7 @@ const rest = trimmed.slice(1);
   .verse-num {
     font-family: var(--font-sans);
     font-weight: 600;
-    font-size: 0.7em;
+    font-size: 0.58em;
     color: var(--accent);
     margin-right: 0.15em;
     vertical-align: super;
@@ -80,18 +80,15 @@ const rest = trimmed.slice(1);
     /* El texto se trata como prosa continua. */
   }
 
-  /* Letra capitular (versal) del primer versículo del capítulo. Sin ornamento:
-     solo tamaño y color —el `float` la saca del flujo para que el texto envuelva
-     ~2-3 líneas a su derecha—. Los valores (font-size / line-height / margin)
-     están ajustados al ritmo de EB Garamond (cuerpo 1.25rem, line-height 1.8);
-     si se cambia ese ritmo, reajustar aquí. */
+  /* Letra capitular del primer versículo: ocupa dos líneas del cuerpo, así que
+     escala con él (em) para no descuadrarse con A- / A+. */
   .dropcap {
     float: left;
     font-family: var(--font-display);
     font-weight: 600;
-    font-size: 4rem;
-    line-height: 0.8;
+    font-size: 3.1em;
+    line-height: 0.87;
     color: var(--accent);
-    margin: 0.1rem 0.12em 0 0;
+    margin: 0.04em 0.1em 0 0;
   }
 </style>

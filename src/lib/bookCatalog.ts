@@ -26,7 +26,15 @@ export interface BookItem {
  * Devuelve el catálogo completo en orden canónico. Si un slug de `bookOrder` no
  * tiene su JSON en la colección `books`, es un bug y se rompe el build.
  */
-export async function getBookCatalog(): Promise<BookItem[]> {
+export function getBookCatalog(): Promise<BookItem[]> {
+  // Lo piden todas las páginas y leer los 73 libros es lo caro del build. En
+  // desarrollo no se guarda, para ver los cambios de contenido.
+  if (!import.meta.env.PROD) return readCatalog();
+  return (cached ??= readCatalog());
+}
+let cached: Promise<BookItem[]> | undefined;
+
+async function readCatalog(): Promise<BookItem[]> {
   const booksCol = await getCollection('books');
   const intros = await getCollection('intros');
 

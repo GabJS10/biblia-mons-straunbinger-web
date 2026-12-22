@@ -25,9 +25,7 @@
   /* Escala del cuerpo de lectura (versículos, notas, prosa de intro/prólogo).
      La controla el usuario con FontSizeControl (A- / A+); persiste por
      dispositivo en localStorage['fontScale'] y se aplica antes del primer
-     render vía el script is:inline de Layout.astro. Por defecto 1 (sin escalar).
-     NO afecta la letra capitular (versal), que se mantiene fija por ser
-     decorativa. */
+     render vía el script is:inline de Layout.astro. Por defecto 1 (sin escalar). */
   --verse-font-scale: 1;
 }
 
@@ -54,6 +52,13 @@ body {
   transition: background-color 0.2s ease, color 0.2s ease;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
+}
+
+/* Hueco de la barra de navegación inferior (ver SiteNav). */
+@media (max-width: 47.99rem) {
+  body {
+    padding-bottom: calc(4rem + env(safe-area-inset-bottom));
+  }
 }
 
 a {

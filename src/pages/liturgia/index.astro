@@ -45,20 +45,8 @@ const names = Object.fromEntries((await getBookCatalog()).map((b) => [b.slug, b.
 
 <script>
   import { MAX_DAYS, addDays, inRange, parseCitation, parseISO, selectVerses, toISO } from '../../lib/liturgia';
+  import { READINGS, getCitation, getDayTitle, getVerses, type Verse } from '../../lib/lecturas';
 
-  interface Verse {
-    number: number;
-    text: string;
-    notes?: string[];
-  }
-
-  const FEED = 'https://feed.evangelizo.org/v2/reader.php';
-  const READINGS = [
-    ['FR', 'Primera lectura'],
-    ['PS', 'Salmo'],
-    ['SR', 'Segunda lectura'],
-    ['GSP', 'Evangelio'],
-  ] as const;
 
   const root = document.querySelector<HTMLElement>('[data-liturgia]')!;
   const find = <T extends HTMLElement>(name: string) => root.querySelector<T>(`[data-${name}]`)!;
@@ -76,52 +64,10 @@ const names = Object.fromEntries((await getBookCatalog()).map((b) => [b.slug, b.
   }
   const toSup = (n: number) => String(n).replace(/\d/g, (d) => '⁰¹²³⁴⁵⁶⁷⁸⁹'[Number(d)]);
 
-  /** `isValid` decide qué se acepta y se guarda: la fuente puede responder 200 con un error. */
-  async function askFeed(date: string, params: string, isValid: (value: string) => boolean): Promise<string> {
-    const key = `liturgia:${date}:${params}`;
-    try {
-      const saved = sessionStorage.getItem(key);
-      if (saved !== null && isValid(saved)) return saved;
-    } catch {
-      /* sin storage: se pide */
-    }
-    // Sin límite de tiempo, una respuesta colgada dejaría la página cargando para siempre.
-    const abort = new AbortController();
-    const timer = setTimeout(() => abort.abort(), 10_000);
-    try {
-      const res = await fetch(`${FEED}?date=${date.replaceAll('-', '')}&lang=SP&${params}`, { signal: abort.signal });
-      const body = await res.text();
-      // Al pasarse de peticiones responde 429 vacío; fuera de rango, 200 con una página HTML.
-      if (!res.ok || /^\s*<!doctype/i.test(body)) throw new Error(`Evangelizo: ${res.status}`);
-      const value = new DOMParser().parseFromString(body, 'text/html').body.textContent!.trim();
-      if (!isValid(value)) throw new Error('Evangelizo: respuesta inesperada');
-      try {
-        sessionStorage.setItem(key, value);
-      } catch {
-        /* sin storage: no se recuerda */
-      }
-      return value;
-    } finally {
-      clearTimeout(timer);
-    }
-  }
-
-  /** Cita en bruto; '' si ese día no hay (solo la segunda lectura puede faltar). */
-  function getCitation(date: string, code: string): Promise<string> {
-    return askFeed(date, `type=reading_st&content=${code}`, (value) =>
-      value === '' ? code === 'SR' : /^\S+\s\d/.test(value),
-    );
-  }
-
-  async function getVerses(slug: string, chapter: string): Promise<Verse[]> {
-    const res = await fetch(`/api/verses/${slug}/${chapter}.json`);
-    if (!res.ok) throw new Error(`Capítulo: ${res.status}`);
-    return (await res.json()).verses;
-  }
-
   /** `id` prefija las anclas: dos lecturas pueden compartir números de versículo. */
   async function renderReading(id: string, label: string, raw: string): Promise<HTMLElement> {
     const section = el('section', 'reading');
+    section.id = id; // destino de las tarjetas de la portada
     const citation = parseCitation(raw);
     section.append(
       el('p', 'reading-label', label),
@@ -216,7 +162,7 @@ const names = Object.fromEntries((await getBookCatalog()).map((b) => [b.slug, b.
     status.textContent = 'Cargando lecturas…';
     const iso = toISO(date);
     // El título es prescindible: no se espera por él.
-    askFeed(iso, 'type=liturgic_t', (value) => value !== '')
+    getDayTitle(iso)
       .then((title) => (find('day-title').textContent = title))
       .catch(() => {});
 

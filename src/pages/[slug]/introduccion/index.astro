@@ -35,7 +35,6 @@ const { prev, next } = await getAdjacent(Astro.url.pathname);
       <Content />
     </main>
 
-    {/* Navegación de lectura: flechas fijas (desktop) + barra final (móvil). */}
     <ChapterNav prev={prev} next={next} />
   </div>
 </Layout>

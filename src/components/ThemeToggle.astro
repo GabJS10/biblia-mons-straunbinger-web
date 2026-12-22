@@ -1,6 +1,6 @@
 ---
 /**
- * Botón flotante de cambio de tema (visible en todo el sitio).
+ * Botón de cambio de tema del menú (ver SiteNav, que le da el estilo).
  *
  * Cicla claro → oscuro → lectura → claro… actualizando `data-theme` en <html>
  * y `localStorage.theme` (LA MISMA clave que usa el script anti-parpadeo de
@@ -10,15 +10,10 @@
  * (`html[data-theme=…]`), de modo que coincide con el tema aplicado por el
  * script anti-parpadeo sin depender de JS (sin flash de ícono). El JS solo
  * cicla el tema y mantiene el `aria-label` describiendo el PRÓXIMO tema.
- *
- * Cuando el BookPickerModal está abierto con `.showModal()`, el <dialog> ocupa
- * el top layer y su ::backdrop cubre este botón (que es contenido normal),
- * además de dejar el resto de la página inerte: el toggle no se superpone ni es
- * enfocable mientras el modal está abierto. No requiere lógica extra.
  */
 ---
 
-<button type="button" class="theme-toggle" aria-label="Cambiar tema">
+<button type="button" class="theme-toggle nav-item" aria-label="Cambiar tema">
   <svg class="icon icon-light" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
     <circle cx="12" cy="12" r="4"></circle>
     <line x1="12" y1="2" x2="12" y2="4.5"></line>
@@ -38,6 +33,7 @@
     <path d="M12 5.5c1.6-1.1 4.1-1.7 6.5-1.7 1 0 2 .1 2.5.4v14c-.5-.3-1.5-.4-2.5-.4-2.4 0-4.9.6-6.5 1.7"></path>
     <line x1="12" y1="5.5" x2="12" y2="19.5"></line>
   </svg>
+  <span>Tema</span>
 </button>
 
 <script>
@@ -60,7 +56,7 @@
     const next = (t: Theme): Theme => THEMES[(THEMES.indexOf(t) + 1) % THEMES.length];
 
     // El aria-label anuncia la ACCIÓN (el próximo tema), no el actual.
-    const syncLabel = () => btn.setAttribute('aria-label', NEXT_LABEL[next(current())]);
+    const syncLabel = () => btn.setAttribute('aria-label', `Tema. ${NEXT_LABEL[next(current())]}`);
 
     // Lee el tema ya aplicado por el script anti-parpadeo (no asume 'light').
     syncLabel();
@@ -79,36 +75,7 @@
 </script>
 
 <style>
-  .theme-toggle {
-    position: fixed;
-    top: 0.75rem;
-    right: 0.75rem;
-    z-index: 50;
-    display: grid;
-    place-items: center;
-    width: 2.75rem; /* área táctil ≥ 44px */
-    height: 2.75rem;
-    padding: 0;
-    color: var(--text-secondary);
-    background: color-mix(in srgb, var(--bg) 82%, transparent);
-    border: 1px solid var(--border);
-    border-radius: 2px;
-    cursor: pointer;
-    backdrop-filter: blur(6px);
-    transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
-  }
-  .theme-toggle:hover {
-    color: var(--accent);
-    border-color: var(--accent);
-  }
-  .theme-toggle:focus-visible {
-    outline: 2px solid var(--accent);
-    outline-offset: 2px;
-  }
-
   .icon {
-    width: 1.35rem;
-    height: 1.35rem;
     /* Por defecto ocultos; el tema activo muestra el suyo (regla global). */
     display: none;
   }
@@ -123,11 +90,5 @@
   /* Fallback: si aún no hay data-theme, mostrar el ícono claro. */
   :global(html:not([data-theme])) .icon-light {
     display: block;
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    .theme-toggle {
-      transition: none;
-    }
   }
 </style>

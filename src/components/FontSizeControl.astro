@@ -15,9 +15,6 @@
  *
  * Los pasos y sus extremos están duplicados en el script inline de Layout como
  * validación (rango [0.85, 1.45]); si se cambian aquí, ajustar allí también.
- *
- * La letra capitular (`.dropcap`, 4rem fijo) NO usa esta variable: es
- * decorativa, no cuerpo de lectura.
  */
 ---
 
@@ -114,7 +111,7 @@
     align-items: stretch;
     flex: none;
     border: 1px solid var(--border);
-    border-radius: 2px;
+    border-radius: 1.5rem;
     overflow: hidden;
   }
 
@@ -123,7 +120,7 @@
     align-items: center;
     justify-content: center;
     gap: 0.05em;
-    min-width: 2.5rem;
+    min-width: 3rem;
     min-height: 2.75rem; /* área táctil cómoda en móvil (~44px) */
     padding: 0 0.55rem;
     font-family: var(--font-sans);
