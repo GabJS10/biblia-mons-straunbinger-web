@@ -1,10 +1,9 @@
 /**
- * Catálogo de libros para el lector y el modal de selección.
+ * Catálogo de libros para el lector y el índice de libros.
  *
  * Cruza `bookOrder` (orden canónico) × colección `books` (nombre y capítulos) ×
  * colección `intros` (qué libros tienen introducción) y produce el array de
- * `BookItem` que consume `BookPickerModal`. Antes vivía inline en `index.astro`;
- * se extrajo aquí para reusarlo desde `ReaderHeader` y `readingSequence`.
+ * `BookItem` que consume `/biblia/`.
  */
 import { getCollection } from 'astro:content';
 import { bookOrder } from '../data/bookOrder';

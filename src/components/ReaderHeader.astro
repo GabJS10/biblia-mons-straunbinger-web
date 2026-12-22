@@ -17,11 +17,11 @@ const { eyebrow, title } = Astro.props;
   <div class="reader-topline">
     <div class="reader-heading">
       <p class="reader-eyebrow">{eyebrow}</p>
-      <h1 class="reader-title">{title}</h1>
+      <h1 class="page-title">{title}</h1>
     </div>
     <div class="reader-actions">
       <FontSizeControl />
-      <button type="button" class="btn-picker" data-open-picker>Elegir libro</button>
+      <a class="btn-picker" href="/biblia/">Elegir libro</a>
     </div>
   </div>
 </header>
@@ -56,27 +56,18 @@ const { eyebrow, title } = Astro.props;
     font-weight: 600;
     color: var(--text-secondary);
   }
-  .reader-title {
-    margin: 0;
-    font-family: var(--font-display);
-    font-size: clamp(2.1rem, 5vw, 3.5rem);
-    font-weight: 600;
-    line-height: 1.05;
-    letter-spacing: -0.02em;
-    text-wrap: balance;
-  }
-
   .btn-picker {
+    display: inline-flex;
+    align-items: center;
     min-height: 2.875rem;
     padding: 0 1.25rem;
     font-family: var(--font-sans);
     font-size: 0.9375rem;
     font-weight: 600;
     color: var(--accent);
-    background: transparent;
+    text-decoration: none;
     border: 1px solid var(--accent);
     border-radius: 1.5rem;
-    cursor: pointer;
   }
   .btn-picker:hover {
     color: var(--bg);

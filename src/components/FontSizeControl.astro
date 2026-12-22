@@ -1,8 +1,8 @@
 ---
 /**
  * Control A- / A+ para ajustar el tamaño del cuerpo de lectura (versículos,
- * notas y prosa de intro/prólogo). Solo se usa en las páginas del lector, vía
- * `ReaderHeader`.
+ * notas y prosa de intro/prólogo). Está en las páginas del lector
+ * (`ReaderHeader`) y en Ajustes.
  *
  * Ajusta la variable CSS global `--verse-font-scale` (definida en global.css)
  * moviéndose entre pasos discretos, y persiste la elección en
@@ -105,7 +105,7 @@
 
 <style>
   /* Grupo con lenguaje de CONTORNO, coherente con el resto de controles del
-     header (btn-picker, theme-toggle). Dos botones unidos por una hairline. */
+     header (btn-picker). Dos botones unidos por una hairline. */
   .font-size-control {
     display: inline-flex;
     align-items: stretch;

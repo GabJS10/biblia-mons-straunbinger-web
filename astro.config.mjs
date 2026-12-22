@@ -6,5 +6,5 @@ import sitemap from '@astrojs/sitemap';
 // https://astro.build/config
 export default defineConfig({
   site: 'https://bibliamonstraubinger.com',
-  integrations: [sitemap({ filter: (page) => !page.includes('/mis-resaltados') })]
+  integrations: [sitemap({ filter: (page) => !/\/(mis-resaltados|ajustes)\//.test(page) })]
 });

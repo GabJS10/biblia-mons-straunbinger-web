@@ -52,7 +52,7 @@ export function hasStoredSession(): boolean {
 }
 
 /**
- * Lanza el login de Google (mismo flujo en todo el sitio: AuthWidget y el
+ * Lanza el login de Google (mismo flujo en todo el sitio: Ajustes, Guardado y el
  * resaltado del lector lo comparten en vez de duplicar `signInWithOAuth`).
  * Redirige a Google y de vuelta a la misma página desde la que se invocó.
  */
