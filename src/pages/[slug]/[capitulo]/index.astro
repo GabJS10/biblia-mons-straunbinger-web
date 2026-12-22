@@ -15,6 +15,7 @@ import NotePanel from '../../../components/NotePanel.astro';
 import HighlightPicker from '../../../components/HighlightPicker.astro';
 import RangeSelectionToolbar from '../../../components/RangeSelectionToolbar.astro';
 import { getAdjacent } from '../../../lib/readingSequence';
+import { resumen } from '../../../lib/resumen';
 
 export async function getStaticPaths() {
   const books = await getCollection('books');
@@ -31,9 +32,15 @@ const { book, chapter } = Astro.props;
 const slug = Astro.params.slug!;
 const chapterId = chapter.label ?? String(chapter.chapter);
 const { prev, next } = await getAdjacent(Astro.url.pathname);
+// "Salmo 22", como se busca y se cita; el libro se llama "Salmos".
+const name = `${slug === 'salmos' ? 'Salmo' : book.book} ${chapterId}`;
+const start = resumen(chapter.verses.map((v) => v.text).join(' '), 112 - name.length);
 ---
 
-<Layout title={`${book.book} ${chapterId} — Biblia Straubinger`}>
+<Layout
+  title={`${name} — Biblia Straubinger con notas`}
+  description={`${name}: ${start} Texto y notas de Mons. Juan Straubinger.`}
+>
   <div class="reader">
     <div class="reader-column">
       <ReaderHeader eyebrow={book.book} title={`Capítulo ${chapterId}`} />

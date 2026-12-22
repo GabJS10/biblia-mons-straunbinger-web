@@ -11,6 +11,7 @@ import Layout from '../../../layouts/Layout.astro';
 import ReaderHeader from '../../../components/ReaderHeader.astro';
 import ChapterNav from '../../../components/ChapterNav.astro';
 import { getAdjacent } from '../../../lib/readingSequence';
+import { plainMarkdown, resumen } from '../../../lib/resumen';
 
 export async function getStaticPaths() {
   const intros = await getCollection('intros');
@@ -27,7 +28,10 @@ const { Content } = await render(entry);
 const { prev, next } = await getAdjacent(Astro.url.pathname);
 ---
 
-<Layout title={`${entry.data.title} — Biblia Straubinger`}>
+<Layout
+  title={`${entry.data.title} — Biblia Straubinger`}
+  description={`${entry.data.title}, de Mons. Juan Straubinger. ${resumen(plainMarkdown(entry.body ?? ''), 130 - entry.data.title.length)}`}
+>
   <div class="reader">
     <ReaderHeader eyebrow="Introducción" title={entry.data.title} />
 
