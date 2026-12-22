@@ -25,6 +25,18 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
+    {/* Vista previa al compartir el enlace. */}
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Biblia Straubinger" />
+    <meta property="og:locale" content="es" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={new URL('/vista-previa.png', Astro.site)} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Biblia Straubinger: texto completo y notas" />
+    <meta name="twitter:card" content="summary_large_image" />
     {/* Aplica el tema guardado ANTES del primer render para evitar el flash of
         wrong theme. `is:inline` deja el script tal cual en el <head> y bloquea
         el pintado hasta ejecutarse. */}
