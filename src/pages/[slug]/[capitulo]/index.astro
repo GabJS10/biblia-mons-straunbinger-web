@@ -57,12 +57,14 @@ const { prev, next } = await getAdjacent(Astro.url.pathname);
   // con Supabase si se quiere entre dispositivos.
   const title = document.title.split(' — ')[0];
   const verses = Array.from(document.querySelectorAll<HTMLElement>('.verse[id^="verse-"]'));
-  function save() {
-    const top = verses.find((v) => v.getBoundingClientRect().bottom > 80);
+  function save(verse?: string) {
+    // El primero que EMPIEZA a la vista. Mirar dónde termina elegía el anterior,
+    // que acaba en esa misma línea. 80 = scroll-margin-top de Verse, con holgura.
+    const top = verses.find((v) => v.getBoundingClientRect().top >= 76) ?? verses.at(-1);
     try {
       localStorage.setItem(
         'lastRead',
-        JSON.stringify({ path: location.pathname, verse: top?.id ?? null, title }),
+        JSON.stringify({ path: location.pathname, verse: verse ?? top?.id ?? null, title }),
       );
     } catch {
       /* sin storage: no se recuerda */
@@ -71,9 +73,10 @@ const { prev, next } = await getAdjacent(Astro.url.pathname);
   let timer: number | undefined;
   addEventListener('scroll', () => {
     clearTimeout(timer);
-    timer = window.setTimeout(save, 300);
+    timer = window.setTimeout(() => save(), 300);
   }, { passive: true });
-  save();
+  // Con ancla, el desplazamiento animado aún no ha llegado: vale el del enlace.
+  save(location.hash.match(/^#(verse-\d+)$/)?.[1]);
 </script>
 
 <style>

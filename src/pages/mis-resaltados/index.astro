@@ -58,6 +58,17 @@ const bookNames: Record<string, string> = Object.fromEntries(
     padding-bottom: 1.75rem;
     border-bottom: 1px solid var(--border);
   }
+  /* Deja libre la esquina de los controles flotantes (cuenta + tema). */
+  @media (max-width: 36rem) {
+    .page-header {
+      padding-right: 11.75rem;
+    }
+  }
+  @media (max-width: 30rem) {
+    .page-header {
+      padding-right: 5.5rem; /* ahí la cuenta es solo un ícono */
+    }
+  }
 
   /* Botón de inicio: mismo lenguaje que ReaderHeader (ícono de contorno). */
   .btn-home {

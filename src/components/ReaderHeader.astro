@@ -63,12 +63,18 @@ const books = await getBookCatalog();
     flex-wrap: wrap;
   }
 
-  /* En pantallas donde el contenido ocupa casi todo el ancho, las acciones
-     quedan al borde derecho, justo donde flota el ThemeToggle. Se reserva
-     espacio a la derecha para que no se solapen. */
-  @media (max-width: 48rem) {
-    .reader-topline {
-      padding-right: 3rem;
+  /* Hasta ~1100px los controles flotantes (cuenta + tema, 13.25rem desde el
+     borde derecho) caen sobre la cabecera: las acciones bajan a su propia línea
+     y el título les deja libre solo lo que invaden. */
+  @media (max-width: 69rem) {
+    .reader-topline .reader-lead {
+      flex-basis: 100%;
+      padding-right: calc(13.25rem - max(1.5rem, (100vw - 44rem) / 2 + 1.5rem));
+    }
+  }
+  @media (max-width: 30rem) {
+    .reader-topline .reader-lead {
+      padding-right: 5.5rem; /* ahí la cuenta es solo un ícono */
     }
   }
 

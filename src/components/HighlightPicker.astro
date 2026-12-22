@@ -65,7 +65,6 @@
     moveHighlight,
     deleteHighlight,
     formatReference,
-    clearCollectionsCache,
     type Highlight,
   } from '../lib/highlights';
   import { subscribeUser } from '../lib/authState';
@@ -86,8 +85,8 @@
     const createForm = dialog.querySelector<HTMLFormElement>('[data-hp-create]')!;
     const nameInput = dialog.querySelector<HTMLInputElement>('[data-hp-name]')!;
 
-    // Estado de sesión de navegación.
-    let userId: string | null = null;
+    // Estado de sesión de navegación. `undefined`: aún no se sabe si hay sesión.
+    let userId: string | null | undefined;
 
     // Resaltados del capítulo (cada uno cubre el rango [verse_start, verse_end]).
     // El vínculo versículo → resaltado vive en el DOM (data-highlight-id), que el
@@ -246,21 +245,31 @@
     // Asigna colección: reasigna la del resaltado en edición (update por id) o
     // crea uno nuevo, de un versículo (tap) o de rango (selección). El modo lo
     // fija la apertura; exactamente uno de los tres punteros está activo.
-    async function assign(collectionId: string | null) {
-      if (editing) return reassign(editing, collectionId);
-      if (creatingRange && userId) {
-        return createNew(creatingRange.verseStart, creatingRange.verseEnd, collectionId);
+    // Recibe el objetivo tomado ANTES de cerrar o esperar a la red: mientras
+    // tanto el diálogo puede haberse abierto para otro versículo.
+    const currentTarget = () => ({ editing, creatingVerse, creatingRange });
+    async function assign(collectionId: string | null, target: ReturnType<typeof currentTarget>) {
+      if (target.editing) return reassign(target.editing, collectionId);
+      if (target.creatingRange && userId) {
+        return createNew(target.creatingRange.verseStart, target.creatingRange.verseEnd, collectionId);
       }
-      if (creatingVerse != null && userId) {
-        return createNew(creatingVerse, creatingVerse, collectionId);
+      if (target.creatingVerse != null && userId) {
+        return createNew(target.creatingVerse, target.creatingVerse, collectionId);
       }
+    }
+
+    function reopen(target: ReturnType<typeof currentTarget>, errorMsg: string) {
+      if (target.editing) return openEdit(target.editing, errorMsg);
+      if (target.creatingRange) {
+        return openCreateRange(target.creatingRange.verseStart, target.creatingRange.verseEnd, errorMsg);
+      }
+      return openCreate(target.creatingVerse!, errorMsg);
     }
 
     // Reasigna la colección de un resaltado existente (no cambia su marca visual).
     async function reassign(h: Highlight, collectionId: string | null) {
       const prevCol = h.collection_id;
       h.collection_id = collectionId; // optimista (misma ref que en `highlights`)
-      dialog!.close();
       try {
         const saved = await moveHighlight(h.id, collectionId);
         h.collection_id = saved.collection_id;
@@ -280,7 +289,6 @@
       collectionId: string | null,
     ) {
       for (let v = verseStart; v <= verseEnd; v++) markVerse(v, true); // feedback inmediato
-      dialog!.close();
       try {
         const saved = await createHighlight({
           userId: userId!,
@@ -340,6 +348,7 @@
       const n = Number(verse.id.replace('verse-', ''));
       if (!Number.isFinite(n)) return;
 
+      if (userId === undefined) return; // no mandar al login a quien quizá ya entró
       if (!userId) {
         void signInWithGoogle(); // sin sesión: mismo login que AuthWidget
         return;
@@ -362,7 +371,9 @@
       );
       if (!btn) return;
       const collectionId = btn.dataset.none ? null : (btn.dataset.collectionId ?? null);
-      void assign(collectionId);
+      const target = currentTarget();
+      dialog.close();
+      void assign(collectionId, target);
     });
 
     removeBtn.addEventListener('click', () => void removeHighlight());
@@ -373,17 +384,20 @@
     // Crear colección nueva y asignar en la misma acción.
     createForm.addEventListener('submit', async (event) => {
       event.preventDefault();
+      if (!dialog.open) return; // segundo clic de un doble clic
       const name = nameInput.value.trim();
       // Válido en cualquier modo: reasignar el resaltado en edición a la colección
       // nueva, o crear el resaltado nuevo (versículo o rango) directamente en ella.
       if (!name || !userId || (!editing && creatingVerse == null && !creatingRange)) return;
+      const target = currentTarget();
+      dialog.close(); // ya: un segundo clic crearía otra colección igual
       try {
         const col = await createCollection(name, userId);
-        await assign(col.id); // assign cierra el diálogo y hace el optimista
+        await assign(col.id, target);
       } catch (err) {
         console.error('No se pudo crear la colección', err);
-        errorEl.textContent = 'No se pudo crear la colección. Inténtalo de nuevo.';
-        errorEl.hidden = false;
+        await reopen(target, 'No se pudo crear la colección. Inténtalo de nuevo.');
+        nameInput.value = name;
       }
     });
 
@@ -416,7 +430,6 @@
       } else {
         highlights = [];
         clearAllMarks();
-        clearCollectionsCache();
       }
     }
 

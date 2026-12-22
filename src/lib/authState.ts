@@ -69,6 +69,11 @@ export function subscribeSession(cb: SessionCallback): () => void {
   };
 }
 
+/** Id del usuario actual, o `null` si no hay sesión o aún no se conoce. */
+export function getUserId(): string | null {
+  return currentUserId;
+}
+
 /**
  * Igual que `subscribeSession`, pero entrega solo el id de usuario. Azúcar para
  * las islas que únicamente necesitan saber quién está logueado.

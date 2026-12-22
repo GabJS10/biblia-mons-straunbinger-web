@@ -42,7 +42,7 @@
     // NO es cuerpo de lectura resaltable, así que se excluye del rango válido.
     const footnotes = chapter.querySelector<HTMLElement>('.footnotes');
 
-    let userId: string | null = null;
+    let userId: string | null | undefined; // `undefined`: aún no se sabe
     // Rango calculado en el momento de la selección; se conserva para el click
     // aunque la selección se pierda al enfocar el botón.
     let pending: { verseStart: number; verseEnd: number } | null = null;
@@ -130,6 +130,7 @@
     btn.addEventListener('mousedown', (event) => event.preventDefault());
 
     btn.addEventListener('click', () => {
+      if (userId === undefined) return;
       if (!userId) {
         void signInWithGoogle(); // sin sesión: mismo login que el resto
         return;

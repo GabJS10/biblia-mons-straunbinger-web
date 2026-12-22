@@ -71,6 +71,7 @@ interface GenerateCardOptions {
  * contenido se desborde de su área fija, con un piso de la mitad del tamaño
  * base (no encoge indefinidamente). Compara `scrollHeight` (contenido real)
  * contra `clientHeight` (área disponible) del contenedor `.share-card-inner`.
+ * Si ni al mínimo cabe, recorta la cita por palabras y la termina en "…".
  */
 function fitText(inner: HTMLElement, textEl: HTMLElement) {
   const REM = 16; // 1rem = 16px (font-size raíz por defecto, no se altera).
@@ -86,6 +87,31 @@ function fitText(inner: HTMLElement, textEl: HTMLElement) {
     sizeRem -= STEP;
     textEl.style.fontSize = `${sizeRem}rem`;
   }
+  if (inner.scrollHeight <= inner.clientHeight) return;
+
+  const words = (textEl.textContent ?? '').split(/\s+/);
+  const cut = (n: number) => {
+    textEl.textContent = `${words.slice(0, n).join(' ').replace(/[\s,;:.]+$/, '')}…`;
+  };
+  // Búsqueda binaria del mayor número de palabras que cabe.
+  let fits = 1;
+  let over = words.length;
+  while (over - fits > 1) {
+    const mid = Math.floor((fits + over) / 2);
+    cut(mid);
+    if (inner.scrollHeight > inner.clientHeight) over = mid;
+    else fits = mid;
+  }
+  cut(fits);
+}
+
+// Todas las tarjetas comparten un mismo nodo: se generan de una en una.
+let queue: Promise<void> = Promise.resolve();
+
+export function generateCardImage(options: GenerateCardOptions): Promise<void> {
+  const run = queue.then(() => renderCard(options));
+  queue = run.catch(() => {}); // un fallo no bloquea las siguientes
+  return run;
 }
 
 /**
@@ -96,7 +122,7 @@ function fitText(inner: HTMLElement, textEl: HTMLElement) {
  * fuentes estén listas (para no capturar con la fuente de fallback) → ajusta el
  * tamaño si desborda → rasteriza a PNG → dispara la descarga con un `<a>`.
  */
-export async function generateCardImage(options: GenerateCardOptions): Promise<void> {
+async function renderCard(options: GenerateCardOptions): Promise<void> {
   const { passageText, reference, format, fileName } = options;
 
   const card = document.querySelector<HTMLElement>('[data-share-card]');

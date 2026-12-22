@@ -130,7 +130,10 @@ const { bookNames } = Astro.props;
         const items = highlights.filter((h) => h.collection_id === c.id);
         groups.push({ el: renderCollection(c, items), latest: latestOf(items) });
       }
-      const loose = highlights.filter((h) => h.collection_id === null);
+      // Incluye los de colecciones que no están en la lista (creadas en otro
+      // dispositivo entre las dos consultas): que ninguno quede sin mostrar.
+      const known = new Set(collections.map((c) => c.id));
+      const loose = highlights.filter((h) => !h.collection_id || !known.has(h.collection_id));
       if (loose.length > 0) {
         groups.push({ el: renderLoose(loose), latest: latestOf(loose) });
       }
@@ -446,6 +449,8 @@ const { bookNames } = Astro.props;
       event.preventDefault();
       const name = newNameInput.value.trim();
       if (!name || !userId) return;
+      const submitBtn = createForm.querySelector<HTMLButtonElement>('button')!;
+      submitBtn.disabled = true; // un doble clic crearía dos iguales
       try {
         const col = await createCollection(name, userId);
         collections.push(col);
@@ -454,6 +459,8 @@ const { bookNames } = Astro.props;
       } catch (err) {
         console.error('No se pudo crear la colección', err);
         alert('No se pudo crear la colección. Revisa tu conexión.');
+      } finally {
+        submitBtn.disabled = false;
       }
     });
 
@@ -463,17 +470,25 @@ const { bookNames } = Astro.props;
     async function applySession(uid: string | null) {
       userId = uid;
       if (!uid) {
+        highlights = [];
+        collections = [];
+        groupsEl.replaceChildren();
         setView('signedout');
         return;
       }
       setView('loading');
       try {
-        const [hs, cs] = await Promise.all([getAllHighlights(), getCollections()]);
+        const [hs, cs] = await Promise.all([
+          getAllHighlights(),
+          getCollections(true), // sin caché: pudo cambiar en otra pestaña o dispositivo
+        ]);
+        if (uid !== userId) return; // cambió el usuario mientras cargaba
         highlights = hs;
         collections = cs.slice(); // copia local (no aliasear el caché del módulo)
         render();
         setView('content');
       } catch (err) {
+        if (uid !== userId) return;
         console.error('No se pudieron cargar los resaltados', err);
         setView('error');
       }
@@ -672,6 +687,8 @@ const { bookNames } = Astro.props;
     font-size: 1.5rem;
     font-weight: 600;
     color: var(--text);
+    min-width: 0;
+    overflow-wrap: anywhere;
   }
   .hm-groups :global(.hm-group-title--loose) {
     font-style: italic;
@@ -814,7 +831,8 @@ const { bookNames } = Astro.props;
     display: flex;
     align-items: center;
     gap: 0.75rem;
-    flex: none;
+    flex-wrap: wrap;
+    min-width: 0;
   }
   /* Select nativo re-estilizado: se conserva el elemento real (accesibilidad),
      pero se quita el chrome del navegador con appearance:none y se dibuja una
@@ -835,7 +853,7 @@ const { bookNames } = Astro.props;
     border: 1px solid var(--border);
     border-radius: 2px;
     cursor: pointer;
-    max-width: 12rem;
+    max-width: min(12rem, 100%);
   }
   .hm-groups :global(.hm-select:hover) {
     border-color: var(--text-secondary);
