@@ -40,6 +40,11 @@ html {
   transition: background-color 0.2s ease, color 0.2s ease;
   /* Scroll suave al saltar a una nota o de vuelta al versículo (anclas #). */
   scroll-behavior: smooth;
+  /* Se hereda: también la usan los paneles con desplazamiento propio. */
+  scrollbar-color: color-mix(in srgb, var(--text-secondary) 65%, transparent) transparent;
+}
+body * {
+  scrollbar-width: thin;
 }
 
 body {
