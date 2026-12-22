@@ -3,9 +3,9 @@ title: Introducción a 1 Pedro
 book: 1-pedro
 ---
 
-# Cartas del Apóstol San Pedro
+## Cartas del Apóstol San Pedro
 
-## Nota introductoria
+### Nota introductoria
 
 Simón Bar Jona (hijo de Jonás), el que había de ser San Pedro (Hch. 15, 14; 2 Pe. 1, 1), fue llamado al apostolado en los primeros días de la vida pública del Señor, quien le dio el nombre de **Cefas** (en arameo _Kefa_), o sea, “piedra”, de donde el griego _Petros_, Pedro (Jn. 1, 42).
 
@@ -19,7 +19,7 @@ Pocos años más tarde lo encontramos nuevamente en Jerusalén, presidiendo el *
 
 La Escritura no da más datos sobre él, pero la tradición nos asegura que murió mártir en Roma el año **67**, el mismo día que S. Pablo.
 
-## Primera Carta de San Pedro
+### Primera Carta de San Pedro
 
 Su primera Carta se considera escrita poco antes de estallar la persecución de Nerón, es decir, cerca del año **63** (cf. 2 Pe. 1, 1 nota), desde Roma, a la que llama **Babilonia** por la corrupción de su ambiente pagano (5, 13).
 
@@ -27,7 +27,7 @@ Su fin es consolar principalmente a los **hebreos cristianos dispersos** (1, 1) 
 
 Sin embargo, varios pasajes atestiguan que su enseñanza se extiende también a los convertidos de la gentilidad (cf. 2, 10 y nota).
 
-## Segunda Carta de San Pedro
+### Segunda Carta de San Pedro
 
 A los mismos destinatarios (2 Pe. 3, 1), pero extendiéndola **“a todos los que han alcanzado fe”** (1, 1), va dirigida la segunda Carta, que el Apóstol escribió, según lo dice, poco antes de su martirio (2 Pe. 1, 14), de donde se calcula su fecha por los años **64-67**.
 
@@ -39,7 +39,7 @@ Contra ésos y contra los muchos imitadores que tendrán en todos los tiempos ha
 
 Es de notar que mientras Pedro usa generalmente los verbos en futuro, Judas, su paralelo, se refiere ya a ese problema como actual y apremiante (Judas 3 s.; cf. 2 Pe. 3, 17 y nota).
 
-## El mensaje de las dos Cartas
+### El mensaje de las dos Cartas
 
 En estas breves cartas —las **dos únicas “Encíclicas” del Príncipe de los Apóstoles**—, llenas de la más preciosa doctrina y profecía, vemos la obra admirable del Espíritu Santo, que transformó a Pedro después de Pentecostés.
 
@@ -59,7 +59,7 @@ Es lo que el mismo Jesús Resucitado, cumplidas ya las profecías de su Pasión,
 
 > “Es necesario que se cumpla todo lo que está escrito acerca de Mí en la Ley de Moisés, en los Profetas y en los Salmos” (Lc. 24, 44).
 
-## Exhortación final
+### Exhortación final
 
 Poco podría prometerse de la fe de aquellos cristianos que, llamándose hijos de la Iglesia y proclamando que **Cristo está donde está Pedro**, se resignasen a pasar su vida entera sin preocuparse de saber qué dijeron, en sus breves cartas, ese Pedro y ese Pablo, para poder, como dice la Liturgia:
 

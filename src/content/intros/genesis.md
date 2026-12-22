@@ -3,9 +3,9 @@ title: Introducción al Génesis
 book: genesis
 ---
 
-# El Pentateuco
+## El Pentateuco
 
-## Introducción
+### Introducción
 
 El **Pentateuco**, o, según lo llaman los judíos, el **Libro de la Ley (Torah)**, encabeza los 73 libros de la Biblia y constituye la magnífica puerta de la Revelación divina.
 
@@ -21,7 +21,7 @@ Su finalidad general es exponer cómo Dios escogió para sí al pueblo de Israel
 
 ---
 
-## Génesis
+### Génesis
 
 **Génesis** significa _"generación"_ u _"origen"_. El nombre nos indica que este primer libro de la Revelación contiene los misterios de la prehistoria y los comienzos del Reino de Dios sobre la tierra.
 
@@ -41,7 +41,7 @@ A lo largo de estos acontecimientos históricos aparecen las grandes promesas me
 
 ---
 
-## Éxodo
+### Éxodo
 
 **Éxodo**, es decir, _"salida"_, recibe este nombre porque narra la liberación del pueblo de Israel y su salida de Egipto.
 
@@ -67,7 +67,7 @@ En su segunda parte narra:
 
 ---
 
-## Levítico
+### Levítico
 
 El **Levítico** recibe su nombre de **Leví**, padre de la tribu sacerdotal.
 
@@ -91,7 +91,7 @@ El último capítulo trata sobre los votos y los diezmos.
 
 ---
 
-## Números
+### Números
 
 El cuarto libro recibe el nombre de **Números** porque comienza con el censo realizado después de concluir la legislación del Sinaí y antes de abandonar el monte de Dios.
 
@@ -112,7 +112,7 @@ El libro concluye con:
 
 ---
 
-## Deuteronomio
+### Deuteronomio
 
 **Deuteronomio** significa **"segunda Ley"**.
 
@@ -120,23 +120,23 @@ Es una recapitulación, explicación y ampliación de la Ley de Moisés.
 
 Antes de morir, Moisés dirige varios discursos en la llanura de Moab recordando la historia del pueblo e inculcando la observancia de los mandamientos.
 
-### Primer discurso (Dt 1–4,43)
+#### Primer discurso (Dt 1–4,43)
 
 - Repaso de los acontecimientos del desierto.
 - Exhortaciones prácticas.
 - Importantes enseñanzas espirituales.
 
-### Segundo discurso (Dt 4,44–11,32) y parte legislativa (Dt 12–26)
+#### Segundo discurso (Dt 4,44–11,32) y parte legislativa (Dt 12–26)
 
 - Revisión de las leyes anteriores.
 - Exhortaciones para cumplirlas.
 - Nuevos preceptos complementarios.
 
-### Últimos discursos (Dt 27–30)
+#### Últimos discursos (Dt 27–30)
 
 Su finalidad es renovar la Alianza con Dios antes de entrar en Canaán.
 
-### Capítulos 31–34
+#### Capítulos 31–34
 
 Contienen:
 
@@ -149,7 +149,7 @@ San Jerónimo afirma que el Deuteronomio es **"la prefiguración de la ley evang
 
 ---
 
-# Autor del Pentateuco
+## Autor del Pentateuco
 
 El autor del Pentateuco es **Moisés**, profeta y organizador del pueblo de Israel, que vivió entre los siglos XV y XIII antes de Jesucristo.
 
@@ -168,7 +168,7 @@ En Juan 5,45 declara:
 
 ---
 
-# Enseñanza de la Iglesia
+## Enseñanza de la Iglesia
 
 Basándose en estos argumentos, la **Pontificia Comisión Bíblica**, el **27 de junio de 1906**, confirmó la integridad y autenticidad de los Libros de Moisés.
 
@@ -185,7 +185,7 @@ Posteriormente, el **30 de junio de 1909**, la misma Comisión reafirmó el car�
 
 ---
 
-# La crítica moderna
+## La crítica moderna
 
 Los ataques de la crítica moderna contra la autenticidad y el carácter histórico del Pentateuco han fracasado.
 
@@ -202,7 +202,7 @@ La comparación entre los relatos bíblicos y los extrabíblicos muestra, por el
 
 ---
 
-## Crítica a las hipótesis documentarias
+### Crítica a las hipótesis documentarias
 
 Las fechas asignadas por los críticos a sus supuestos autores descansan únicamente sobre conjeturas.
 
@@ -221,6 +221,6 @@ El texto cita la crítica de Schuster-Holzammer, quien señala que tales hipóte
 
 ---
 
-# Conclusión
+## Conclusión
 
 Deben rechazarse todas las teorías que niegan el origen mosaico y el carácter histórico del Pentateuco, no solo porque contradicen las reglas de una sana crítica, sino también porque implican negar la inspiración divina de la Sagrada Escritura.

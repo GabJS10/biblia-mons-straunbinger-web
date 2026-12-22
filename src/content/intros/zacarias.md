@@ -3,7 +3,7 @@ title: Introducción a Zacarías
 book: zacarias
 ---
 
-# Zacarías
+## Zacarías
 
 El nombre de **Zacarías**, común a más de veinte personajes del Antiguo Testamento, tiene en hebreo el hermoso significado de **“Dios se acuerda”**, o **“el recordado de Dios”**, es decir que su sola enunciación significaba un acto de fe en el Dios vivo.
 
@@ -13,7 +13,7 @@ No parece ser, como muchos creyeron, el mismo sacerdote Zacarías que Jesús cit
 
 La actividad profética de Zacarías abarca **dos años (520-518)**. Según otros, algo más.
 
-## Misión y contenido
+### Misión y contenido
 
 Mientras Ageo exhorta al pueblo principalmente a la restauración del Templo, Zacarías, con su autoridad de profeta y de sacerdote de la tribu de Leví (Nehemías 12, 16), y con un celo que se alaba en Esdras 6, 14:
 
@@ -25,7 +25,7 @@ Los **capítulos 7-8**, que forman la respuesta a una consulta, contienen enseñ
 
 En los restantes capítulos (**9-14**), cuya magnificencia es parecida a la de Isaías, el profeta vaticina el **reino mesiánico**, que es el fin y objeto principal de sus profecías, y muestra a Cristo en sus dos venidas: **rechazado y doliente en la primera, triunfante y glorioso en la segunda**.
 
-### Profecías mesiánicas
+#### Profecías mesiánicas
 
 Véase y compárese:
 
@@ -34,7 +34,7 @@ Véase y compárese:
 - **Zacarías 12, 10 ss.**: traspasado por la lanza (cf. Juan 19, 37).
 - **Zacarías 13, 7**: abandonado por los suyos (cf. Mateo 26, 31).
 
-## La unidad del Libro
+### La unidad del Libro
 
 La crítica racionalista niega la unidad de este Libro, atribuyendo la última parte (**9-14**) a otro escritor anterior al cautiverio de Babilonia.
 

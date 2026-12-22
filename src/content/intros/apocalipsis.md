@@ -3,11 +3,11 @@ title: Introducción al Apocalipsis
 book: apocalipsis
 ---
 
-# APOCALIPSIS
+## APOCALIPSIS
 
 **Apocalipsis**, esto es, _Revelación de Jesucristo_, se llama este misterioso Libro, porque en él domina la idea de la segunda Venida de Cristo (cf. 1, 1 y 7; 1 Pe. 1, 7 y 13). Es el último de toda la Biblia y su lectura es objeto de una bienaventuranza especial y de ahí la gran veneración en que lo tuvo la Iglesia (cf. 1, 3 y nota), no menos que las tremendas conminaciones que él mismo fulmina contra quien se atreva a deformar la sagrada profecía agregando o quitando a sus propias palabras (cf. 22, 18).
 
-## Autor
+### Autor
 
 Su autor es Juan, siervo de Dios (1, 2) y desterrado por causa del Evangelio a la isla de Patmos (1, 9). No existe hoy duda alguna de que este Juan es el mismo que nos dejó también el Cuarto Evangelio y las tres Cartas que en el Canon llevan su nombre.
 
@@ -25,13 +25,13 @@ La debilidad de esa posición de Dionisio Alejandrino la señala el mismo autor 
 
 Añade el mismo autor que el santo les reprochó también haber atribuido el cuarto Evangelio al hereje Cerinto (como habían hecho con el Apocalipsis), y que más tarde su maniobra fue repetida por el presbítero romano Cayo, “pero el ataque fue pronto rechazado con ventaja por otro presbítero romano mucho más competente, el célebre S. Hipólito mártir”.
 
-## Fecha y destinatarios
+### Fecha y destinatarios
 
 S. Juan escribió el Apocalipsis en Patmos, una de las islas del mar Egeo que forman parte del Dodecaneso, durante el destierro que sufrió bajo el emperador Domiciano, probablemente hacia el año 96.
 
 Las destinatarias fueron **“las siete Iglesias de Asia”** (Menor), cuyos nombres se mencionan en 1, 11 (cf. nota) y cuya existencia, dice Gelin, podría explicarse por la irradiación de los judíos cristianos de Pentecostés (Hch. 2, 9), así como Pablo halló en Éfeso algunos discípulos del Bautista (Hch. 19, 2).
 
-## Finalidad del Apocalipsis
+### Finalidad del Apocalipsis
 
 El objeto de este Libro, el único profético del Nuevo Testamento, es **consolar a los cristianos** en las continuas persecuciones que los amenazaban, despertar en ellos “la bienaventurada esperanza” (Tt. 2, 13) y a la vez preservarlos de las doctrinas falsas de varios herejes que se habían introducido en el rebaño de Cristo.
 
@@ -47,25 +47,25 @@ Para el alma “cuya fe es también esperanza” (1 Pe. 1, 21), tales dificultad
 
 “Si no le creemos a Dios, dice S. Ambrosio, ¿a quién le creemos?”
 
-## Los tres sistemas de interpretación
+### Los tres sistemas de interpretación
 
 Tres son los sistemas principales para interpretar el Apocalipsis.
 
-### 1. Interpretación histórica contemporánea
+#### 1. Interpretación histórica contemporánea
 
 El primero lo toma como historia contemporánea del autor, expuesta con colores apocalípticos. Esta interpretación quitaría a los anuncios de S. Juan toda su trascendencia profética y en consecuencia su valor espiritual para el creyente.
 
-### 2. Teoría de la recapitulación
+#### 2. Teoría de la recapitulación
 
 La segunda teoría, llamada **de recapitulación**, busca en el libro de S. Juan las diversas fases de la historia eclesiástica, pasadas y futuras, o por lo menos de la historia primera de la Iglesia hasta los siglos IV y V, sin excluir el final de los tiempos.
 
-### 3. Interpretación escatológica
+#### 3. Interpretación escatológica
 
 La tercera interpretación ve en el Apocalipsis exclusivamente un libro profético escatológico, como lo hicieron sus primeros comentadores e intérpretes, es decir S. Ireneo, S. Hipólito, S. Victorino, S. Gregorio Magno y, entre los posteriores modernos, Ribera, Cornelio a Lápide, Fillion, etc.
 
 Este concepto, que no excluye, como antes dijimos, la posibilidad de las alusiones y referencias a los acontecimientos históricos de los primeros tiempos de la Iglesia, se ha impuesto hoy sobre los demás, como que, al decir de Sickenberger, la profecía que Jesús revela a S. Juan “es una explanación de los conceptos principales del discurso escatológico de Jesús, llamado el pequeño Apocalipsis”.
 
-## Exhortación a la perseverancia
+### Exhortación a la perseverancia
 
 Debemos además tener presente que este sagrado vaticinio significa también una exhortación a estar firmes en la fe y gozosos en la esperanza, aspirando a los misterios de la felicidad prometida para las **Bodas del Cordero**.
 
@@ -79,7 +79,7 @@ En cuanto a la importancia del estudio de tan alta y definitiva profecía, nos c
 
 A “esta vela que espera y a esta esperanza que vela” se ha atribuido la riqueza de la vida sobrenatural de la primitiva cristiandad (cf. St. 5, 8 y nota).
 
-## Relación con el Antiguo Testamento
+### Relación con el Antiguo Testamento
 
 En los **404 versículos** del Apocalipsis se encuentran **518 citas del Antiguo Testamento**, de las cuales **88 tomadas de Daniel**.
 

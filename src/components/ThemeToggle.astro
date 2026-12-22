@@ -68,7 +68,11 @@
     btn.addEventListener('click', () => {
       const target = next(current());
       document.documentElement.dataset.theme = target;
-      localStorage.setItem('theme', target);
+      try {
+        localStorage.setItem('theme', target);
+      } catch {
+        /* sin storage: vale solo para esta página */
+      }
       syncLabel();
     });
   }

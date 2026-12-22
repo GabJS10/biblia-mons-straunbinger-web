@@ -3,7 +3,7 @@ title: Introducción a Jonás
 book: jonas
 ---
 
-# Jonás
+## Jonás
 
 No hay motivo para dudar que Jonás es el mismo profeta hijo de Amati o Amitai (cf. 1, 1) que en tiempo de Jeroboam II (783-743 a. C.) predijo una victoria sobre los asirios (IV Reyes 14, 25). La tradición judía cree que fue también el que ungió al rey Jehú por encargo del profeta Eliseo (IV Reyes 9, 1 ss.).
 
@@ -15,13 +15,13 @@ San Jerónimo, empleando un juego de palabras, dice que:
 
 > “Jonás, la hermosa paloma (yoná significa en hebreo paloma), fue en su naufragio figura profética de la muerte de Jesucristo. El movió a penitencia al mundo pagano de Nínive y le anunció la salud venidera”.
 
-## El carácter universal de la misión de Jonás
+### El carácter universal de la misión de Jonás
 
 La nota característica de esta emocionante historia consiste en la **concepción universalista del reino de Dios** y en la anticipación del Evangelio de la misericordia del Padre Celestial, “que es bueno con los desagradecidos y malos” (Lucas 6, 35).
 
 El caso de Jonás encierra así un vivo reproche, tanto para los que consideran el reino de Dios como una cosa reservada para ellos solos, cuanto para los que se escandalizan de que la divina bondad supere a lo que el hombre es capaz de concebir.
 
-## La personalidad de Jonás
+### La personalidad de Jonás
 
 En cuanto a la personalidad de Jonás, para formarse de ella un concepto exacto ha de tenerse presente que Dios no se propone aquí ofrecernos un ejemplo de vida santa, ni de celo en la predicación, ni de sabiduría, como en Jeremías, Ezequiel o Daniel, sino, a la inversa, mostrarnos la lección de sus yerros.
 
@@ -31,7 +31,7 @@ Y en cuanto a la actuación y conducta personal del profeta, vemos que empieza c
 
 Lejos de proponérnoslo Dios como tipo de imitación, la enseñanza del Libro consiste, al contrario, en descubrirnos al desnudo las debilidades del profeta; lo cual es ciertamente un espejo precioso para que aprendamos a reconocer que las miserias nuestras no son menores que las de Jonás, y lo imitemos, eso sí, en la rectitud con que se declara culpable (1, 12) y en la confianza que manifiesta su hermosa plegaria del capítulo 2.
 
-## Jonás como figura de Cristo
+### Jonás como figura de Cristo
 
 La Iglesia conmemora a Jonás el día **21 de setiembre**.
 

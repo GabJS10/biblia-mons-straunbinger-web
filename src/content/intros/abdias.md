@@ -3,7 +3,7 @@ title: Introducción a Abdías
 book: abdias
 ---
 
-# Abdías
+## Abdías
 
 Son muy escasas las noticias que poseemos sobre Abdías, cuyo nombre hebreo **Obadyah** significa _siervo de Yahvé_. San Jerónimo lo identifica con aquel Abdías, mayordomo de Acab, que alimentó a los cien profetas que habían huido del furor de Jezabel (III Reyes 18, 2 ss.).
 
@@ -11,7 +11,7 @@ Los escrituristas modernos, en su mayoría, no se adhieren a esta opinión. Sea 
 
 Lo más probable parece que haya profetizado en Judá alrededor de **885 a. C.**, cuando Elías profetizaba en Israel. Véase v. 12 y nota.
 
-## Visiones y contenido de la profecía
+### Visiones y contenido de la profecía
 
 Su único capítulo contiene **dos visiones**.
 

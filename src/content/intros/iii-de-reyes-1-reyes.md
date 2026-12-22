@@ -3,9 +3,9 @@ title: Introducción a Reyes
 book: iii-de-reyes-1-reyes
 ---
 
-# III Reyes (I Reyes)
+## III Reyes (I Reyes)
 
-## Introducción
+### Introducción
 
 Los **Libros III y IV de los Reyes**, llamados en muchas Biblias modernas **I y II de los Reyes** (porque los dos libros anteriores reciben el nombre de **I y II de Samuel**), constituyen la continuación de la historia iniciada en los libros precedentes.
 
@@ -13,11 +13,11 @@ Su narración comienza con el ascenso de **Salomón** al trono y concluye con la
 
 ---
 
-# Contenido del III Libro de los Reyes
+## Contenido del III Libro de los Reyes
 
 El **III Libro de los Reyes** se divide en **dos partes**.
 
-## Primera parte (1 Reyes 1–11)
+### Primera parte (1 Reyes 1–11)
 
 Relata la historia del reinado de **Salomón**, incluyendo:
 
@@ -27,13 +27,13 @@ Relata la historia del reinado de **Salomón**, incluyendo:
 - La prosperidad del reino.
 - Su posterior alejamiento de la Ley de Dios.
 
-## Segunda parte (1 Reyes 12–22)
+### Segunda parte (1 Reyes 12–22)
 
 Narra la historia de los reinos divididos de **Judá** e **Israel**, desde la separación del reino tras la muerte de Salomón hasta el reinado de **Ococías**, rey de Israel.
 
 ---
 
-# Contenido del IV Libro de los Reyes
+## Contenido del IV Libro de los Reyes
 
 El **IV Libro de los Reyes** continúa la historia de ambos reinos.
 
@@ -44,7 +44,7 @@ Su contenido puede dividirse en dos grandes secciones:
 
 ---
 
-# Finalidad de los libros
+## Finalidad de los libros
 
 Estos libros no fueron escritos como una simple historia política.
 
@@ -59,7 +59,7 @@ La suerte personal de cada rey y el destino de su reino están estrechamente rel
 
 ---
 
-# Autor
+## Autor
 
 El autor fue, con toda probabilidad, uno de los profetas de Israel.
 
@@ -69,7 +69,7 @@ Además, existe un notable parentesco de estilo entre el **Libro de Jeremías** 
 
 ---
 
-# Fecha de composición
+## Fecha de composición
 
 La composición de los libros suele situarse entre los años **562 y 538 a. C.**
 
@@ -80,7 +80,7 @@ Esta datación se basa en dos hechos:
 
 ---
 
-# Fuentes utilizadas
+## Fuentes utilizadas
 
 El autor dispuso de diversas fuentes históricas, entre ellas:
 
@@ -91,7 +91,7 @@ A partir de estos documentos seleccionó los acontecimientos que mejor servían 
 
 ---
 
-# La cuestión cronológica
+## La cuestión cronológica
 
 Uno de los principales problemas para los estudiosos es la cronología de estos libros.
 

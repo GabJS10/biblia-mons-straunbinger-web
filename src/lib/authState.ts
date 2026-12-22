@@ -18,7 +18,7 @@
  * Reutiliza el cliente singleton de `./supabase` (no cambia su config de auth).
  */
 import type { Session } from '@supabase/supabase-js';
-import { supabase } from './supabase';
+import { hasStoredSession, supabase } from './supabase';
 
 type SessionCallback = (session: Session | null) => void;
 
@@ -36,7 +36,10 @@ function ensureInit() {
 
   // `onAuthStateChange` emite `INITIAL_SESSION` al registrarse: cubre el estado
   // inicial sin una llamada extra a `getSession()`.
-  supabase.auth.onAuthStateChange((_event, session) => {
+  supabase.auth.onAuthStateChange((event, session) => {
+    // Sin red para renovarla: sigue sin saberse. Al volver la red llega otro evento.
+    if (event === 'INITIAL_SESSION' && !session && hasStoredSession()) return;
+
     const uid = session?.user?.id ?? null;
     const first = !ready;
     const userChanged = uid !== currentUserId;

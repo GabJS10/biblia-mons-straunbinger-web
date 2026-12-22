@@ -58,6 +58,9 @@
     const emailEl = root.querySelector<HTMLElement>('[data-email]')!;
     const signoutBtn = root.querySelector<HTMLButtonElement>('[data-signout]')!;
 
+    // Si Google rechaza o se cancela el login, vuelve con `?error=…` en la URL.
+    let loginFailed = new URLSearchParams(location.search).has('error');
+
     const initialOf = (s: string) => (s.trim()[0] || '?').toUpperCase();
 
     const closeMenu = () => {
@@ -105,6 +108,15 @@
 
       // Revelar solo tras resolver el estado, sin parpadeo.
       root!.hidden = false;
+
+      if (loginFailed) {
+        loginFailed = false;
+        const url = new URL(location.href);
+        for (const k of ['error', 'error_code', 'error_description']) url.searchParams.delete(k);
+        if (/^#error=/.test(url.hash)) url.hash = '';
+        history.replaceState(null, '', url);
+        if (!user) alert('No se pudo iniciar sesión. Inténtalo de nuevo.');
+      }
     }
 
     signinBtn.addEventListener('click', () => {

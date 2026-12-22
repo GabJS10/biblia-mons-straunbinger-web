@@ -3,9 +3,9 @@ title: Introducción a Juan
 book: juan
 ---
 
-# Evangelio de N. S. Jesucristo según San Juan
+## Evangelio de N. S. Jesucristo según San Juan
 
-## Nota introductoria
+### Nota introductoria
 
 San Juan, natural de Betsaida de Galilea, fue hermano de Santiago el Mayor, hijos ambos de Zebedeo, y de Salomé, hermana de la Virgen Santísima.
 
@@ -19,10 +19,10 @@ Después de la Resurrección se quedó Juan en Jerusalén como una de las **“c
 
 Desterrado por el emperador Domiciano (81-95) a la isla de Patmos, escribió allí el **Apocalipsis**. A la muerte del tirano pudo regresar a Éfeso, ignorándose la fecha y todo detalle de su muerte (cf. Jn. 21, 23 y nota).
 
-## Composición y finalidad
+### Composición y finalidad
 
 Además del Apocalipsis y tres Epístolas, compuso a fines del primer siglo, es decir, unos **30 años después de los Sinópticos y de la caída del Templo**, este Evangelio, que tiene por objeto robustecer la fe en la **mesianidad y divinidad de Jesucristo**, a la par que sirve para completar los Evangelios anteriores, principalmente desde el punto de vista espiritual, pues ha sido llamado el **Evangelista del amor**.
 
-## El lenguaje de San Juan
+### El lenguaje de San Juan
 
 Su lenguaje es de lo más alto que nos ha legado la Sagrada Escritura, como ya lo muestra el **Prólogo**, que, por la sublimidad sobrenatural de su asunto, no tiene semejante en la literatura de la Humanidad.

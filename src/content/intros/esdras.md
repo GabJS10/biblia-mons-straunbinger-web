@@ -3,9 +3,9 @@ title: Introducción a Esdras y Nehemias
 book: esdras
 ---
 
-# Esdras y Nehemías
+## Esdras y Nehemías
 
-## Introducción
+### Introducción
 
 Los **Libros de Esdras y Nehemías** formaban originalmente una sola obra y constituyen la continuación de los **Libros de los Paralipómenos (Crónicas)**.
 
@@ -15,11 +15,11 @@ Ambos libros narran el regreso del pueblo judío del cautiverio de Babilonia y l
 
 ---
 
-# El Libro de Esdras
+## El Libro de Esdras
 
 El **Libro de Esdras** se divide en **dos partes**.
 
-## Primera parte (Esdras 1–6)
+### Primera parte (Esdras 1–6)
 
 Relata:
 
@@ -29,7 +29,7 @@ Relata:
 
 Estos acontecimientos abarcan aproximadamente los años **536–516 a. C.**
 
-## Segunda parte (Esdras 7–10)
+### Segunda parte (Esdras 7–10)
 
 Describe:
 
@@ -41,11 +41,11 @@ Estos hechos corresponden aproximadamente al año **458 a. C.**
 
 ---
 
-# El Libro de Nehemías
+## El Libro de Nehemías
 
 También conocido como el **Segundo Libro de Esdras**, se divide en **tres partes**.
 
-## Primera parte (Nehemías 1–7)
+### Primera parte (Nehemías 1–7)
 
 Relata:
 
@@ -54,7 +54,7 @@ Relata:
 
 Estos acontecimientos se sitúan aproximadamente entre los años **453 y 445 a. C.**
 
-## Segunda parte (Nehemías 8–10)
+### Segunda parte (Nehemías 8–10)
 
 Describe las reformas de carácter:
 
@@ -63,7 +63,7 @@ Describe las reformas de carácter:
 
 El pueblo renueva solemnemente su compromiso con la Ley de Dios.
 
-## Tercera parte (Nehemías 11–13)
+### Tercera parte (Nehemías 11–13)
 
 Presenta diversas reformas de carácter:
 
@@ -75,7 +75,7 @@ Su finalidad es consolidar la restauración de la comunidad del pueblo de Dios.
 
 ---
 
-# Finalidad de los libros
+## Finalidad de los libros
 
 El propósito principal de Esdras y Nehemías es mostrar la acción de la **Providencia divina** en favor del pueblo elegido.
 
@@ -85,7 +85,7 @@ Así, el regreso del exilio aparece como una prueba de la fidelidad de Dios a su
 
 ---
 
-# Autor
+## Autor
 
 Existen dos opiniones principales acerca de la autoría de estos libros.
 
@@ -102,7 +102,7 @@ Algunas secciones, como la genealogía de **Eliasib** (Nehemías 12,10 ss.), son
 
 ---
 
-# Fecha de composición
+## Fecha de composición
 
 Algunos exégetas modernos sitúan la redacción definitiva en el **siglo IV a. C.**, apoyándose en ciertas referencias genealógicas que llegan hasta la época de **Alejandro Magno**.
 
@@ -110,7 +110,7 @@ No obstante, el texto considera que estas razones no son concluyentes y señala 
 
 ---
 
-# Extensión histórica
+## Extensión histórica
 
 Los dos libros abarcan distintos períodos de la historia de Israel:
 
@@ -121,7 +121,7 @@ En conjunto describen el proceso de restauración nacional y religiosa tras el e
 
 ---
 
-# Otros libros atribuidos a Esdras
+## Otros libros atribuidos a Esdras
 
 Existen otros dos escritos conocidos como el **Tercer** y **Cuarto Libro de Esdras**.
 

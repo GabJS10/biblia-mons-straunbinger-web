@@ -2,9 +2,9 @@
 title: Prólogo general
 ---
 
-# Prólogo de la traducción
+## Prólogo de la traducción
 
-## I. Origen de la traducción
+### I. Origen de la traducción
 
 El autor presenta esta nueva traducción de la Biblia con humildad, consciente de la enorme dificultad que supone emprender una obra de esta magnitud.
 
@@ -12,7 +12,7 @@ El proyecto comenzó de manera casi accidental. Tras publicar los cinco tomos de
 
 Aunque inicialmente rechazó la propuesta por considerarla superior a sus fuerzas, finalmente aceptó ante la insistencia de los editores.
 
-### Desarrollo de la obra
+#### Desarrollo de la obra
 
 - **1944:** publicación de la primera traducción argentina de los **Evangelios**, prologada por el cardenal **Santiago L. Copello** e ilustrada con **186 xilografías** de **Víctor Rebuffo**.
 - La edición fue bendecida el **4 de octubre de 1944**, incluyendo un ejemplar en pergamino destinado al papa **Pío XII**.
@@ -28,9 +28,9 @@ El autor resume la obra como el fruto de **siete años de intenso trabajo**, ded
 
 ---
 
-# II. Características de la nueva versión
+## II. Características de la nueva versión
 
-## 1. Primera traducción católica americana desde los textos originales
+### 1. Primera traducción católica americana desde los textos originales
 
 El autor sostiene que ésta es la **primera traducción católica americana realizada directamente sobre los textos originales**.
 
@@ -43,7 +43,7 @@ Por ello, considera que su obra constituye la primera traducción católica amer
 
 ---
 
-## 2. Obra realizada por un solo traductor
+### 2. Obra realizada por un solo traductor
 
 Una segunda característica es que toda la traducción y sus comentarios fueron realizados por **una sola persona**.
 
@@ -55,7 +55,7 @@ Atribuye únicamente a la ayuda de Dios el haber podido concluir la obra.
 
 ---
 
-## 3. Las notas y comentarios
+### 3. Las notas y comentarios
 
 La tercera característica reside en las abundantes **notas explicativas**, concebidas como pequeños comentarios o artículos.
 
@@ -70,7 +70,7 @@ Sino, sobre todo, ayudar al lector a descubrir el sentido espiritual y práctico
 
 ---
 
-# El método de interpretación
+## El método de interpretación
 
 El autor afirma que la interpretación bíblica debe inspirarse también en el método de los **Padres de la Iglesia**, buscando principalmente:
 
@@ -82,27 +82,27 @@ La explicación científica conserva toda su importancia, pero debe ponerse al s
 
 ---
 
-# El impulso de los Papas
+## El impulso de los Papas
 
 El autor recuerda cómo los Sumos Pontífices han promovido constantemente la lectura de la Biblia.
 
 Entre ellos destacan:
 
-### San Pío X
+#### San Pío X
 
 Deseaba que la Sagrada Escritura fuera lectura cotidiana de todos los cristianos.
 
-### Benedicto XV
+#### Benedicto XV
 
 Alabó especialmente el apostolado bíblico, considerando que acerca innumerables almas a la Palabra de Dios.
 
-### Pío XII
+#### Pío XII
 
 En la encíclica **Divino Afflante Spiritu** exhortó a los obispos a fomentar la difusión de las Sagradas Escrituras y su lectura diaria en las familias cristianas.
 
 ---
 
-# Método seguido en las notas
+## Método seguido en las notas
 
 Las notas procuran:
 
@@ -124,7 +124,7 @@ Especial atención se dedicó a:
 
 ---
 
-# III. Criterios de traducción
+## III. Criterios de traducción
 
 El autor declara que su propósito no es competir con otras excelentes traducciones, especialmente:
 
@@ -139,7 +139,7 @@ Mientras otras traducciones los realizan a partir del texto griego, esta edició
 
 ---
 
-# Los nombres propios
+## Los nombres propios
 
 Respecto a los nombres bíblicos, el autor adopta un criterio intermedio.
 
@@ -156,7 +156,7 @@ Los menos conocidos se aproximan más a la pronunciación hebrea.
 
 ---
 
-# IV. Conclusión
+## IV. Conclusión
 
 El autor deja el juicio definitivo de su trabajo a la crítica especializada, pero pide que se tengan presentes las dificultades de realizar una traducción bíblica completa prácticamente en solitario y con recursos científicos mucho más limitados que los disponibles en Europa.
 

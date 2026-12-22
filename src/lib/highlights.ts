@@ -166,12 +166,20 @@ export async function deleteHighlight(id: string): Promise<void> {
  * descendente (más recientes primero) para el render agrupado.
  */
 export async function getAllHighlights(): Promise<Highlight[]> {
-  const { data, error } = await supabase
-    .from('highlights')
-    .select('*')
-    .order('created_at', { ascending: false });
-  if (error) throw error;
-  return data ?? [];
+  // Por páginas: la API corta cada respuesta (1000 filas por defecto) sin avisar.
+  const PAGE = 500;
+  const all: Highlight[] = [];
+  for (;;) {
+    const { data, error } = await supabase
+      .from('highlights')
+      .select('*')
+      .order('created_at', { ascending: false })
+      .order('id') // desempate: sin él, una fila podría saltar de página
+      .range(all.length, all.length + PAGE - 1);
+    if (error) throw error;
+    all.push(...data);
+    if (data.length < PAGE) return all;
+  }
 }
 
 /** Renombra una colección y refresca el caché en memoria. */

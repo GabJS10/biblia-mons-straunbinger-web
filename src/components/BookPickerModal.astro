@@ -38,7 +38,7 @@ const nt = books.filter((b) => b.testament === "NT");
       <button type="button" class="btn-back" data-back>
         <span aria-hidden="true">←</span> Volver a libros
       </button>
-      <h2 class="chapters-title" data-chapters-title></h2>
+      <h2 class="chapters-title" data-chapters-title tabindex="-1"></h2>
 
       <button type="button" class="btn-close" data-close aria-label="Cerrar">✕</button>
     </header>
@@ -130,6 +130,8 @@ const nt = books.filter((b) => b.testament === "NT");
     });
 
     // --- Libro -> capítulos ---
+    // Al cambiar de vista, el control enfocado desaparece: hay que llevar el foco.
+    let openedFrom: HTMLElement | null = null;
     viewBooks.addEventListener("click", (event) => {
       const btn = (event.target as HTMLElement).closest<HTMLElement>(".book-btn");
       if (!btn) return;
@@ -158,11 +160,14 @@ const nt = books.filter((b) => b.testament === "NT");
       }
 
       dialog.dataset.view = "chapters";
+      openedFrom = btn;
+      chaptersTitle.focus();
     });
 
     // --- Volver a libros ---
     dialog.querySelector("[data-back]")?.addEventListener("click", () => {
       dialog.dataset.view = "books";
+      openedFrom?.focus();
     });
   }
 </script>

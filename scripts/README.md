@@ -85,7 +85,10 @@ Conviene cotejar estos casos con el PDF original antes de publicar.
 
 Correcciones hechas a mano en `src/content/books` (no en `scripts/output`, que sigue
 fiel al origen; hay que conservarlas si se vuelve a copiar): Éxodo 12 v9 (decía 8),
-Salmo 76 v6 (decía 8), Salmo 108 v26 (decía 28) y Lucas 13 v29 (decía 22).
+Salmo 76 v6 (decía 8), Salmo 108 v26 (decía 28) y Lucas 13 v29 (decía 22). Además, los
+números repetidos de: Génesis 24 y 39; Éxodo 6, 10, 23, 28 y 32; Levítico 4, 11 y 15;
+Jueces 20; 1 Samuel 30; 1 Crónicas 15; Tobías 5; 2 Macabeos 5; Salmo 71; Eclesiastés 2;
+Isaías 19; Jeremías 8; Lamentaciones 5 y 3 Juan. El "24" tras Juan 18,13 es de Straubinger.
 
 ## Notas de implementación
 

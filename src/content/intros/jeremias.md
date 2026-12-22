@@ -3,9 +3,9 @@ title: Introducción a Jeremías
 book: jeremias
 ---
 
-# JEREMÍAS
+## JEREMÍAS
 
-## Introducción
+### Introducción
 
 En cuanto a los datos biográficos, **Jeremías es el menos ignorado entre todos los profetas de Israel**.
 
@@ -25,7 +25,7 @@ Durante más de cuarenta años, bajo los reyes:
 
 Jeremías continuó amonestando y consolando a su pueblo hasta que la ciudad impenitente cayó finalmente en poder de los babilonios.
 
-## Jeremías después de la caída de Jerusalén
+### Jeremías después de la caída de Jerusalén
 
 Jeremías no compartió con su pueblo la suerte de ser deportado a Babilonia.
 
@@ -37,7 +37,7 @@ Según una antiquísima tradición, allí lo mataron porque no cesaba de predica
 
 La Iglesia celebra su memoria el **1 de mayo**.
 
-## Jeremías, ejemplo de vida religiosa
+### Jeremías, ejemplo de vida religiosa
 
 Jeremías es presentado como un extraordinario ejemplo de vida religiosa.
 
@@ -55,31 +55,31 @@ Se levantaron contra él **falsos profetas**, quienes consiguieron que, por mand
 
 El propio Jeremías fue encarcelado y sus días habrían estado contados si los babilonios, al tomar la ciudad, no lo hubieran liberado.
 
-## División del libro
+### División del libro
 
 El libro de Jeremías puede dividirse en dos grandes partes:
 
-### Primera parte: profecías contra Judá y Jerusalén
+#### Primera parte: profecías contra Judá y Jerusalén
 
 **Capítulos 2-45**
 
 Contiene las profecías dirigidas principalmente contra **Judá y Jerusalén**.
 
-### Segunda parte: profecías contra otros pueblos
+#### Segunda parte: profecías contra otros pueblos
 
 **Capítulos 46-51**
 
 Reúne los vaticinios dirigidos contra **otras naciones y pueblos**.
 
-### Capítulo 1: vocación del Profeta
+#### Capítulo 1: vocación del Profeta
 
 El primer capítulo narra la **vocación de Jeremías** y su elección divina para ejercer el ministerio profético.
 
-### Capítulo 52: apéndice histórico
+#### Capítulo 52: apéndice histórico
 
 El último capítulo constituye un **apéndice histórico**.
 
-## Jeremías y la esperanza mesiánica
+### Jeremías y la esperanza mesiánica
 
 Cuanto menos comprendido fue Jeremías por sus contemporáneos, tanto más importante llegó a ser para las generaciones que le siguieron.
 
@@ -91,7 +91,7 @@ Esto aparece reflejado en el episodio de **Mateo 16, 14**, cuando los discípulo
 
 > «Unos dicen que Juan el Bautista; otros, que Elías; otros, que Jeremías o alguno de los profetas».
 
-## Jeremías como figura de Cristo
+### Jeremías como figura de Cristo
 
 Los **Santos Padres** consideran a Jeremías como una figura de Cristo.
 

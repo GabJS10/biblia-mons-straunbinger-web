@@ -3,7 +3,7 @@ title: Introducción a Joel
 book: joel
 ---
 
-# Joel
+## Joel
 
 De Joel, profeta de Judá e hijo de Fatuel, nada sabemos fuera de los tres capítulos de profecías que llevan su nombre.
 
@@ -11,7 +11,7 @@ El tiempo de su actividad ha de ser calculado después de separarse de la casa d
 
 Una minoría de exégetas ubican a Joel en el período después del destierro, fundándose especialmente en 3, 6, donde se mencionan los griegos (cf. Nácar-Colunga). Su anuncio, como dice este mismo autor, es **escatológico**, cosa que no debe olvidarse al interpretarlo.
 
-## La plaga de langostas
+### La plaga de langostas
 
 En el primer discurso profético describe Joel una plaga terrible de langostas, fenómeno conocido en Judea, como figura del oprobio de Israel por parte de las naciones.
 

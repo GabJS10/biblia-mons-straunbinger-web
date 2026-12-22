@@ -95,7 +95,7 @@ const { bookNames } = Astro.props;
     const newNameInput = root.querySelector<HTMLInputElement>('[data-hm-newname]')!;
 
     // Estado local.
-    let userId: string | null = null;
+    let userId: string | null | undefined; // `undefined`: aún no se sabe
     let collections: Collection[] = [];
     let highlights: Highlight[] = [];
 
@@ -498,6 +498,10 @@ const { bookNames } = Astro.props;
     // vista, sin la doble ejecución que provocaba el par getSession +
     // onAuthStateChange).
     subscribeUser(applySession);
+    // Si en un rato no se sabe quién es, falta la red: avisar en vez de seguir cargando.
+    setTimeout(() => {
+      if (userId === undefined) setView('error');
+    }, 8000);
   }
 </script>
 

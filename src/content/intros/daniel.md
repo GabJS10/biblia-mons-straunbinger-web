@@ -3,7 +3,7 @@ title: Introducción a Daniel
 book: daniel
 ---
 
-# Daniel
+## Daniel
 
 Daniel, a quien la misma Biblia cita como prototipo de santidad (Ezequiel 14, 14 y 20) y de sabiduría (Ezequiel 28, 3), vivió, como Ezequiel, en Babilonia durante el cautiverio, pero no fue sacerdote que adoctrinase al pueblo como aquél, y como Jeremías en Jerusalén, sino un alto personaje en la corte de un rey pagano, como fueron José en Egipto y Ester y Mardoqueo en Persia. De ahí sin duda que la Biblia hebrea lo colocase más bien entre los hagiógrafos (aunque no siempre) y que el Talmud viese en él una figura del Mesías por su fidelidad en las persecuciones.
 
@@ -11,7 +11,7 @@ Su libro, último de los cuatro Profetas Mayores en el orden cronológico y tamb
 
 Precisamente por ello, el Libro de Daniel es uno de los más misteriosos del Antiguo Testamento, el primer Apocalipsis, cuyas visiones quedarían en gran parte incomprensibles, si no tuviéramos en el Nuevo Testamento un libro paralelo, el Apocalipsis de San Juan. Es, por lo tanto, muy provechoso leer los dos juntos, para no perder una gota de su admirable doctrina. Algunas de las revelaciones sólo se entenderán en los últimos tiempos, dice el mismo Daniel en 10, 14; y esos tiempos bien pueden ser los que vivimos nosotros.
 
-## División del Libro de Daniel
+### División del Libro de Daniel
 
 El Libro de Daniel se divide en dos partes principales.
 
@@ -32,13 +32,13 @@ Un apéndice de dos capítulos (**13 y 14**) cierra el Libro, que está escrito,
 
 El empleo de dos lenguas se explica por la diferencia de los temas y destinatarios. Los capítulos escritos en arameo, que en aquel tiempo era el idioma de los principales reinos orientales, se dirigen a éstos (véase 2, 4 y nota), mientras que los escritos en hebreo, que era el idioma sagrado de los judíos, contienen lo tocante al pueblo escogido, y en sus últimas consecuencias, a nosotros.
 
-## Historicidad de los relatos
+### Historicidad de los relatos
 
 Muchos se preguntan si los sucesos históricos que sirven de marco para las visiones y profecías, han de tomarse en sentido literal e histórico, o si se trata sólo de tradiciones legendarias y creaciones de la fantasía del hagiógrafo, “que, bajo forma y apariencia de relato histórico o de visión profética, nos hubiera transmitido, inspirado por Dios, sus concepciones sobre la intervención de Dios en el gobierno de los imperios y el advenimiento de su Reino” (Prado).
 
 San Jerónimo aboga por el sentido literal e histórico, con algunas reservas respecto a los dos últimos capítulos, y su ejemplo han seguido, con algunas excepciones, todos los exégetas católicos, de modo que las dificultades que se oponen al carácter histórico de los relatos daniélicos, han de solucionarse en el campo de la historia y de la arqueología bíblicas, así como muchas de sus profecías iluminan los datos de la historia profana y se aclaran recíprocamente a la luz de otros vaticinios de ambos Testamentos.
 
-## Autenticidad del Libro
+### Autenticidad del Libro
 
 También contra la autenticidad del Libro de Daniel se han levantado voces que pretenden atribuirlo en su totalidad o al menos en algunos capítulos, a un autor más reciente.
 
@@ -48,7 +48,7 @@ Poseemos, además, una referencia en el historiador judío Flavio Josefo, quien 
 
 Lo mismo se deduce de la incorporación del Libro de Daniel en la versión griega de los Setenta, la cual se hizo en el siglo III o II antes de Cristo.
 
-## Influencia y significado de las profecías
+### Influencia y significado de las profecías
 
 No obstante los problemas históricos planteados en este libro divino, sus profecías fueron de amplia y profunda influencia, particularmente durante las persecuciones en el tiempo de los Macabeos.
 

@@ -3,9 +3,9 @@ title: Introducción a Tobías
 book: tobias
 ---
 
-# Tobías
+## Tobías
 
-## Introducción
+### Introducción
 
 El **Libro de Tobías** es una hermosa historia, llena de sencillez y delicadeza, que parece destinada a despertar en el lector el amor por la Sagrada Escritura.
 
@@ -30,7 +30,7 @@ Su esposa, la joven **Sara**, aparece también como modelo de mujer virtuosa. En
 
 ---
 
-# Género y finalidad del libro
+## Género y finalidad del libro
 
 El Libro de Tobías forma parte de los **libros históricos de la Biblia**.
 
@@ -44,7 +44,7 @@ La Iglesia no se ha pronunciado definitivamente sobre esta cuestión y permite q
 
 ---
 
-# Autor y composición
+## Autor y composición
 
 En cuanto a la autoría, existe la posibilidad de que los propios **Tobías** hayan sido los autores del libro.
 
@@ -59,7 +59,7 @@ Sin embargo, muchos expositores consideran que el libro, en la forma en que actu
 
 ---
 
-# El texto original
+## El texto original
 
 El texto original **hebreo o arameo** se ha perdido.
 
@@ -71,7 +71,7 @@ Entre los testimonios griegos destaca especialmente la recensión transmitida po
 
 ---
 
-# Enseñanza espiritual
+## Enseñanza espiritual
 
 El Libro de Tobías puede contemplarse como un verdadero **poema del hogar cristiano**.
 

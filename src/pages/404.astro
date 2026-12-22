@@ -1,0 +1,39 @@
+---
+/** Página no encontrada. Vercel sirve `404.html` en cualquier ruta inexistente. */
+import Layout from '../layouts/Layout.astro';
+import ReaderHeader from '../components/ReaderHeader.astro';
+---
+
+<Layout title="Página no encontrada — Biblia Straubinger">
+  <div class="reader">
+    <ReaderHeader eyebrow="Error 404" title="Página no encontrada" />
+    <main>
+      <p>
+        Esta dirección no existe. Puedes buscar el pasaje con “Elegir libro” o <a
+          href="/">volver al inicio</a
+        >.
+      </p>
+      <p>
+        Los salmos siguen la numeración de la Vulgata: el 9 está dividido en <a
+          href="/salmos/9a/">9a</a> y <a href="/salmos/9b/">9b</a>, y el 113 en <a
+          href="/salmos/113a/">113a</a> y <a href="/salmos/113b/">113b</a>.
+      </p>
+    </main>
+  </div>
+</Layout>
+
+<style>
+  .reader {
+    max-width: 44rem;
+    margin: 0 auto;
+    padding: 2rem 1.5rem 5rem;
+  }
+  main {
+    font-family: var(--font-body);
+    font-size: 1.25rem;
+    line-height: 1.8;
+  }
+  main a {
+    color: var(--accent);
+  }
+</style>
