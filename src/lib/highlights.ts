@@ -14,6 +14,7 @@
  * nuevo y vuelve a pedir; es el trade-off aceptado en el paso).
  */
 import { supabase } from './supabase';
+import { getUserId } from './authState';
 import type { Database } from '../types/supabase';
 
 export type Collection = Database['public']['Tables']['collections']['Row'];
@@ -27,20 +28,24 @@ export type Highlight = Database['public']['Tables']['highlights']['Row'];
 // pestaña, pero no entre pestañas ni tras cerrar el navegador (justo lo que
 // queremos para datos por-sesión). Toda lectura/escritura va con try/catch:
 // si el storage no está disponible (SSR, modo privado), degrada a re-fetch.
-const COLLECTIONS_CACHE_KEY = 'collections:v1';
+// Guarda de quién es: en la misma pestaña puede entrar después otra persona.
+const COLLECTIONS_CACHE_KEY = 'collections:v2';
 
 function readCollectionsCache(): Collection[] | null {
   try {
     const raw = sessionStorage.getItem(COLLECTIONS_CACHE_KEY);
-    return raw ? (JSON.parse(raw) as Collection[]) : null;
+    const cached = raw ? JSON.parse(raw) : null;
+    return cached?.userId === getUserId() && Array.isArray(cached?.collections)
+      ? cached.collections
+      : null;
   } catch {
     return null;
   }
 }
 
-function writeCollectionsCache(collections: Collection[]) {
+function writeCollectionsCache(collections: Collection[], userId = getUserId()) {
   try {
-    sessionStorage.setItem(COLLECTIONS_CACHE_KEY, JSON.stringify(collections));
+    sessionStorage.setItem(COLLECTIONS_CACHE_KEY, JSON.stringify({ userId, collections }));
   } catch {
     /* sin storage: se degrada a re-fetch en la próxima llamada */
   }
@@ -52,13 +57,14 @@ export async function getCollections(force = false): Promise<Collection[]> {
     const cached = readCollectionsCache();
     if (cached) return cached;
   }
+  const userId = getUserId(); // el que pide, por si cambia mientras llega la respuesta
   const { data, error } = await supabase
     .from('collections')
     .select('*')
     .order('created_at', { ascending: true });
   if (error) throw error;
   const collections = data ?? [];
-  writeCollectionsCache(collections);
+  if (userId === getUserId()) writeCollectionsCache(collections, userId);
   return collections;
 }
 

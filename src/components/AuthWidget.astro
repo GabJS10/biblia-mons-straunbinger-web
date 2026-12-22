@@ -46,6 +46,7 @@
 <script>
   import { supabase, signInWithGoogle } from '../lib/supabase';
   import { subscribeSession } from '../lib/authState';
+  import { clearCollectionsCache } from '../lib/highlights';
   import type { Session } from '@supabase/supabase-js';
 
   const root = document.querySelector<HTMLElement>('[data-auth]');
@@ -96,6 +97,7 @@
         signinBtn.hidden = true;
         account.hidden = false;
       } else {
+        clearCollectionsCache(); // aquí y no en el lector: este widget está en todas las páginas
         closeMenu();
         account.hidden = true;
         signinBtn.hidden = false;

@@ -81,6 +81,10 @@ contra su `clientHeight` (área disponible): mientras desborde, reduce el
 `font-size` de la cita en pasos de **0.05rem**, con un **piso** de la mitad del
 tamaño base (no encoge indefinidamente).
 
+Si el pasaje no cabe ni al tamaño mínimo, la cita se recorta por palabras y
+termina en "…"; la referencia conserva el rango completo. Las tarjetas se generan
+de una en una, porque comparten el mismo nodo.
+
 ## 6. Integración — `HighlightsManager.astro`
 
 Cada item de resaltado añade dos botones (ícono de descarga + texto, mismo
