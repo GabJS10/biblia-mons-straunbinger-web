@@ -83,6 +83,10 @@ Anomalías conocidas en Génesis (defectos del origen, verificados contra el HTM
 
 Conviene cotejar estos casos con el PDF original antes de publicar.
 
+Correcciones hechas a mano en `src/content/books` (no en `scripts/output`, que sigue
+fiel al origen; hay que conservarlas si se vuelve a copiar): Éxodo 12 v9 (decía 8),
+Salmo 76 v6 (decía 8), Salmo 108 v26 (decía 28) y Lucas 13 v29 (decía 22).
+
 ## Notas de implementación
 
 - **Una página por capítulo (formato actual del sitio)**: la página del libro (`/<slug>/`)
