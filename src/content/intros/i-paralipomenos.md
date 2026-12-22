@@ -1,5 +1,5 @@
 ---
-title: Introducción a Cronicas
+title: Introducción a Crónicas
 book: i-paralipomenos-1-cronicas
 ---
 

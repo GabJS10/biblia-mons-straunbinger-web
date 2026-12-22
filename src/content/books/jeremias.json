@@ -54,7 +54,7 @@
         },
         {
           "number": 7,
-          "text": "Yahvé me respondió: “No digas: Soy un adolescente. sino anda a dondequiera que Yo te enviare, y habla todo cuanto Yo te dijere.",
+          "text": "Yahvé me respondió: “No digas: Soy un adolescente, sino anda a dondequiera que Yo te enviare, y habla todo cuanto Yo te dijere.",
           "footnoteRefs": [
             7871
           ]
@@ -536,7 +536,7 @@
         },
         {
           "number": 25,
-          "text": "Acostémonos, pues, en nuestro oprobio, y cúbranos nuestra ignominia. pues hemos pecado contra Yahvé, nuestro Dios, nosotros y nuestros padres, desde nuestra mocedad hasta el día de hoy, y no hemos escuchado la voz de Yahvé, nuestro Dios.”",
+          "text": "Acostémonos, pues, en nuestro oprobio, y cúbranos nuestra ignominia, pues hemos pecado contra Yahvé, nuestro Dios, nosotros y nuestros padres, desde nuestra mocedad hasta el día de hoy, y no hemos escuchado la voz de Yahvé, nuestro Dios.”",
           "footnoteRefs": []
         }
       ]
@@ -606,7 +606,7 @@
         },
         {
           "number": 9,
-          "text": "En aquel día, dice Yahvé, desfallecerá el corazón del rey y el corazón de los príncipes; los sacerdotes quedaran pasmados, y los profetas llenos de consternación.”",
+          "text": "En aquel día, dice Yahvé, desfallecerá el corazón del rey y el corazón de los príncipes; los sacerdotes quedarán pasmados, y los profetas llenos de consternación.”",
           "footnoteRefs": []
         },
         {
@@ -736,7 +736,7 @@
         },
         {
           "number": 31,
-          "text": "Oigo gritos como de parturienta, gemidos como de la que por primera vez da a luz; es la voz de la hija de Sion, que lanza ayes y extiende sus manos: “¡Ay de mí! desfallece mi alma a causa de la mortandad.”",
+          "text": "Oigo gritos como de parturienta, gemidos como de la que por primera vez da a luz; es la voz de la hija de Sión, que lanza ayes y extiende sus manos: “¡Ay de mí! desfallece mi alma a causa de la mortandad.”",
           "footnoteRefs": []
         }
       ]
@@ -859,7 +859,7 @@
         },
         {
           "number": 18,
-          "text": "Mas ni aun en aquellos días, dice Yahvé. acabaré del todo con vosotros.”",
+          "text": "Mas ni aun en aquellos días, dice Yahvé, acabaré del todo con vosotros.”",
           "footnoteRefs": []
         },
         {
@@ -1303,7 +1303,12 @@
         },
         {
           "number": 27,
-          "text": "Por más que les digas todo esto no te escucharán; y si los llamas no te responderán, entonces les dirás: Éste es el pueblo que no escucha la voz de Yahvé, su Dios, y que no acepta instrucción; ya no existe la fidelidad, desterrada está de su boca.”",
+          "text": "Por más que les digas todo esto no te escucharán; y si los llamas no te responderán,",
+          "footnoteRefs": []
+        },
+        {
+          "number": 28,
+          "text": "entonces les dirás: Éste es el pueblo que no escucha la voz de Yahvé, su Dios, y que no acepta instrucción; ya no existe la fidelidad, desterrada está de su boca.”",
           "footnoteRefs": []
         },
         {
@@ -1710,7 +1715,7 @@
         },
         {
           "number": 4,
-          "text": "Io adorna con plata y oro, y lo sujeta con clavos a golpe de martillo, para que no se caiga.",
+          "text": "lo adorna con plata y oro, y lo sujeta con clavos a golpe de martillo, para que no se caiga.",
           "footnoteRefs": []
         },
         {
@@ -2355,7 +2360,7 @@
         },
         {
           "number": 9,
-          "text": "¿Por qué eres Tú como un hombre atónito, como un valiente incapaz de salvar? Y sin embargo, Tú, Yahvé, estás entre nosotros. los que llevamos tu Nombre. No nos desampares.”",
+          "text": "¿Por qué eres Tú como un hombre atónito, como un valiente incapaz de salvar? Y sin embargo, Tú, Yahvé, estás entre nosotros, los que llevamos tu Nombre. No nos desampares.”",
           "footnoteRefs": []
         },
         {
@@ -3181,7 +3186,7 @@
         },
         {
           "number": 4,
-          "text": "porque así dice Yahvé: He aquí que Yo haré que seas un terror para ti y para todos tus amigos, los cuales caerán por la espada de sus enemigos, viéndolo tus mismos ojos; y entregaré todo Judá en manos del rey de Babilonia, quien los transportará a Babilonia y los pasara a filo de espada.",
+          "text": "porque así dice Yahvé: He aquí que Yo haré que seas un terror para ti y para todos tus amigos, los cuales caerán por la espada de sus enemigos, viéndolo tus mismos ojos; y entregaré todo Judá en manos del rey de Babilonia, quien los transportará a Babilonia y los pasará a filo de espada.",
           "footnoteRefs": []
         },
         {
@@ -3220,7 +3225,7 @@
         },
         {
           "number": 11,
-          "text": "Pero Yahvé está conmigo como un fuerte guerrero; por eso tropezarán los que me persiguen, y no prevalecerán; quedaran sumamente avergonzados al ver frustrados sus planes; será una afrenta eterna que nunca se borrará.",
+          "text": "Pero Yahvé está conmigo como un fuerte guerrero; por eso tropezarán los que me persiguen, y no prevalecerán; quedarán sumamente avergonzados al ver frustrados sus planes; será una afrenta eterna que nunca se borrará.",
           "footnoteRefs": []
         },
         {
@@ -3838,7 +3843,12 @@
         },
         {
           "number": 5,
-          "text": "Así dice Yahvé, el Dios de Israel: Como a estos higos buenos, así miraré Yo a los cautivos de Judá, a quienes para su bien he arrojado de este lugar al país de los caldeos. Pondré sobre ellos mis ojos benignamente, los haré volver a este país y los edificaré; no los destruiré, sino que los plantaré y no los desarraigaré.",
+          "text": "Así dice Yahvé, el Dios de Israel: Como a estos higos buenos, así miraré Yo a los cautivos de Judá, a quienes para su bien he arrojado de este lugar al país de los caldeos.",
+          "footnoteRefs": []
+        },
+        {
+          "number": 6,
+          "text": "Pondré sobre ellos mis ojos benignamente, los haré volver a este país y los edificaré; no los destruiré, sino que los plantaré y no los desarraigaré.",
           "footnoteRefs": []
         },
         {
@@ -4068,7 +4078,7 @@
         },
         {
           "number": 33,
-          "text": "Y los que Yahvé matare en ese día (cubrirán) la tierra de un cabo al otro; no serán llorados, ni recogidos, ni sepultados; quedaran como estiércol sobre la faz del campo.",
+          "text": "Y los que Yahvé matare en ese día (cubrirán) la tierra de un cabo al otro; no serán llorados, ni recogidos, ni sepultados; quedarán como estiércol sobre la faz del campo.",
           "footnoteRefs": []
         },
         {
@@ -4704,7 +4714,7 @@
         },
         {
           "number": 32,
-          "text": "por eso, así dice Yahvé: He aquí que castigaré a Semeías nehelamita y a su linaje. Ninguno de los suyos habitará en medio de este pueblo, ni vera el bien que voy a hacer a mi pueblo, dice Yahvé, porque ha predicado la rebelión contra Yahvé.”",
+          "text": "por eso, así dice Yahvé: He aquí que castigaré a Semeías nehelamita y a su linaje. Ninguno de los suyos habitará en medio de este pueblo, ni verá el bien que voy a hacer a mi pueblo, dice Yahvé, porque ha predicado la rebelión contra Yahvé.”",
           "footnoteRefs": [
             8158
           ]
@@ -4981,7 +4991,7 @@
         },
         {
           "number": 15,
-          "text": "Así dice Yahvé: “Se oye una voz en Ramá, gemidos y llanto amargo. Es Raquel que llora a sus hijos. rehúsa consolarse de la suerte de sus hijos que ya no existen”.",
+          "text": "Así dice Yahvé: “Se oye una voz en Ramá, gemidos y llanto amargo. Es Raquel que llora a sus hijos, rehúsa consolarse de la suerte de sus hijos que ya no existen”.",
           "footnoteRefs": [
             8178
           ]
@@ -7337,10 +7347,15 @@
       "sections": [
         {
           "title": "Oráculo contra los filisteos",
-          "startVerse": 2
+          "startVerse": 1
         }
       ],
       "verses": [
+        {
+          "number": 1,
+          "text": "Palabra que dijo Yahvé al profeta Jeremías, acerca de los filisteos, antes que el Faraón derrotara a Gaza.",
+          "footnoteRefs": []
+        },
         {
           "number": 2,
           "text": "Así dice Yahvé: “He aquí aguas que avanzan del Norte, como torrente que inunda; inundan el país y su amplitud, la ciudad y sus habitantes. Claman los hombres y dan alaridos todos los moradores del país,",
@@ -7892,7 +7907,7 @@
         },
         {
           "number": 33,
-          "text": "Hasor vendrá a ser morada de chacales, un desierto perpetuo. no habitará allí hombre alguno ni morará hijo de hombre en ella.",
+          "text": "Hasor vendrá a ser morada de chacales, un desierto perpetuo, no habitará allí hombre alguno ni morará hijo de hombre en ella.",
           "footnoteRefs": []
         },
         {
@@ -8776,7 +8791,12 @@
         },
         {
           "number": 25,
-          "text": "De la ciudad tomó a un eunuco que era comandante del ejército, y siete hombres de la corte del rey, que fueron hallados en la ciudad, y al secretario del jefe del ejército, a cuyo cargo estaba el reclutamiento del pueblo del país, y sesenta hombres del pueblo del país que se encontraban en la ciudad. Los prendió Nabuzardán, capitán de la guardia, y los llevó al rey de Babilonia, a Riblá.",
+          "text": "De la ciudad tomó a un eunuco que era comandante del ejército, y siete hombres de la corte del rey, que fueron hallados en la ciudad, y al secretario del jefe del ejército, a cuyo cargo estaba el reclutamiento del pueblo del país, y sesenta hombres del pueblo del país que se encontraban en la ciudad.",
+          "footnoteRefs": []
+        },
+        {
+          "number": 26,
+          "text": "Los prendió Nabuzardán, capitán de la guardia, y los llevó al rey de Babilonia, a Riblá.",
           "footnoteRefs": []
         },
         {
@@ -8874,7 +8894,7 @@
     "7892": "Dios dio a su pueblo una tierra fértil (cf. versículo 7 y nota) y lo colmó de beneficios materiales. Tanto más debía éste mostrarle gratitud y obediencia, porque Dios no se mostraba para Israel como un simple dominador, sino como su dicha y su presea, según vemos en el versículo 32.",
     "7893": "Antes decían: no quiero servir (versículo 20), y ahora repiten a coro: soy inocente… no he pecado. Lo mismo que hoy. “Para que nuestra confesión de haber pecado sea sincera, tenemos que reconocer nuestra culpa, de lo contrario nos asemejamos a aquellos que, encontrándolo muy natural, hasta se jactan de haber ofendido a Dios, de haber violado Su ley. Y es lo que cuesta: reconocer su propia culpa. La negamos instintivamente por nuestro innato orgullo, pues nos humilla el vernos débiles, llenos de defectos, dominados por pasiones. Si ya no nos podemos hacer mejores, entonces echamos la culpa al ambiente, a la debilidad física, a nuestro temperamento y así a Dios mismo” (Elpis).",
     "7894": "Serás burlado de Egipto: El pueblo de Dios tenía que permanecer inmune de alianzas con otras naciones, porque toda alianza política era un acto de desconfianza hacia Yahvé, una apostasía religiosa. “Esta última era evidentemente la tesis del profetismo, que, como antes había sido enemigo de la política de colaboración con Asiria, ahora, alegando los desastres de aquélla, era enemigo de la colaboración con Egipto” (Ricciotti, Historia de Israel, número 522).",
-    "7895": "Con las manos sobre la cabera: gesto con que se expresa el dolor (II Reyes 13, 19). El Señor frustrará los esfuerzos de todos aquellos en que has puesto tu confianza.",
+    "7895": "Con las manos sobre la cabeza: gesto con que se expresa el dolor (II Reyes 13, 19). El Señor frustrará los esfuerzos de todos aquellos en que has puesto tu confianza.",
     "7896": "Véase Deuteronomio 24, 4. Es notable el paralelismo de este capítulo con el 16 de Ezequiel y el 2 de Oseas. El Señor muestra su extremo furor por la infidelidad de Israel, su esposa. Hay que mirar este episodio con los ojos de un marido ofendido. ¿Qué nos parecería una esposa que dijera al marido: tú, que eres tan bueno, déjame que me vaya con otro hombre? Aquí está, decimos, todo el problema del espíritu. Porque si el esposo la colma a ella de benevolencia dándole cuanto tiene y hasta su propio ser, ese mismo amor lo lleva a querer complacerse en ella; de modo que todo podrá permitirle y consentirle, menos ese desvío. Apliquémonos esto, que es una verdadera piedra de toque para saber si amamos a Jesús. ¿Es que para divertirnos y estar alegres sentimos la necesidad de irnos con ese “otro”, que es el mundo? ¿O es que Jesús está asociado a nuestra felicidad, de modo que lo busquemos para estar alegres y tomemos en manos su Evangelio, para gozarnos en su conversación, en su “sociedad”, como Él quiere (Juan 17, 13; Lucas 10, 39 ss.; I Juan 1, 3 s.), y no solamente cuando necesitamos algo de orden temporal, o cuando tememos la muerte? En el primer caso, somos como el rico del Evangelio (Lucas 18, 24 s. y nota), es decir, somos del mundo y no tenemos amor (I Juan 2, 1S), ni podemos tenerlo porque el amor es el Espíritu Santo, y sabemos que “el mundo no puede recibirlo porque no le ve” (Juan 14, 17), o sea, no piensa ni concibe que exista esa maravillosa realidad interior, porque está absorbido y “fascinado por la bagatela” (Sabiduría 4, 12). En el segundo caso, dichosos de nosotros, pues tenemos la bienaventuranza de los ricos que no han puesto su corazón en las cosas pasajeras (Eclesiástico 31, 8 y nota) y desprecian el mundo persuadidos de poseer, desde ahora, un bien infinitamente mayor (cf. Cantar de los Cantares 8, 7 y nota). “La vida sin amor no vale nada”, dice con gran verdad un proverbio popular. ¿Y qué es el amor sino esto? ¿Qué será sin esto, nuestra vida futura? ¿Concebiríamos acaso una felicidad eterna junto a un Dios cuyo trato hoy nos fuese desagradable? No obstante ello, vuélvete a Mí: Dios no es como un esposo implacable. Aunque ofendido por la infidelidad de la esposa, hace ostentación de su misericordia, mostrando que volverá a reconocer como suyo al pueblo contaminado por la idolatría. “Dios que rechaza al pecador acoge al penitente” (San Gregorio Magno).",
     "7897": "Donde no te hayas prostituido, etc.: Alusión a la idolatría, que se llama prostitución y fornicación. Cf. Ezequiel 16, 16 y nota.",
     "7898": "Padre mío: Cf. versículo 19; Sabiduría 14, 3; Isaías 63, 16; 64, 8. Dios acepta el título y nombre de Padre, porque siempre está dispuesto a perdonar. La única condición que pone es que su pueblo se arrepienta.",
@@ -9030,7 +9050,7 @@
     "8048": "San Pablo insiste sobre esta importante y olvidada verdad (Romanos 3, 4). Véase Salmo 115, 2.",
     "8049": "Los riñones; es decir, los afectos, los pensamientos. Es una locución específicamente bíblica.",
     "8050": "Retoma el pensamiento del versículo 5: Nosotros ponemos nuestra confianza en Dios, la esperanza de Israel.",
-    "8051": "Fuente de aguas vivas: Así se llama Jesús en Juan 4, 10 ss.; 7, 37 ss. Cf. Isaías 12, 3 y nota. Su Santidad Pío XII recuerda estas cortantes palabras en la Encíclica “Sumrmi Pontificatus”, al decir: “Un sistema de educación que no respetase el recinto sagrado de la familia cristiana, protegido por la ley santa de Dios… y considerase la apostasía de Cristo y de la Iglesia como símbolo de fidelidad al pueblo o a una clase determinada, pronunciaría contra sí mismo la sentencia de condenación y experimentaría a su tiempo la ineluctable verdad de la palabra del profeta: Los que se apartan de Ti, serán escritos en el barro.”",
+    "8051": "Fuente de aguas vivas: Así se llama Jesús en Juan 4, 10 ss.; 7, 37 ss. Cf. Isaías 12, 3 y nota. Su Santidad Pío XII recuerda estas cortantes palabras en la Encíclica “Summi Pontificatus”, al decir: “Un sistema de educación que no respetase el recinto sagrado de la familia cristiana, protegido por la ley santa de Dios… y considerase la apostasía de Cristo y de la Iglesia como símbolo de fidelidad al pueblo o a una clase determinada, pronunciaría contra sí mismo la sentencia de condenación y experimentaría a su tiempo la ineluctable verdad de la palabra del profeta: Los que se apartan de Ti, serán escritos en el barro.”",
     "8052": "¿Dónde está la palabra de Yahvé? ¡Qué se cumpla! Es impresionante la similitud de este pasaje con el de II Pedro 3, 3 ss. donde el Apóstol anuncia las dudas y burlas que habrá en vísperas de la segunda venida de Cristo, precisamente cuando esa Parusía esté más próxima. Idénticas burlas e incredulidad anuncia el mismo Señor, al decir que será como en los días de Noé y en los días de Lot (Lucas 17, 26-30), y al indicarnos que cuando sucedan estas cosas podremos saber que el reino de Dios está próximo (Lucas 21, 31) y que “Él está cerca, a las puertas” (Marcos 13, 29). “Lo que os digo a vosotros lo digo a todos: ¡Velad!” (ibíd. versículo 37).",
     "8053": "Texto y sentido oscuros. En vez de día aciago dice la Vulgata el día del hombre, expresión difícil de entender. “Significa probablemente el día que un hombre fija para un juicio, y por ende, el juicio mismo; después el favor, la protección de los hombres” (Vigouroux). Cf. I Corintios 4, 3.",
     "8054": "El santo profeta toca el fondo del corazón de Dios al mostrarle que no desea mirarlo con miedo a Aquel que es su esperanza. “Muchas veces, cuando todo se cree perdido, está en verdad todo ganado y a salvo. Mucho de lo que somos, lo debemos, no a lo que hemos hecho, sino a lo que hemos padecido; no a lo que teníamos, sino a lo que nos faltaba… Si no se prensara la uva en el lagar, no habría vino” (San Agustín). “En lo grande y en lo pequeño es siempre cierto que los que siembran con lágrimas, con regocijo segarán” (Mons. Keppler, Escuela del Dolor, 84).",
@@ -9038,7 +9058,7 @@
     "8056": "La profanación del sábado provoca la cólera de Dios. Los que trabajan el día del Señor o lo profanan con los mundanos, no tienen tiempo ni gusto de asistir a los cultos divinos. La santificación del sábado data desde la creación del mundo (Génesis 2, 3), y fue inculcada muchas veces por la Ley mosaica, pero tan mal practicada como hoy en muchas partes la observancia del domingo. Véase Isaías 56, 2 y 6; 58, 13; Ezequiel 20, 16; Nehemías 13, 15 ss.; Amós 8, 5, etc.",
     "8057": "25 ss. Es muy notable esta promesa de que el trono de David habría continuado sin interrupción en caso de fidelidad al mandamiento del sábado. Cf. 22, 4; Salmo 88, 31; Isaías 35, 5 y nota. En realidad, la casa de David perdió el trono de Judá el año 587, cuando el rey Sedecías fue llevado al cautiverio. Después del cautiverio el Sumo Sacerdote empezó a tomar en sus manos, las riendas del gobierno.",
     "8058": "El fin de esta orden es mostrar al profeta el destino de su pueblo. La explicación la da el mismo Dios en el versículo 6. El alfarero es Dios; el barro, Israel; y también todos nosotros, como enseña San Pablo en Romanos 9, 20 ss. Cf. Sabiduría 15, 7; Isaías 45, 9, etc. “Las obras del soberbio van perdiéndose como agua en vasija rota” (San Gregorio Magno).",
-    "8059": "Santo Tomás expone esta doctrina mostrando que las profecías conminatorias llevan implícita la condición de que no se cumplirán en caso de arrepentimiento del pecador (Jonás 4, 11; Joel 2, 13; Judit 4, 8 ss.). Como observa San Jerónimo, “no se sigue de aquí que el hombre pueda convertirse a Dios o arrepentirse sin el socorro de la gracia. La reconciliación o justificación del hombre no tanta es obra de éste como de la gracia de Dios”. Yo me arrepiento: Aquí, como en Salmo 102, 13; Ezequiel 20, 44; 36, 23; Oseas 11, 8; Lucas 15, 11 ss., etc., hace Dios una íntima revelación de su corazón, que parece una debilidad, y que la prudencia humana hallaría sin duda de una pedagogía muy poco recomendable. Por fortuna para nosotros, Él no pide consejo a esos pedagogos, que desearían que Él no descubriese estas “imprudencias” de la excesiva bondad. El célebre orador Joaquín Ventura de Raulica, general de los Teatinos, decía con santa audacia desde su pulpito de París: “Si Dios no fuera bueno, yo no le serviría, por cierto: me buscaría otro.”",
+    "8059": "Santo Tomás expone esta doctrina mostrando que las profecías conminatorias llevan implícita la condición de que no se cumplirán en caso de arrepentimiento del pecador (Jonás 4, 11; Joel 2, 13; Judit 4, 8 ss.). Como observa San Jerónimo, “no se sigue de aquí que el hombre pueda convertirse a Dios o arrepentirse sin el socorro de la gracia. La reconciliación o justificación del hombre no tanta es obra de éste como de la gracia de Dios”. Yo me arrepiento: Aquí, como en Salmo 102, 13; Ezequiel 20, 44; 36, 23; Oseas 11, 8; Lucas 15, 11 ss., etc., hace Dios una íntima revelación de su corazón, que parece una debilidad, y que la prudencia humana hallaría sin duda de una pedagogía muy poco recomendable. Por fortuna para nosotros, Él no pide consejo a esos pedagogos, que desearían que Él no descubriese estas “imprudencias” de la excesiva bondad. El célebre orador Joaquín Ventura de Raulica, general de los Teatinos, decía con santa audacia desde su púlpito de París: “Si Dios no fuera bueno, yo no le serviría, por cierto: me buscaría otro.”",
     "8060": "Vemos aquí que también las naciones y los reinos son obra de Dios, y no simples creaciones de hombres.",
     "8061": "Es inútil (Vulgata: hemos desesperado): El sentido es: Tú predicas en vano; es demasiado tarde, estamos resueltos a seguir nuestro camino. Lo mismo está anunciado para los últimos tiempos, a pesar de las plagas del Apocalipsis (Apocalipsis 9, 21; 16, 9).",
     "8062": "Por su propio camino: He aquí el ansia de vanidad que perdió a Israel, haciéndole preferir el engañoso brillo de los paganos (Salmo 105, 35 ss.).",
@@ -9153,7 +9173,7 @@
     "8171": "A su descanso: al país prometido. Véase Salmo 94, 11; Hebreos 3, 11; 4, 3 y 5.",
     "8172": "Este texto es una exposición maravillosa del amor de Dios a su pueblo. Cf. Isaías 11, 4; 54, 7 ss.; Lucas 1, 54 s. y notas. Bien podemos aquí poner en boca de Israel como un “Cántico nuevo por las maravillas que Él hizo” (Salmo 97, 1 y nota), los afectos del Magníficat ante la asombrosa declaración de amor y las promesas que contiene todo este capítulo (cf. Ezequiel 16 y 37). Y también podemos, como en el Cantar (cf. la Introducción a dicho Libro), aprovechar y gozar, trasladándoles a nuestra alma, esos mismos sentimientos, como la novia elegida por el príncipe, que dijese a sus íntimas: “Soy feliz, amigas, soy feliz porque Él se ha fijado en mí. Él, tan bello, tan poderoso, tan magnánimo, y sobre todo tan bueno, se ha fijado en mí que no soy nada, que no le traigo más que mi persona dichosa y agradecida. Y ahora todos me llamarán afortunada, y rica, y princesa, y todo eso será por las maravillas que Él me ha hecho. Porque Él prefiere siempre a los débiles, y me ha elegido, de puro bondadoso, para poder protegerme al ver mi incapacidad. Porque ésa es la característica de su corazón: preferir a los que no son nada, y levantar al pobre del estiércol para ponerlo entre los príncipes” (Salmo 112, 7 y nota). Con amor eterno: Hay en Dios un amor infinito que desea comunicarse. “Dios es en las cosas espirituales lo que el sol en las cosas sensibles, dice San Gregorio Nacianceno. Así como el sol lanza por todas partes sus rayos bienhechores, a fin de iluminar, calentar, vivificar, fecundizar la naturaleza, así Dios derrama sobre todas las criaturas y especialmente sobre los ángeles y los hombres, los divinos rayos de su beneficencia a fin de ilustrarlos con la luz de su sabiduría, inflamarlos con su amor, vivificarlos con la vida de la gracia y la de la gloria” (Distich). El amor con que Dios ama a su pueblo, trae por consecuencia el perdón de la apostasía en que tantas veces incurrieron. “Esta idea del perdón es fundamental en la restauración del pueblo y del mundo. Porque, como el pecado excitó la cólera de Dios y trajo el castigo sobre los delincuentes, así a las bendiciones divinas es preciso que preceda la desaparición del pecado y la reconciliación. Pero hay una diferencia entre lo uno y lo otro: la cólera de Dios no se excita por sí, es el pecado del pueblo quien la excita; mas el perdón no tiene su causa en el hombre, sino en la bondad y misericordia de Dios. Como en el orden físico el hombre puede darse la muerte, pero es incapaz de volver a la vida, así en el orden espiritual puede acarrearse el castigo, pero no merecer la misericordia y el perdón” (Colunga). Véase Isaías 4, 2-4; 43, 22, 25; Miqueas 7, 18-20.",
     "8173": "Véase Isaías 62, 9; 65, 21.",
-    "8174": "Efraím: el reino de Israel, que se había separado del Templo de Jerusalén haciéndose dos becerros en Betel y Dan, peregrinará de nuevo a Jerusalén, al Templo del Señor. Este pasaje significa que no habrá más cisma entre Israel y Judá. Véase la parábola de Ezequiel 37, 16gss.",
+    "8174": "Efraím: el reino de Israel, que se había separado del Templo de Jerusalén haciéndose dos becerros en Betel y Dan, peregrinará de nuevo a Jerusalén, al Templo del Señor. Este pasaje significa que no habrá más cisma entre Israel y Judá. Véase la parábola de Ezequiel 37, 16 ss.",
     "8175": "El Primero de los Pueblos (Vulgata: contra caput gentium): Todos los pueblos se regocijarán cuando vuelva Jacob. Es obvio el sentido mesiánico. La jaculatoria final está desarrollada en la gran oración del Eclesiástico capítulo 36. El resto de Israel: término frecuentemente usado en los libros proféticos. Dios, aunque castiga los crímenes de su pueblo, no quiere destruirlo por completo, porque, como dice San Pablo, “las promesas de Dios son inmutables” (Romanos 11, 29). Un residuo se conservará y se convertirá, según el mismo Apóstol (Romanos 11, 26). Isaías expresa esta esperanza mesiánica, dando, por orden de Yahvé a uno de sus hijos el nombre de Schearyaschub, que significa: un resto volverá, o sea, se convertirá. Cf. 6, 13; 10, 21; 11, 11; Miqueas 5, 3; Sofonías 3, 13, etc.",
     "8176": "El mismo Dios los conducirá, como un pastor, a la nueva Sión y los cuidará como un padre. En realidad Efraím no volvió del destierro, por lo cual esta profecía se cumplirá al fin de los tiempos, cuando las doce tribus se incorporen a la grey de Cristo. Véase Juan 10, 16; Isaías 40, 11; 66, 18; Ezequiel 34, 12 ss.",
     "8177": "Los dones materiales son imágenes de las bendiciones mesiánicas. Véase Ezequiel 30, 30. 14. Saciaré, etc.: “El pueblo nuevo, tan piadoso como próspero, ofrecerá tal cantidad de sacrificios, que la parte reservada a los sacerdotes será riquísima. Cf. Levítico 3, 31-34. Por lo mismo la raza sacerdotal será bendecida de una manera particular” (Cardenal Gomá, Salterio, pág. 321).",
@@ -9347,7 +9367,7 @@
     "8365": "41 ss. Véase 6, 22-24, donde este texto se aplica a los babilonios que marchan contra Judá. Aquí se aplica a los reyes que van a destruir a Babilonia.",
     "8366": "44 ss. Véase 49. 19-21. donde las mismas amenazas son dirigidas contra Edom.",
     "8367": "Texto dudoso. Contra los moradores de Caldea: San Jerónimo vierte: sobre sus moradores que alearon su corazón contra Mí. Es ésta la traducción literal. Las letras que Corresponden a “alzaron su corazón contra Mí” han de leerse, según los rabinos, con aplicación del alfabeto mágico (atbasch). De esta manera se da el nombre de Caldea. Cf. el nombre de Sesac que corresponde a la misma regla (versículo 41; 25, 26 y nota).",
-    "8368": "Israel no es como una viuda que no tenga protector. El Santo de Israel, Dios, protegerá a su pueblo como el esposo a la1 esposa.",
+    "8368": "Israel no es como una viuda que no tenga protector. El Santo de Israel, Dios, protegerá a su pueblo como el esposo a la esposa.",
     "8369": "Véase en la nota al Salmo 136, 8 el notable paralelismo de este capítulo con lo relativo a la Babilonia del Apocalipsis.",
     "8370": "Babilonia era un cáliz de oro en la mano de Yahvé: El cáliz es símbolo de la ira y del castigo. Quiere decir, que la ciudad de Babilonia era el instrumento de la ira de Dios que desolaba y oprimía a muchas naciones, mas al fin le toca a ella beber el cáliz que daba de beber a otros. Ésta es la suerte de los grandes de este mundo: ser instrumento en Su mano, y después desaparecer como si jamás hubiesen existido. Cáliz de oro se llama Babel por sus inmensas riquezas. Véase 25, 15; 49, 12; Isaías 45, 2 s. y nota.",
     "8371": "Bálsamo: Se dice esto en sentido irónico. Véase 8, 22; 46, 11.",
@@ -9374,6 +9394,6 @@
     "8392": "Véase 39, 9 s.",
     "8393": "Era imposible pesar el bronce: Tan grande fue el botín que hicieron. Cf. III Reyes 7, 15 ss. y 47; IV Reyes 16, 17.",
     "8394": "Texto dudoso: Bover-Cantera vierte: Las granadas eran noventa y seis, al aire. Por su parte, Nácar-Colunga: Las granadas eran noventa y seis, pendientes.",
-    "8395": "Evil-Merodac, en babilónico Amilmarduk, fue sucesor de Nabucodonosor. Levantó la cabeza de Jeconías (cf. IV Reyes 25, 27-30), es decir, le dio la libertad, aunque lo guardase en palacio. Esta benevolencia del rey de Babilonia para con el rey de Judá procedía, según tradición judía, de que habían hecho amistad en la cárcel donde aquél había estado encerrado por su padre. Gracias a esto se conservó con Jeconías la estirpe de David, tal como el Evangelio nos la presenta en la genealogía de Jesús (véase Mateo l, 12 ss.; Lucas 1, 32)."
+    "8395": "Evil-Merodac, en babilónico Amilmarduk, fue sucesor de Nabucodonosor. Levantó la cabeza de Jeconías (cf. IV Reyes 25, 27-30), es decir, le dio la libertad, aunque lo guardase en palacio. Esta benevolencia del rey de Babilonia para con el rey de Judá procedía, según tradición judía, de que habían hecho amistad en la cárcel donde aquél había estado encerrado por su padre. Gracias a esto se conservó con Jeconías la estirpe de David, tal como el Evangelio nos la presenta en la genealogía de Jesús (véase Mateo 1, 12 ss.; Lucas 1, 32)."
   }
 }

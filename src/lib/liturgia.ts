@@ -188,7 +188,7 @@ export function parseCitation(raw: string): Citation | null {
 
 /**
  * Versículos de un tramo. Si falta el número inicial, empieza en el anterior:
- * el scraper dejó algunos versículos unidos al previo (Jn 2,3 está en el 2,2).
+ * al origen le faltan algunos versículos (Gn 17,24; 42,31; 43,13).
  */
 export function selectVerses<V extends { number: number }>(verses: V[], { from, to }: Segment): V[] {
   const start = Math.max(...verses.map((v) => v.number).filter((n) => n <= from));

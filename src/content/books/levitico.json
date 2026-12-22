@@ -148,16 +148,26 @@
         },
         {
           "number": 5,
-          "text": "Y si tu oblación fuere ofrenda hecha en sartén, será de flor de harina, sin levadura, amasada con aceite; la desmenuzarás, y derramarás sobre ella aceite; pues es ofrenda.",
+          "text": "Y si tu oblación fuere ofrenda hecha en sartén, será de flor de harina, sin levadura, amasada con aceite;",
           "footnoteRefs": []
         },
         {
           "number": 6,
-          "text": "Y si tu oblación fuere ofrenda cocida en olla, será de flor de harina con aceite, elevarás la ofrenda así preparada a Yahvé y la entregarás al sacerdote, el cual la llevará al altar.",
+          "text": "la desmenuzarás, y derramarás sobre ella aceite; pues es ofrenda.",
+          "footnoteRefs": []
+        },
+        {
+          "number": 7,
+          "text": "Y si tu oblación fuere ofrenda cocida en olla, será de flor de harina con aceite,",
           "footnoteRefs": []
         },
         {
           "number": 8,
+          "text": "elevarás la ofrenda así preparada a Yahvé y la entregarás al sacerdote, el cual la llevará al altar.",
+          "footnoteRefs": []
+        },
+        {
+          "number": 9,
           "text": "El sacerdote tomará de la ofrenda la parte destinada para recuerdo y la quemará sobre el altar. Es un sacrificio de combustión, de olor grato a Yahvé.",
           "footnoteRefs": []
         },
@@ -1747,7 +1757,7 @@
         },
         {
           "number": 36,
-          "text": "Solarnente las fuentes y cisternas, donde se recogen las aguas, permanecerán limpias, mas el que tocare sus cadáveres quedará inmundo.",
+          "text": "Solamente las fuentes y cisternas, donde se recogen las aguas, permanecerán limpias, mas el que tocare sus cadáveres quedará inmundo.",
           "footnoteRefs": []
         },
         {
@@ -2253,7 +2263,7 @@
         },
         {
           "number": 9,
-          "text": "El día séptimo se raerá todo su pelo, sus cabellos, su barba, sus cejas; en fin, raerá todo su pelo; lavara también sus vestidos, bañará su cuerpo en agua, y quedará limpio.",
+          "text": "El día séptimo se raerá todo su pelo, sus cabellos, su barba, sus cejas; en fin, raerá todo su pelo; lavará también sus vestidos, bañará su cuerpo en agua, y quedará limpio.",
           "footnoteRefs": []
         },
         {
@@ -2295,12 +2305,12 @@
         },
         {
           "number": 17,
-          "text": "Con el resto del aceite que tiene en la palma de su mano untará el sacerdote el lóbulo de la oreja derecha del que se purifica, el pulgar de su mano derecha y el dedo gordo de su pie derecho, por encima de la sangre de la victima expiatoria.",
+          "text": "Con el resto del aceite que tiene en la palma de su mano untará el sacerdote el lóbulo de la oreja derecha del que se purifica, el pulgar de su mano derecha y el dedo gordo de su pie derecho, por encima de la sangre de la víctima expiatoria.",
           "footnoteRefs": []
         },
         {
           "number": 18,
-          "text": "El resto del aceite que queda en la mano del sacerdote, se echara sobre la cabeza del que se purifica, y el sacerdote hará expiación por él ante Yahvé.",
+          "text": "El resto del aceite que queda en la mano del sacerdote, se echará sobre la cabeza del que se purifica, y el sacerdote hará expiación por él ante Yahvé.",
           "footnoteRefs": []
         },
         {
@@ -2337,7 +2347,7 @@
         },
         {
           "number": 25,
-          "text": "Y después de haber inmolado el cordero del sacrificio por la culpa, tomará el sacerdote de la sangre de la victima expiatoria y la pondrá sobre el lóbulo de la oreja derecha del que se purifica, sobre el pulgar de su mano derecha, y sobre el dedo gordo de su pie derecho.",
+          "text": "Y después de haber inmolado el cordero del sacrificio por la culpa, tomará el sacerdote de la sangre de la víctima expiatoria y la pondrá sobre el lóbulo de la oreja derecha del que se purifica, sobre el pulgar de su mano derecha, y sobre el dedo gordo de su pie derecho.",
           "footnoteRefs": []
         },
         {
@@ -2449,7 +2459,7 @@
         },
         {
           "number": 47,
-          "text": "El que durmiere en aquella casa lavará sus vestidos; y también el que comiere en esa casa lavara sus vestidos.",
+          "text": "El que durmiere en aquella casa lavará sus vestidos; y también el que comiere en esa casa lavará sus vestidos.",
           "footnoteRefs": []
         },
         {
@@ -3962,7 +3972,7 @@
         },
         {
           "number": 10,
-          "text": "“Habla a los hijos de Israel y diles: Cuando, después de entrar en el país que Yo os daré, segareis allí la mies llevareis una gavilla, como primicias de vuestra siega, al sacerdote,",
+          "text": "“Habla a los hijos de Israel y diles: Cuando, después de entrar en el país que Yo os daré, segareis allí la mies llevaréis una gavilla, como primicias de vuestra siega, al sacerdote,",
           "footnoteRefs": [
             856
           ]
@@ -4260,7 +4270,7 @@
         },
         {
           "number": 15,
-          "text": "Y dirás a los hijos de Israel estas palabras: “Cualquier hombre que maldijere a su Dios llevara sobre sí su pecado.",
+          "text": "Y dirás a los hijos de Israel estas palabras: “Cualquier hombre que maldijere a su Dios llevará sobre sí su pecado.",
           "footnoteRefs": []
         },
         {
@@ -4673,7 +4683,7 @@
         },
         {
           "number": 6,
-          "text": "Yo daré paz al país, y dormiréis sin que nadie os espante; haré desaparecer del país las bestias feroces, y la espada no pasara por vuestra tierra.",
+          "text": "Yo daré paz al país, y dormiréis sin que nadie os espante; haré desaparecer del país las bestias feroces, y la espada no pasará por vuestra tierra.",
           "footnoteRefs": []
         },
         {
@@ -5120,8 +5130,8 @@
     }
   ],
   "footnotes": {
-    "724": "El culto que la humanidad tiene que tributar al Ser supremo, debe manifestarse en actos exteriores, especialmente en forma de sacrificios que el hombre ofrece a Dios. “Es el sacrificio el acto más importante de la religión y se halla en casi todas las religiones. Santo Tomás llega a tenerlo como una manifestación religiosa impuesta por la ley natural, que Dios imprimió en el alma humana. Por el sacrificio rinde el hombre homenaje a Dios, reconociendo su soberano dominio, busca conciliarse su gracia, obtener el perdón de sus ofensas y alcanzar favores del Señor que ejerce su dominio sobre todas las cosas” (Nácar-Colunga). San Pablo nos descubre en Romanos 10, 4, que el fin de toda la Ley antigua, y por ende también de los sacrificios aquí prescritos, es Jesucristo. Todos los sacrificios, sobre todo el holocausto, son figuras del único sacrificio de Cristo, el cual agradó a Dios infinitamente más que todos los sacrificios y ofrendas de la humanidad entera. Para entender el profundo sentido del sacrificio de Cristo hay que leer los capítulos 9 y 10 de la Carta a los Hebreos. Los sacrificios del Antiguo Testamento conferían la justicia legal, limpiando a los israelitas de las impurezas levíticas, eran pruebas de fe, adoración, amor y arrepentimiento, y por eso indispensables para obtener la remisión de los pecados. Por eso dice San Pablo: “Sin efusión de sangre no hay remisión” (Hebreos 9, 22). Mas ésa virtud no radicaba en las victimas y ofrendas, pues “es imposible que con sangre de toros y machos cabríos se borren los pecados” (Hebreos 10, 4). Esa virtud radicaba solamente en la fe en el futuro Redentor y en la unión espiritual con el sacrificio mesiánico. Ganado mayor, o sea, vacuno; ganado menor: ovino y caprino.",
-    "725": "3 ss. Holocausto significa “quemado enteramente”. Este término se usa de todas las victimas consumidas completamente por el fuego sobre el altar de los holocaustos. El ritual del holocausto consistía en la imposición de las manos, la inmolación y aspersión de la sangre y la combustión de la víctima. La imposición de las manos da a entender que el dueño de la víctima la ofrece a Dios en substitución de su propia persona; el significado de la aspersión de la sangre se explica en Levítico 17, 11: “La vida de la carne está en la sangre”. Con la sangre del animal el oferente entrega a Dios su propia vida. En la combustión de la víctima se expresa el supremo dominio de Dios, porque el fuego que consume la víctima representa a Dios. “El Señor Dios es un fuego devorador” (Deuteronomio 4, 24). y Él mismo se manifiesta como llama de fuego (Éxodo 3, 2; 13, 21; Malaquías 3, 2).",
+    "724": "El culto que la humanidad tiene que tributar al Ser supremo, debe manifestarse en actos exteriores, especialmente en forma de sacrificios que el hombre ofrece a Dios. “Es el sacrificio el acto más importante de la religión y se halla en casi todas las religiones. Santo Tomás llega a tenerlo como una manifestación religiosa impuesta por la ley natural, que Dios imprimió en el alma humana. Por el sacrificio rinde el hombre homenaje a Dios, reconociendo su soberano dominio, busca conciliarse su gracia, obtener el perdón de sus ofensas y alcanzar favores del Señor que ejerce su dominio sobre todas las cosas” (Nácar-Colunga). San Pablo nos descubre en Romanos 10, 4, que el fin de toda la Ley antigua, y por ende también de los sacrificios aquí prescritos, es Jesucristo. Todos los sacrificios, sobre todo el holocausto, son figuras del único sacrificio de Cristo, el cual agradó a Dios infinitamente más que todos los sacrificios y ofrendas de la humanidad entera. Para entender el profundo sentido del sacrificio de Cristo hay que leer los capítulos 9 y 10 de la Carta a los Hebreos. Los sacrificios del Antiguo Testamento conferían la justicia legal, limpiando a los israelitas de las impurezas levíticas, eran pruebas de fe, adoración, amor y arrepentimiento, y por eso indispensables para obtener la remisión de los pecados. Por eso dice San Pablo: “Sin efusión de sangre no hay remisión” (Hebreos 9, 22). Mas ésa virtud no radicaba en las víctimas y ofrendas, pues “es imposible que con sangre de toros y machos cabríos se borren los pecados” (Hebreos 10, 4). Esa virtud radicaba solamente en la fe en el futuro Redentor y en la unión espiritual con el sacrificio mesiánico. Ganado mayor, o sea, vacuno; ganado menor: ovino y caprino.",
+    "725": "3 ss. Holocausto significa “quemado enteramente”. Este término se usa de todas las víctimas consumidas completamente por el fuego sobre el altar de los holocaustos. El ritual del holocausto consistía en la imposición de las manos, la inmolación y aspersión de la sangre y la combustión de la víctima. La imposición de las manos da a entender que el dueño de la víctima la ofrece a Dios en substitución de su propia persona; el significado de la aspersión de la sangre se explica en Levítico 17, 11: “La vida de la carne está en la sangre”. Con la sangre del animal el oferente entrega a Dios su propia vida. En la combustión de la víctima se expresa el supremo dominio de Dios, porque el fuego que consume la víctima representa a Dios. “El Señor Dios es un fuego devorador” (Deuteronomio 4, 24). y Él mismo se manifiesta como llama de fuego (Éxodo 3, 2; 13, 21; Malaquías 3, 2).",
     "726": "De olor grato a Yahvé: No es un simple antropomorfismo, como si Dios necesitara del olor de los sacrificios de combustión; es más bien expresión de la complacencia que el Padre tiene puesta en el Hijo, cuya figura y tipo son todos estos sacrificios.",
     "727": "Retorcerle con las uñas la cabeza: Texto diversamente traducido. El sentido es: quebrar el hueso entre el cuerpo y la cabeza sin separar ésta de aquél.",
     "728": "Oblación (en hebreo minjah) es el nombre de los sacrificios incruentos, especialmente de las ofrendas vegetales. El aceite es símbolo del Espíritu Santo. Cristo fue ungido por el Espíritu Santo (Juan 1, 32; 6, 27); de ahí su nombre, que significa “el Ungido”. El incienso simboliza las oraciones que suben al cielo como el olor del incienso (Apocalipsis 5, 8; 8, 3 ss.).",
@@ -5169,7 +5179,7 @@
     "770": "Alzando las manos hacia el pueblo lo bendijo: Bendecir al pueblo y hacer expiación por el mismo (versículo 7), es decir, rogar por la grey, son obligaciones inseparablemente unidas al ministerio del sacerdote. “Lloren los sacerdotes, los ministros del Señor, entre el atrio y el altar, dice el profeta Joel, y exclamen: Perdona, Señor, perdona a tu pueblo” (Joel 2, 17). Cf. el ejemplo del Sumo Sacerdote Onías en II Macabeos 15, 14. “Son poderosos en obras y palabras los sacerdotes fervorosos y asiduos en la oración” (San Bernardo, Serm. de tribus ordin.).",
     "771": "La gloria de Yahvé se apareció a todo el pueblo: No sabemos cómo se realizó esta aparición; se refiere tal vez al fuego que consumió el holocausto (versículo 24).",
     "772": "Cf. 1, 3; 6, 9 y notas. Este fuego se conservaba con el mayor cuidado. Cuando Salomón consagró el Templo de Jerusalén, se reiteró el milagro; y después del cautiverio, con motivo de la consagración del segundo Templo, el fuego volvió a bajar del cielo (II Macabeos 1, 18 ss.). En el culto de la Nueva Ley el fuego representa al Espíritu Santo, que en esa forma descendió el día de Pentecostés (Hechos 2, 3).",
-    "773": "1 ss. Un fuego extraño: Admiremos en este capitulo cuánto vale ante Dios la santidad del Santuario y el estricto cumplimiento de los deberes sacerdotales. El pecado de Nadab y Abiú, los dos hijos mayores de Aarón, consistió probablemente en emplear fuego común en vez del fuego del altar de los holocaustos (cf. 16, 1). La mayoría de los Padres e intérpretes creen con razón que lo hicieron por olvido o falta de experiencia; otros, en cambio, fundándose en el versículo 9, sospechan que estuvieron embriagados. Véase para ilustración. Colosenses 2, 23 y nota.",
+    "773": "1 ss. Un fuego extraño: Admiremos en este capítulo cuánto vale ante Dios la santidad del Santuario y el estricto cumplimiento de los deberes sacerdotales. El pecado de Nadab y Abiú, los dos hijos mayores de Aarón, consistió probablemente en emplear fuego común en vez del fuego del altar de los holocaustos (cf. 16, 1). La mayoría de los Padres e intérpretes creen con razón que lo hicieron por olvido o falta de experiencia; otros, en cambio, fundándose en el versículo 9, sospechan que estuvieron embriagados. Véase para ilustración. Colosenses 2, 23 y nota.",
     "774": "Aarón enmudecía: “El silencio de Aarón, después que el castigo de Dios hubo alcanzado a sus hijos, es más elocuente de lo que podrían ser las palabras. No pide cuenta del porqué del castigo, ni del de sus hijos, ni del suyo propio, pues castigo que cae sobre los hijos siempre es también castigo para los padres. Como sacerdote podía valorar mejor que cualquier otro lo abominable del proceder de sus hijos. El mismo tampoco se sintió libre de culpa; surgió en su mente su propia traición, el becerro de oro: traición a Dios y traición al pueblo. ¿No resonaba todavía en sus oídos el reproche de Moisés?: “¿Qué te ha hecho este pueblo para que le hayas acarreado tan gran pecado?” (Éxodo 32, 21). No murmuró contra Dios, ni se quejó. Aceptó el castigo, por doloroso que fuese (cf. versículo 19); lo aceptó tal como Dios lo había mandado, sin pedir la vida de sus hijos en cambio de la suya” (Elpis). He de ser santificado; es decir, tratado santamente. Cf. la primera petición del Padrenuestro, donde “santificar” tiene el mismo sentido (Mateo 6, 9 y nota).",
     "775": "La prohibición de tomar bebidas alcohólicas se limita al ejercicio del ministerio sacerdotal. Fuera del servicio podían tomarlas.",
     "776": "Enseñar a los hijos de Israel: Los levitas y sacerdotes estaban encargados de adoctrinar al pueblo (cf. Deuteronomio 17, 10 s.; Malaquías 2, 7). “El verdadero conocimiento, la verdadera ciencia, dice San Jerónimo, consiste en saber la Ley, comprender los profetas y creer en el Evangelio”. Y San Ambrosio afirma: “La ciencia del sacerdote es la de la Ley de Dios o sea la inteligencia de las Santas Escrituras: éstas son el libro sacerdotal. ¡Desgraciados los tiempos en que este libro sacerdotal fuese el menos estudiado por los sacerdotes!” El Papa Benedicto XV exige a los sacerdotes de la Nueva Alianza que tengan constante contacto con la Sagrada Escritura (Encíclica “Spiritus Paraclitus”).",
@@ -5179,11 +5189,11 @@
     "780": "Se trata del macho cabrío ofrecido por el pueblo (9, 15). Según el precepto (6, 24) los sacerdotes tenían que comer ciertas partes de las víctimas, que se ofrecían por el pecado, para indicarles que, cargando sobre sí mismos la iniquidad del pecador, rogasen por él ante el Señor.",
     "781": "Notemos la suavidad de Dios que siempre tiene presente nuestra debilidad y se compadece de ella —como lo hizo ante las quejas de Job— cuando ve que no hay soberbia. Recuérdese el llanto de Jesús al ver llorar a María por la muerte de su hermano Lázaro (Juan 11, 33).",
     "782": "Comienzan aquí las leyes de purificación. “Ninguna clase de leyes influyó sobre la vida del pueblo hebreo en forma tan general como las reglas sobre pureza e impureza y la distinción entre lo puro o legal y lo impuro o ilegal. Por medio de estas reglas la Ley invadió los hogares de los judíos, puso restricciones al hombre en su alimentación y bebida, limitó su actividad y lo hizo responsable aun de las acciones que cometía en sueños” (Steinmueller, Introducción General, p. 355).",
-    "783": "El que ciertos animales sean llamados impuros, se explica porque algunos tienen especial relación con la muerte y la putrefacción. Otros son prohibidos por ser sucios, como el cerdo, o ser su carne nociva a la salud; otros por emplearse en los sacrificios de los paganos. Observa a este respecto San Agustín, que algunos animales no son inmundos por naturaleza, sino por lo que simbolizan. La Epístola de Bernabé enseña que la aceptación de los rumiantes significa que el israelita debe estar siempre rumiando la Palabra de Dios (cf. Salmo 118,11; Lucas 2, Si y 11, 28), y los de pezuña hendida en dos nos muestran que con un ojo hay que estar siempre contemplando “la esperanza del siglo santo”. En todo caso es falso ver en la clasificación de los anímales puros e impuros una simple medida sanitaria.",
+    "783": "El que ciertos animales sean llamados impuros, se explica porque algunos tienen especial relación con la muerte y la putrefacción. Otros son prohibidos por ser sucios, como el cerdo, o ser su carne nociva a la salud; otros por emplearse en los sacrificios de los paganos. Observa a este respecto San Agustín, que algunos animales no son inmundos por naturaleza, sino por lo que simbolizan. La Epístola de Bernabé enseña que la aceptación de los rumiantes significa que el israelita debe estar siempre rumiando la Palabra de Dios (cf. Salmo 118,11; Lucas 2, Si y 11, 28), y los de pezuña hendida en dos nos muestran que con un ojo hay que estar siempre contemplando “la esperanza del siglo santo”. En todo caso es falso ver en la clasificación de los animales puros e impuros una simple medida sanitaria.",
     "784": "En realidad, la liebre no rumia, aunque hace con su boca los mismos movimientos que los rumiantes. De ahí la prohibición de comerla. Algunos creen que se trata de otro animal. Es de notar que muchas denominaciones zoológicas de este capítulo son discutibles, por lo cual varían las traducciones, tanto antiguas como modernas.",
     "785": "Es muy difícil identificar estas cuatro clases de langostas, porque faltan en nuestra lengua las denominaciones correspondientes. Según Crampón la primera (en hebreo “arbeh”) sería la langosta ordinaria, la segunda (“solam”), una langosta chica, pero devoradora. La tercera y cuarta (“hargol” y “hagab”) no tenían alas. Con tales langostas se alimentaba San Juan Bautista (Mateo 3, 4).",
     "786": "La contaminación no sólo se refiere al cuerpo sino que afecta también el alma. La prohibición de tocar o comer animales impuros recordaba a los israelitas la necesidad de vivir santamente y conservar la pureza del alma. San Pedro cita este pasaje diciendo: “Escrito está: santos seréis porque yo soy santo” (I Pedro 1, 16). En Mateo 5, 48, Jesús nos pone al Padre celestial como ideal de nuestra perfección, y en Lucas 6, 36 nos exhorta a ser misericordiosos como el Padre es misericordioso. La Iglesia recoge esta doctrina en su Liturgia al decir que la manifestación más hermosa de la divina Omnipotencia consiste en perdonar y hacer misericordia (Oración de la Dom. X de Pentecostés). Cf. I Tesalonicenses 4, 7 y nota.",
-    "787": "El concepto de la impureza legal de la parturienta no era cosa extraña en la antigüedad. “Parece a primera vista extraño que el parto haga a la mujer impura, cuando la fecundidad es mirada en la Ley como una bendición de Dios” (Nacar-Colunga). Claro está que no es consecuencia de una falta moral, pero no es de olvidar que en esta impureza, como observa ya San Agustín, se manifiesta la mancha del pecado original. Las ceremonias en este capítulo mencionadas las realizó también la Virgen, aunque era santísima, porque quería cumplir con la Ley (Lucas 2, 22 ss.).",
+    "787": "El concepto de la impureza legal de la parturienta no era cosa extraña en la antigüedad. “Parece a primera vista extraño que el parto haga a la mujer impura, cuando la fecundidad es mirada en la Ley como una bendición de Dios” (Nácar-Colunga). Claro está que no es consecuencia de una falta moral, pero no es de olvidar que en esta impureza, como observa ya San Agustín, se manifiesta la mancha del pecado original. Las ceremonias en este capítulo mencionadas las realizó también la Virgen, aunque era santísima, porque quería cumplir con la Ley (Lucas 2, 22 ss.).",
     "788": "Véase Lucas 2, 21; Juan 7, 22. Cf. Génesis 17, 10 ss. y nota.",
     "789": "Sacrificio por el pecado: Así se llamaba este sacrificio, aunque la impureza no era pecado personal. Cf. 4, 2 y nota.",
     "790": "Véase Lucas 2, 24. ¡María Santísima llevó la ofrenda más pobre!",
@@ -5248,7 +5258,7 @@
     "849": "El pan de su Dios: Admiremos esta expresión de cariño paternal. ¡El mismo Dios jubila a los sacerdotes que por defectos corporales no pueden trabajar en el Santuario, y los hace participar en las oblaciones ofrecidas a Él! (Cf. versículo 17 y nota.)",
     "850": "1 ss. Los preceptos de este capítulo se refieren a los sacerdotes, los que como ministros del Santuario tenían el derecho de vivir del mismo, pues “el obrero es acreedor a su salario”, como dice Jesús al dar a los apóstoles la misión de predicar (Mateo 10, 10). San Pablo, que personalmente renunciaba a todos los emolumentos del ministerio apostólico, reconoce ese mismo principio para sus compañeros; pues dice: “¿No sabéis que los que desempeñan funciones sagradas, viven del Templo, y los que sirven al altar, del altar participan? Así también ha ordenado el Señor que los que anuncian el Evangelio, vivan del Evangelio” (I Corintios 9. 13 s.).",
     "851": "Para que no mueran en el Santuario como Nadab y Abiú. Cf. capítulo 10.",
-    "852": "Los cargarían, etc.: ¡Qué verdad tan tremenda! El pueblo participa en la maldad de los sacerdotes de la misma manera que es participe de sus bendiciones. ¿No dice lo mismo el refrán: “Qualis rex, talis grex”? Meditemos en lo que dice Yahvé a los sacerdotes por medio del profeta Malaquías: “Vosotros habéis escandalizado a muchísimos, haciéndoles violar la Ley… por eso también Yo os he hecho despreciables y viles delante de todo el pueblo” (Malaquías 2, 8 s.). El sacerdote que desprecia la Ley de Dios, es objeto del desprecio del pueblo.",
+    "852": "Los cargarían, etc.: ¡Qué verdad tan tremenda! El pueblo participa en la maldad de los sacerdotes de la misma manera que es partícipe de sus bendiciones. ¿No dice lo mismo el refrán: “Qualis rex, talis grex”? Meditemos en lo que dice Yahvé a los sacerdotes por medio del profeta Malaquías: “Vosotros habéis escandalizado a muchísimos, haciéndoles violar la Ley… por eso también Yo os he hecho despreciables y viles delante de todo el pueblo” (Malaquías 2, 8 s.). El sacerdote que desprecia la Ley de Dios, es objeto del desprecio del pueblo.",
     "853": "Nótese la compasión y humanidad con los animales que no son olvidados en esta Ley divina. En muchos otros pasajes de la Sagrada Escritura se dan preceptos en beneficio de ellos, p. ej. Éxodo 23, 11 y 19; Deuteronomio 22, 1, 4, 6. Era para fomentar en el corazón de los hombres la bondad y ternura, porque los que no tienen compasión de los animales tampoco la tienen para con sus hermanos.",
     "854": "1 ss. Este capítulo está dedicado a las fiestas que los israelitas tenían que celebrar año tras año. Primero se inculca la celebración del sábado, que para los israelitas era uno de los mandamientos más santos, como para los cristianos lo es el domingo o día del Señor. Cf. Éxodo 20, 8; 31, 12 ss.; 35, 1 ss. Asamblea santa: en el Santuario, con sacrificios y con oblaciones.",
     "855": "5 ss. La fiesta de Pascua se celebraba el catorce de Nisán (marzo-abril) en recuerdo de la liberación de la esclavitud de Egipto. En ese día cada padre de familia tenía que reunir a la gente de su casa fara comer el cordero pascual. Sobre el rito véase Éxodo 12, 1 ss. El cordero era figura de Jesucristo (Juan 1, 29), que ese mismo día —el catorce de Nisán— en que los judíos sacrificaron el cordero pascual, fue inmolado en el altar de la Cruz. En el Nuevo Testamento Cristo es representado como el cumplimiento del sentido espiritual de esta fiesta, pues como dice San Pedro, somos redimidos, no con oro o plata, sino “con la sangre preciosa de Cristo como de cordero sin tacha y sin mancha” (I Pedro 1, 19). Cf. I Corintios 5, 7. A la fiesta de Pascua seguía la de los Ácimos que duraba siete días, durante los cuales estaba prohibido comer pan con levadura, porque la levadura es símbolo de corrupción y del pecado. Véase sobre esto la nota a 2, 11. Cf. I Corintios 5, 6ss.; II Corintios 7, 1; Gálatas 5, 7 ss. La fiesta de los Ácimos significaba a Cristo como pan de vida (Juan 6, 48), que no está sometido a la corrupción sino que, al contrario, es germen de la vida eterna, “pues el que come este pan vivirá eternamente” (Juan 6, 58).",
