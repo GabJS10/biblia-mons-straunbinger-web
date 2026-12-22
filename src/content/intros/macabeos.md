@@ -3,9 +3,9 @@ title: Introducción a los Macabeos
 book: 1-macabeos
 ---
 
-# I Macabeos
+## I Macabeos
 
-## Introducción
+### Introducción
 
 Los dos Libros de los Macabeos son los últimos del Antiguo Testamento, cronológicamente posteriores a los de Esdras y Nehemías, que señalan el retorno de Babilonia. Han recibido su nombre del tercer hijo del sacerdote Matatías: Judas, a quien por su valentía fue dado el sobrenombre de **“Makkébet” (martillo)**. Ese apodo pasó a los hermanos de Judas y a toda su familia, que antiguamente se llamaba de los Hasmoneos, por Hasmonai, bisabuelo de Matatías.
 

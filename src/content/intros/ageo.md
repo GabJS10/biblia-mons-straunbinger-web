@@ -3,13 +3,13 @@ title: Introducción a Ageo
 book: ageo
 ---
 
-# Ageo
+## Ageo
 
 Con Ageo (en hebreo _Haggai_) empieza el período postexílico de la profecía de Israel, en el cual le acompañará Zacarías y le sucederá, casi un siglo más tarde, Malaquías.
 
 Como muchos otros de los Profetas Menores, Ageo no es conocido más que por algunas pocas noticias. Sus cuatro discursos se refieren todos al **segundo año de Darío I (520 a. C.)**, y fueron pronunciados en menos de cuatro meses (cf. 1, 1; 2, 11 y 21).
 
-## Contexto histórico
+### Contexto histórico
 
 Su nombre, como el de Zacarías, se menciona en Esdras 5, 1 y 6, 14, y allí vemos, como en los profetas anteriores, el ambiente decaído de los “restos” de Israel vueltos de Babilonia (tribus de Judá y Benjamín), que estos enviados de Dios trataron de levantar en aquel período, y que tan lejos estaba de la restauración soñada según los vaticinios de los profetas.
 
@@ -19,7 +19,7 @@ En el orden político Israel estaba sometido a la tiranía extranjera; en el rel
 
 Véase Esdras 1, 2 y nota.
 
-## Los cuatro discursos de Ageo
+### Los cuatro discursos de Ageo
 
 En el **primer discurso (1, 2-2, 1)**, Ageo exhorta a los judíos remisos en reanudar la reconstrucción del Templo.
 

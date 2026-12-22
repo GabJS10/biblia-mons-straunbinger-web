@@ -182,6 +182,7 @@
       );
     }
 
+    let openCount = 0;
     async function open(title: string, existing: Highlight | null, errorMsg?: string) {
       titleEl.textContent = title;
       removeBtn.hidden = !existing;
@@ -198,20 +199,23 @@
       optionsEl.appendChild(
         makeOption('Sin colección', null, existing !== null && existing.collection_id === null, true),
       );
+      nameInput.value = '';
+      // Abrir ya: con red lenta, esperar a las colecciones parece un toque fallido.
+      if (!dialog!.open) dialog!.showModal();
+
+      const current = ++openCount;
       let collections: Awaited<ReturnType<typeof getCollections>> = [];
       try {
         collections = await getCollections();
       } catch (err) {
         console.error('No se pudieron cargar las colecciones', err);
       }
+      if (current !== openCount) return; // se reabrió mientras cargaban
       for (const c of collections) {
         optionsEl.appendChild(
           makeOption(c.name, c.id, existing?.collection_id === c.id, false),
         );
       }
-
-      nameInput.value = '';
-      if (!dialog!.open) dialog!.showModal();
     }
 
     function makeOption(
@@ -364,6 +368,14 @@
       }
     });
 
+    // Teclado: el número del versículo hace de botón (Intro o espacio).
+    container.addEventListener('keydown', (event) => {
+      const num = (event.target as HTMLElement).closest<HTMLElement>('.verse-num');
+      if (!num || (event.key !== 'Enter' && event.key !== ' ')) return;
+      event.preventDefault(); // el espacio desplazaría la página
+      num.click();
+    });
+
     // Selección de colección / "Sin colección".
     optionsEl.addEventListener('click', (event) => {
       const btn = (event.target as HTMLElement).closest<HTMLElement>(
@@ -396,7 +408,7 @@
         await assign(col.id, target);
       } catch (err) {
         console.error('No se pudo crear la colección', err);
-        await reopen(target, 'No se pudo crear la colección. Inténtalo de nuevo.');
+        void reopen(target, 'No se pudo crear la colección. Inténtalo de nuevo.');
         nameInput.value = name;
       }
     });

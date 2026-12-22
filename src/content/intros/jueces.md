@@ -3,9 +3,9 @@ title: Introducción al Libro de los Jueces
 book: jueces
 ---
 
-# Jueces
+## Jueces
 
-## Introducción
+### Introducción
 
 El **Libro de los Jueces** narra la historia del período comprendido entre la muerte de **Josué** y la judicatura de **Samuel**, es decir, la etapa anterior al establecimiento de la monarquía en Israel.
 
@@ -13,7 +13,7 @@ Este libro relata cómo Dios levantó diversos libertadores para salvar a su pue
 
 ---
 
-# ¿Por qué se llaman "Jueces"?
+## ¿Por qué se llaman "Jueces"?
 
 El libro recibe este nombre porque sus protagonistas desempeñaban el cargo de **jueces**, una función que en el Antiguo Testamento equivalía a gobernar o reinar.
 
@@ -23,7 +23,7 @@ Los jueces fueron, por tanto, los caudillos y gobernantes de Israel durante este
 
 ---
 
-# La misión de los jueces
+## La misión de los jueces
 
 Dios llamaba directamente a los jueces en momentos de grave necesidad para liberar a Israel de sus enemigos.
 
@@ -35,19 +35,19 @@ Esta consideración invita a contemplar su misión dentro del plan providencial 
 
 ---
 
-# Estructura del libro
+## Estructura del libro
 
 El Libro de los Jueces se divide en **tres partes**.
 
-## Primera parte (Jueces 1,1–3,6)
+### Primera parte (Jueces 1,1–3,6)
 
 Describe la situación política y religiosa de Israel inmediatamente antes del período de los jueces.
 
-## Segunda parte (Jueces 3,7–16,31)
+### Segunda parte (Jueces 3,7–16,31)
 
 Contiene la historia de los principales jueces y de las liberaciones que realizaron por mandato de Dios.
 
-## Tercera parte (Jueces 17–21)
+### Tercera parte (Jueces 17–21)
 
 Relata dos episodios especialmente significativos:
 
@@ -58,7 +58,7 @@ Estos acontecimientos muestran hasta qué punto puede desviarse el hombre cuando
 
 ---
 
-# Autor del libro
+## Autor del libro
 
 No se conoce con certeza el nombre del autor.
 
@@ -66,7 +66,7 @@ La tradición considera, en general, que el **profeta Samuel** dio al libro la f
 
 ---
 
-# Fecha de composición
+## Fecha de composición
 
 Diversos indicios permiten situar la redacción del libro en los primeros años del reinado de **Saúl**.
 
@@ -74,7 +74,7 @@ El autor da por supuesto que la monarquía ya había comenzado y la presenta tod
 
 ---
 
-# Enseñanza principal
+## Enseñanza principal
 
 La enseñanza central del Libro de los Jueces es que:
 
@@ -93,7 +93,7 @@ Este esquema pone de manifiesto tanto la justicia como la misericordia de Dios.
 
 ---
 
-# La cuestión cronológica
+## La cuestión cronológica
 
 La cronología del Libro de los Jueces presenta una dificultad.
 

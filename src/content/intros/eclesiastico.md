@@ -3,9 +3,9 @@ title: Introducción al Eclesiástico
 book: eclesiastico-o-ben-sira
 ---
 
-# Eclesiástico o Ben Sirá
+## Eclesiástico o Ben Sirá
 
-## Introducción
+### Introducción
 
 El nombre de este libro: **“El Eclesiástico”**, es debido al constante uso que de él se hacía en la Iglesia, especialmente en la instrucción del pueblo y de los catecúmenos que iban a ser bautizados.
 
@@ -27,7 +27,7 @@ Ello muestra, por otra parte, que este Libro deuterocanónico, aunque no forma p
 
 Las diferencias textuales de las versiones antiguas son muy numerosas y hemos procurado señalarlas brevemente en lo posible.
 
-## Objeto del libro
+### Objeto del libro
 
 El objeto del Eclesiástico es **enseñar la sabiduría**, es decir, las reglas para hallar la felicidad en la vida de amistad con Dios.
 
@@ -45,13 +45,13 @@ Para ilustrar su doctrina, recorre finalmente el autor en los capítulos 44-50 l
 
 Termina con una oración y una maravillosa exhortación para que todos aprendan y aprovechen de la sabiduría que a todos se brinda gratuitamente para saciar la sed del corazón.
 
-## División del libro
+### División del libro
 
 El libro no está compuesto según un plan lógico, por lo cual su división no puede hacerse rigurosamente.
 
 Ello no obstante, señalamos aproximativamente como útil orientación para el lector, las **diez secciones que propone Peten**:
 
-### I) 1, 1–4, 11 — Elogio de la Sabiduría
+#### I) 1, 1–4, 11 — Elogio de la Sabiduría
 
 - Elogio de la Sabiduría.
 - Deberes para con Dios.
@@ -59,13 +59,13 @@ Ello no obstante, señalamos aproximativamente como útil orientación para el l
 - Deberes para con el prójimo.
 - Deberes para con los pobres y oprimidos.
 
-### II) 4, 12–6, 17 — Ventajas de la sabiduría
+#### II) 4, 12–6, 17 — Ventajas de la sabiduría
 
 - Ventajas de la sabiduría.
 - Prudencia y sinceridad en el obrar.
 - La amistad.
 
-### III) 6, 18–14, 21 — Conducta y sabiduría
+#### III) 6, 18–14, 21 — Conducta y sabiduría
 
 - Ventajas de la sabiduría.
 - Contra la ambición.
@@ -74,19 +74,19 @@ Ello no obstante, señalamos aproximativamente como útil orientación para el l
 - Hombres de los que hay que desconfiar.
 - Contra la avaricia.
 
-### IV) 14, 22–16, 23 — Frutos de la sabiduría
+#### IV) 14, 22–16, 23 — Frutos de la sabiduría
 
 - Frutos de la sabiduría.
 - El pecado y su castigo.
 
-### V) 16, 24–23, 38 — Himno al Creador
+#### V) 16, 24–23, 38 — Himno al Creador
 
 - Himno al Creador.
 - Templanza en el hablar.
 - Disciplina de la lengua.
 - Diferencia entre el necio y el sabio.
 
-### VI) 24, 1–33, 19 — La Sabiduría y la vida
+#### VI) 24, 1–33, 19 — La Sabiduría y la vida
 
 - Himno a la Sabiduría.
 - Las mujeres.
@@ -95,14 +95,14 @@ Ello no obstante, señalamos aproximativamente como útil orientación para el l
 - Salud y templanza.
 - El temor de Dios.
 
-### VII) 33, 20–36, 19 — Religión y vida social
+#### VII) 33, 20–36, 19 — Religión y vida social
 
 - Los esclavos.
 - La superstición.
 - Culto falso y verdadero.
 - Oración por la salvación de Israel.
 
-### VIII) 36, 20–39, 15 — Elección de los mejores
+#### VIII) 36, 20–39, 15 — Elección de los mejores
 
 - Elección de los mejores.
 - Templanza.
@@ -110,7 +110,7 @@ Ello no obstante, señalamos aproximativamente como útil orientación para el l
 - Culto de los muertos.
 - Estudio de la Sabiduría.
 
-### IX) 39, 16–43, 37 — La Divina Providencia
+#### IX) 39, 16–43, 37 — La Divina Providencia
 
 - Loa de la Divina Providencia.
 - La vida humana, sus penas y alegrías.
@@ -118,11 +118,11 @@ Ello no obstante, señalamos aproximativamente como útil orientación para el l
 - Verdadera y falsa vergüenza.
 - Himno a Dios Creador.
 
-### X) 44, 1–50, 23 — Elogio de los Padres
+#### X) 44, 1–50, 23 — Elogio de los Padres
 
 - Elogio de los Padres.
 
-## Apéndice
+### Apéndice
 
 Sigue un apéndice que comprende dos partes:
 
@@ -130,7 +130,7 @@ Sigue un apéndice que comprende dos partes:
 
 **b) Un poema alfabético de invitación a la búsqueda de la sabiduría (51, 18-38).**
 
-## La sabiduría práctica del Eclesiástico
+### La sabiduría práctica del Eclesiástico
 
 No hay palabras con qué expresar el bien que pueden hacernos, para la prosperidad de nuestra vida, estas enseñanzas cuya inspirada omnisciencia prevé todos los casos y resuelve todas las dificultades que nos puedan ocurrir.
 
@@ -162,7 +162,7 @@ En tal caso, habremos de reconocer a los animales como los modelos del hombre en
 
 Si nuestro ideal en cuanto a espíritu se contenta con tal instinto de intuición, es que los “post-cristianos” de hoy están muy por debajo de la intuición del pagano Sócrates que al menos reconocía en su interior el soplo de un “demonio”, en griego: espíritu, como agente de sus inspiraciones.
 
-## La verdadera inteligencia viene de Dios
+### La verdadera inteligencia viene de Dios
 
 En vano David nos lo advertía hace tres mil años, hablando por su boca el mismo Dios:
 
@@ -174,7 +174,7 @@ En vano, decimos, porque los hombres no aceptaron ese magisterio de nuestro Crea
 
 Estas reflexiones pueden servirnos como claroscuro para apreciar mejor, frente a nuestra triste indigencia propia, el tesoro de verdad, de enseñanzas, de soluciones infalibles, que la bondad de Nuestro Padre Dios pone en nuestras manos con este Libro, tan poco leído y meditado en los tiempos modernos.
 
-## Una sabiduría para la vida cotidiana
+### Una sabiduría para la vida cotidiana
 
 Agreguemos que esta sabiduría práctica del Eclesiástico no es como un tónico o néctar de excepción, reservado sólo para los que aspiran a lo exquisito.
 
@@ -196,6 +196,6 @@ porque es:
 
 > “el mundo no lo puede recibir porque no lo ve, ni lo conoce” (ibíd.).
 
-## Texto utilizado
+### Texto utilizado
 
 Siendo el Eclesiástico uno de los **libros deuterocanónicos**, nos hemos servido del texto (corregido) de nuestra edición de la **Vulgata**, añadiendo en las notas las variantes más importantes del griego y hebreo.

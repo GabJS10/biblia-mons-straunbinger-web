@@ -54,7 +54,12 @@
     // inválido). Usa la variable CSS ya aplicada por el script inline como
     // fuente de verdad, con fallback a localStorage y al default.
     const readScale = (): number => {
-      const stored = parseFloat(localStorage.getItem('fontScale') ?? '');
+      let stored = NaN;
+      try {
+        stored = parseFloat(localStorage.getItem('fontScale') ?? '');
+      } catch {
+        /* sin storage: tamaño por defecto */
+      }
       return stored >= STEPS[0] && stored <= STEPS[STEPS.length - 1] ? stored : DEFAULT;
     };
 
@@ -71,7 +76,11 @@
     const apply = () => {
       const scale = STEPS[index];
       root.style.setProperty('--verse-font-scale', String(scale));
-      localStorage.setItem('fontScale', String(scale));
+      try {
+        localStorage.setItem('fontScale', String(scale));
+      } catch {
+        /* sin storage: vale solo para esta página */
+      }
       // Deshabilita (sin ocultar) el botón que llegó al límite.
       dec.disabled = index === 0;
       inc.disabled = index === STEPS.length - 1;

@@ -3,9 +3,9 @@ title: Introducción a Baruc
 book: baruc
 ---
 
-# BARUC
+## BARUC
 
-## Introducción
+### Introducción
 
 En el canon bíblico, junto a las **Lamentaciones**, se encuentra el pequeño y bellísimo **Libro de Baruc**.
 
@@ -13,7 +13,7 @@ El nombre _Baruc_ significa en hebreo **«Bendito»**.
 
 El texto original hebreo se ha perdido, pero el libro ha llegado hasta nosotros en la **versión griega de los Setenta**, cuyos traductores, siendo judíos, lo admitían como auténtico y canónico.
 
-## Contenido del libro
+### Contenido del libro
 
 Después de una breve introducción histórica (**1, 1-14**), la profecía presenta la **confesión de los pecados del pueblo desterrado**, que implora la misericordia de Dios (**1, 15 - 3, 18**).
 
@@ -29,7 +29,7 @@ Finalmente, se añade como **capítulo sexto** una carta del profeta **Jeremías
 - La idolatría.
 - El materialismo en el culto.
 
-### Estructura
+#### Estructura
 
 | Sección                 | Contenido                                                         |
 | ----------------------- | ----------------------------------------------------------------- |
@@ -38,7 +38,7 @@ Finalmente, se añade como **capítulo sexto** una carta del profeta **Jeremías
 | **Baruc 3, 9 - 5, 9**   | Amonestaciones y palabras de consuelo                             |
 | **Baruc 6, 1-12**       | Carta de Jeremías contra la idolatría y el materialismo del culto |
 
-## Baruc, discípulo y escriba de Jeremías
+### Baruc, discípulo y escriba de Jeremías
 
 No hay duda, según esta introducción, de que el autor es aquel **Baruc** que conocemos como **amanuense de Jeremías**.
 
@@ -48,7 +48,7 @@ Baruc cumplió esta misión y más tarde volvió a leerlas delante de los prínc
 
 Este episodio aparece narrado en **Jeremías 36**.
 
-## Baruc después de la caída de Jerusalén
+### Baruc después de la caída de Jerusalén
 
 Después de la caída de Jerusalén, Baruc acompañó a Jeremías a **Egipto** (**Jeremías 43**).
 
@@ -63,7 +63,7 @@ Posteriormente regresó a Jerusalén llevando:
 - Una suma de dinero.
 - Vasos destinados al culto del Templo.
 
-## Autoridad canónica
+### Autoridad canónica
 
 La autoridad canónica del Libro de Baruc fue negada por algunos.
 
@@ -74,7 +74,7 @@ Sin embargo, según esta tradición, su carácter canónico está asegurado por:
 
 Por tanto, el libro forma parte de los **Libros deuterocanónicos** de la Sagrada Escritura.
 
-## Texto utilizado
+### Texto utilizado
 
 El **texto hebreo original se ha perdido**.
 

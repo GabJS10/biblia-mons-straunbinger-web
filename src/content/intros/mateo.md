@@ -3,7 +3,7 @@ title: Introducción a Mateo
 book: mateo
 ---
 
-# Evangelio de N. S. Jesucristo según San Mateo
+## Evangelio de N. S. Jesucristo según San Mateo
 
 De la vida de **San Mateo**, que antes se llamaba Leví, sabemos muy poco. Era publicano, es decir, recaudador de tributos, en Cafarnaúm, hasta que un día Jesús lo llamó al apostolado, diciéndole simplemente: **“Sígueme”**; y Leví “levantándose le siguió” (Mt. 9, 9).
 
@@ -11,13 +11,13 @@ Su vida apostólica se desarrolló primero en Palestina, al lado de los otros **
 
 Su cuerpo se venera en la Catedral de Salerno (Italia); su fiesta se celebra el **21 de septiembre**.
 
-## Composición del Evangelio
+### Composición del Evangelio
 
 San Mateo fue el primero en escribir la **Buena Nueva** en forma de libro, entre los años **40-50 de la era cristiana**.
 
 Lo compuso en lengua aramea o siríaca, para los judíos de Palestina que usaban aquel idioma. Más tarde este Evangelio, cuyo texto arameo se ha perdido, fue traducido al griego.
 
-## Finalidad del Evangelio
+### Finalidad del Evangelio
 
 El fin que San Mateo se propuso fue demostrar que **Jesús es el Mesías prometido**, porque en Él se han cumplido los vaticinios de los Profetas.
 

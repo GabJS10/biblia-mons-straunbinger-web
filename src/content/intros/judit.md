@@ -3,9 +3,9 @@ title: Introducción a Judit
 book: judit
 ---
 
-# Judit
+## Judit
 
-## Introducción
+### Introducción
 
 El **Libro de Judit** tiene como finalidad confortar al pueblo de Israel, mostrando mediante un acontecimiento de carácter histórico la **ayuda milagrosa que Dios presta a su pueblo**.
 
@@ -15,7 +15,7 @@ Al enterarse de que los magistrados estaban dispuestos a entregar la ciudad al e
 
 ---
 
-# La historia de Judit
+## La historia de Judit
 
 Judit se viste con sus mejores galas y, acompañada únicamente por una sirvienta, se dirige al campamento de los asirios.
 
@@ -31,21 +31,21 @@ Cuando los asirios descubren el cadáver ensangrentado de su general, se llenan 
 
 ---
 
-# El carácter histórico del libro
+## El carácter histórico del libro
 
 La historicidad de los acontecimientos narrados en Judit ha sido objeto de discusión, incluso entre algunos autores católicos.
 
 Existen **tres posiciones principales** respecto al carácter literario e histórico del libro:
 
-### 1. Interpretación estrictamente histórica
+#### 1. Interpretación estrictamente histórica
 
 Considera que los acontecimientos narrados sucedieron históricamente tal como aparecen descritos.
 
-### 2. Interpretación didáctica o parenética
+#### 2. Interpretación didáctica o parenética
 
 Considera que el libro tiene principalmente una finalidad de enseñanza y exhortación religiosa, sin que todos sus acontecimientos deban entenderse como historia estricta.
 
-### 3. Interpretación histórico-didáctica
+#### 3. Interpretación histórico-didáctica
 
 Combina ambos aspectos: considera que el libro posee un fundamento histórico general, pero que algunos detalles pueden pertenecer a una elaboración literaria con finalidad religiosa.
 
@@ -53,7 +53,7 @@ La determinación del género literario debe hacerse conforme a los principios e
 
 ---
 
-# Época de los acontecimientos
+## Época de los acontecimientos
 
 Entre quienes defienden la historicidad de los acontecimientos, algunos sitúan la historia en el período en que el rey **Manasés** fue llevado cautivo a Babilonia (cf. 2 Crónicas 33,11).
 
@@ -61,7 +61,7 @@ Esta situación explicaría que **Judá se encontrara sin jefe**, al no existir 
 
 ---
 
-# Fecha de composición
+## Fecha de composición
 
 También existen distintas opiniones acerca de la época en que fue escrito el libro.
 
@@ -80,7 +80,7 @@ Esto permite apreciar el profundo conocimiento que su desconocido autor —proba
 
 ---
 
-# El texto original y las versiones
+## El texto original y las versiones
 
 Al igual que sucede con el **Libro de Tobías**, existen diversas versiones del texto de Judit, que presentan diferencias en algunos detalles.
 
@@ -92,7 +92,7 @@ La traducción ha sido revisada ocasionalmente con ayuda de la versión de **Tor
 
 ---
 
-# Enseñanza moral y espiritual
+## Enseñanza moral y espiritual
 
 Más allá de las cuestiones relacionadas con su género literario e historicidad, el Libro de Judit posee un profundo contenido **moral y espiritual**.
 

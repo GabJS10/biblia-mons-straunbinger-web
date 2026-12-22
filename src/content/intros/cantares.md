@@ -3,9 +3,9 @@ title: Introducción al Cantar de los Cantares
 book: cantar-de-los-cantares
 ---
 
-# Cantar de los Cantares
+## Cantar de los Cantares
 
-## Introducción
+### Introducción
 
 El misterio que Dios esconde en los amores entre esposo y esposa, y que presenta como figura en este divino Poema, no ha sido penetrado todavía en forma que permita explicar satisfactoriamente el sentido propio de todos sus detalles.
 
@@ -85,7 +85,7 @@ Felices aquellos que exploten este sublime instrumento, que es a un tiempo poét
 
 ¡Y felices también nosotros si conseguimos darlo en forma que pueda ser de veras aprovechado por las almas!
 
-## El título del libro
+### El título del libro
 
 El título **“Cantar de los Cantares”** (en hebreo _Schir Haschirim_) equivale, en el lenguaje bíblico, a un superlativo como “vanidad de vanidades” (Eclesiastés 1, 2), “Rey de Reyes y Señor de Señores” (Apocalipsis 19, 16), etc., y quiere decir que esta canción es superior a todas.
 
@@ -93,7 +93,7 @@ El título **“Cantar de los Cantares”** (en hebreo _Schir Haschirim_) equiva
 
 Efectivamente, el “Cantar de los Cantares” ha ocupado y sigue ocupando el primer lugar en la literatura mística de todos los siglos.
 
-## Género y estructura del poema
+### Género y estructura del poema
 
 Poema todo oriental, no puede juzgárselo, como bien dice Vigouroux, según las reglas puestas por los griegos, como son las nuestras.
 
@@ -125,7 +125,7 @@ De ahí que, como muy bien se ha dicho de este sublime poema:
 
 > “el que vea mal en ello, no hará sino poner su propia malicia. Y el que sin malicia lo lea buscando su alimento espiritual, hallará el más precioso antídoto contra la carne”.
 
-## Autoría
+### Autoría
 
 Los expositores antiguos miraron siempre como autor del libro al rey Salomón cuyo nombre figura en el título:
 
@@ -151,7 +151,7 @@ El valor de esta interpretación que permite entender muchos pasajes antes obscu
 
 Entretanto, ella explicaría que Salomón, siendo el autor del Poema (como lo sostiene también Vigouroux con sólidas razones), se haya puesto él mismo como personaje del drama, pues que, siendo así, ya no aparecería como figura del divino Esposo, sino que, lejos de ello, se presenta modestamente con su persona y su proverbial opulencia, como un ejemplo de la vanidad de todo lo terreno, cosa muy propia de la sabiduría de aquel gran Rey.
 
-## Aplicación mística
+### Aplicación mística
 
 Agreguemos que esta manera de entender el Cantar según lo propone Vaccari no se opone en modo alguno al aprovechamiento de su riquísima doctrina mística, pues nada más congruente que aplicar las relaciones de Yahvé con su esposa Israel, a las de su Hijo Jesús, espejo perfectísimo del Padre (Hebreos 1, 3), con la Iglesia que Él fundó, y con cada una de las almas que la forman:
 
@@ -167,11 +167,11 @@ Y el que los primeros cristianos exhalaban en su oración que desde el siglo pri
 
 > “Así como este pan fraccionado estuvo disperso sobre las colinas y fue recogido para formar un todo, así también, de todos los confines de la tierra, sea tu Iglesia reunida para el Reino tuyo... líbrala de todo mal, consúmala en tu caridad, y de los cuatro vientos reúnela, santificada, en tu reino que para ella preparaste, porque tuyo es el poder y la gloria en los siglos. ¡Venga la gracia! ¡Pase este mundo! ¡Hosanna al Hijo de David! Acérquese el que sea santo; arrepiéntase el que no lo sea. Maranatha (Ven Señor). Amén.”
 
-## División del Cantar de los Cantares
+### División del Cantar de los Cantares
 
 Para facilitar la lectura, orientando al lector, señalamos aquí la división en seis escenas que propone Vaccari y sintetizamos brevemente el contenido de cada una de ellas:
 
-### ESCENA I — 1, 1–2, 7
+#### ESCENA I — 1, 1–2, 7
 
 **a) El anhelo de la Esposa (1, 1-14)**
 
@@ -181,7 +181,7 @@ Ella busca al Amado y él le indica el campo. El rey la solicita. Ella prefiere 
 
 Diálogo y unión de los dos esposos.
 
-### ESCENA II — 2, 8–3, 5
+#### ESCENA II — 2, 8–3, 5
 
 **a) En el campo (2, 8-17)**
 
@@ -191,7 +191,7 @@ Invitación del Esposo y paseo campestre.
 
 Ella recorre en vano la ciudad. Lo encuentra afuera.
 
-### ESCENA III — 3, 6–5, 1
+#### ESCENA III — 3, 6–5, 1
 
 **a) “Salomón en todo su esplendor” (3, 6-11)**
 
@@ -203,7 +203,7 @@ Coro sobre la opulencia del rey (tentación).
 
 El Amado le hace el gran elogio. Ella se goza. Él invita a los amigos.
 
-### ESCENA IV — 5, 2–6, 3
+#### ESCENA IV — 5, 2–6, 3
 
 **a) Visita nocturna (5, 2-9)**
 
@@ -213,7 +213,7 @@ La Esposa no abre al Amado. Luego lo busca en vano.
 
 Ella hace la semblanza del Esposo ante el coro.
 
-### ESCENA V — 6, 4–8, 4
+#### ESCENA V — 6, 4–8, 4
 
 **a) Nuevas loas de la Esposa (6, 4–7, 1)**
 
@@ -223,7 +223,7 @@ Parecen rivalizar el rey y el pastor.
 
 **c) Fidelidad de la Esposa (7, 11–8, 4)**
 
-### ESCENA VI — 8, 5-14
+#### ESCENA VI — 8, 5-14
 
 **a) El triunfo del amor (8, 5-7)**
 

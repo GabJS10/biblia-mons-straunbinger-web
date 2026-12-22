@@ -3,7 +3,7 @@ title: Introducción a Romanos
 book: romanos
 ---
 
-# Epístolas Paulinas
+## Epístolas Paulinas
 
 Saulo, que después de convertido se llamó **Pablo** –esto es, “pequeño”–, nació en Tarso de Cilicia, tal vez en el mismo año que Jesús, aunque no lo conoció mientras vivía el Señor.
 
@@ -11,7 +11,7 @@ Sus padres, judíos de la tribu de Benjamín (Rm. 11, 1; Fil. 3, 5), le educaron
 
 No contento con su formación en las disciplinas de la Ley, aprendió también el oficio de tejedor, para ganarse la vida con sus propias manos. El Libro de los “Hechos” relata cómo, durante sus viajes apostólicos, trabajaba en eso “de día y de noche”, según él mismo lo proclama varias veces como ejemplo y constancia de que no era una carga para las iglesias (véase Hch. 18, 3 y nota).
 
-## Conversión y vocación de San Pablo
+### Conversión y vocación de San Pablo
 
 Las tradiciones humanas de su casa y su escuela, y el celo farisaico por la Ley, hicieron de Pablo un apasionado sectario, que se creía obligado a entregarse en persona a perseguir a los discípulos de Jesús.
 
@@ -27,7 +27,7 @@ Volvió a Damasco, y después de haber tomado contacto en Jerusalén con el Prí
 
 Hizo en adelante **tres grandes viajes apostólicos**, que su discípulo San Lucas refiere en los “Hechos” y que sirvieron de base para la conquista de todo un mundo.
 
-## Viajes, cautiverio y muerte
+### Viajes, cautiverio y muerte
 
 Terminado el tercer viaje, fue preso y conducido a Roma, donde sin duda recobró la libertad hacia el año 63, aunque desde entonces los últimos cuatro años de su vida están en la penumbra.
 
@@ -37,7 +37,7 @@ Murió en Roma, decapitado por los verdugos de Nerón, el año **67**, en el mis
 
 Sus restos descansan en la **basílica de San Pablo en Roma**.
 
-## Importancia de las Epístolas Paulinas
+### Importancia de las Epístolas Paulinas
 
 Los escritos paulinos son exclusivamente cartas, pero de tanto valor doctrinal y tanta profundidad sobrenatural como un Evangelio.
 
@@ -60,7 +60,7 @@ Los escritores racionalistas o judíos como Klausner, que de buena fe encuentran
 
 Rechazo que trajo la ruptura con Israel y acarreó el paso de la salud a la gentilidad, seguido muy pronto por la tremenda destrucción del Templo, tal como lo había anunciado el Señor (Mt. 24).
 
-## San Pablo, Apóstol de los gentiles
+### San Pablo, Apóstol de los gentiles
 
 No hemos de olvidar, pues, que San Pablo fue elegido por Dios para **Apóstol de los gentiles** (Hch. 13, 2 y 47; 26, 17 s.; Rm. 1, 5), es decir, de nosotros, hijos de paganos, antes:
 
@@ -74,7 +74,7 @@ Hay Salmos cuyo discutido significado se fija gracias a las citas que San Pablo 
 
 Lo mismo puede decirse de Sal. 2, 7; 109, 4, etc.
 
-## Las catorce Epístolas
+### Las catorce Epístolas
 
 El canon contiene **14 Epístolas** que llevan el nombre del gran apóstol de los gentiles, incluso la destinada a los Hebreos. Algunas otras parecen haberse perdido (1 Co. 5, 9; Col. 4, 16).
 

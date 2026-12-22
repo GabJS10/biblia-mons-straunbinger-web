@@ -3,9 +3,9 @@ title: Introducción a 1 Samuel
 book: i-de-reyes-1-samuel
 ---
 
-# I Reyes (I Samuel)
+## I Reyes (I Samuel)
 
-## Introducción
+### Introducción
 
 Los **cuatro Libros de los Reyes** narran la historia de la monarquía de **Israel** y **Judá**, un período que se extiende por aproximadamente **450 años**, desde el establecimiento de la monarquía hasta el cautiverio de Babilonia.
 
@@ -13,11 +13,11 @@ Los dos primeros libros, conocidos también como **I y II de Samuel**, relatan l
 
 ---
 
-# Contenido del Primer Libro de Samuel
+## Contenido del Primer Libro de Samuel
 
 El **Primer Libro de Samuel** se divide en **dos grandes partes**.
 
-## Primera parte (1 Samuel 1–15)
+### Primera parte (1 Samuel 1–15)
 
 Relata:
 
@@ -27,7 +27,7 @@ Relata:
 - El establecimiento de la monarquía en Israel.
 - La elección y primeros años del rey Saúl.
 
-## Segunda parte (1 Samuel 16–31)
+### Segunda parte (1 Samuel 16–31)
 
 Describe:
 
@@ -39,7 +39,7 @@ Describe:
 
 ---
 
-# El Segundo Libro de Samuel
+## El Segundo Libro de Samuel
 
 El **Segundo Libro de Samuel** está dedicado por completo al reinado de **David**, el rey-profeta.
 
@@ -47,7 +47,7 @@ En él se narran los principales acontecimientos de su gobierno, sus victorias, 
 
 ---
 
-# Autor del libro
+## Autor del libro
 
 Se desconoce con certeza el autor de estos libros.
 
@@ -57,7 +57,7 @@ Sin embargo, la redacción definitiva debió realizarse después de la muerte de
 
 ---
 
-# Finalidad del libro
+## Finalidad del libro
 
 El autor busca mostrar principalmente:
 
@@ -71,7 +71,7 @@ Al mismo tiempo presenta dos modelos contrapuestos:
 
 ---
 
-# Enseñanza espiritual
+## Enseñanza espiritual
 
 San Jerónimo recomienda especialmente la lectura de los **Libros de los Reyes**, pues considera que su contenido es fácil de comprender y ofrece abundantes enseñanzas espirituales.
 
@@ -83,7 +83,7 @@ Como escribe Scío:
 
 ---
 
-# David, figura de Cristo
+## David, figura de Cristo
 
 El personaje central de estos libros es **David**, el gran amigo de Dios.
 

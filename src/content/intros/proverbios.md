@@ -3,9 +3,9 @@ title: Introducción a los Proverbios
 book: proverbios
 ---
 
-# Proverbios
+## Proverbios
 
-## Introducción
+### Introducción
 
 El Libro de los Proverbios no es un código de obligaciones, sino un tratado de felicidad. Dios no habla para ser obedecido como déspota, sino para que le creamos cuando nos entrega, por boca del más sabio de los hombres, los más altos secretos de la Sabiduría (en hebreo _jokmah_).
 

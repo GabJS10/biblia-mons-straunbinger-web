@@ -3,9 +3,9 @@ title: Introducción al Eclesiastés
 book: eclesiastes-qoelet
 ---
 
-# Eclesiastés o Cohélet
+## Eclesiastés o Cohélet
 
-## Introducción
+### Introducción
 
 Eclesiastés, en hebreo _Kohélet_, significa **predicador**, o sea, el que habla en la Iglesia o Asamblea; nombre que corresponde por todos conceptos a su contenido, porque predica en forma de sentencias y consejos, en prosa y verso, la vanidad de las cosas creadas.
 

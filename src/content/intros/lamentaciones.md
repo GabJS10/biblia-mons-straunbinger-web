@@ -3,9 +3,9 @@ title: Introducción a las Lamentaciones
 book: lamentaciones
 ---
 
-# LAMENTACIONES
+## LAMENTACIONES
 
-## Introducción
+### Introducción
 
 La tradición atribuye unánimemente a **Jeremías** la colección de las _Lamentaciones_ que se encuentra unida al libro de sus profecías.
 
@@ -13,7 +13,7 @@ Se las llama **Lamentaciones** o, según el término griego, **Trenos**, porque 
 
 Fueron compuestas bajo la impresión de aquella tremenda catástrofe, inmediatamente después de la caída de la ciudad, alrededor del año **587 a. C.**
 
-## Género y estilo
+### Género y estilo
 
 Este pequeño libro pertenece al género de la **poesía lírico-elegíaca**.
 
@@ -30,13 +30,13 @@ La voz del profeta se asemeja a la de **una madre que consuela a sus hijos**.
 
 No existe en toda la antigüedad, según esta introducción, ninguna obra que pueda compararse con estas elegías inmortales en cuanto a la **intensidad de los sentimientos** que expresan.
 
-## Las Lamentaciones en el canon judío
+### Las Lamentaciones en el canon judío
 
 En el canon judío, las _Lamentaciones_ formaban parte de los cinco libros llamados **Megillot**, que se leían en determinadas fiestas litúrgicas.
 
 Estos cinco rollos tenían un uso especial dentro de la liturgia judía.
 
-## Uso litúrgico cristiano
+### Uso litúrgico cristiano
 
 La Iglesia no ha encontrado mejor expresión que las _Lamentaciones_ para recordar la **Pasión de Jesucristo**.
 
@@ -51,7 +51,7 @@ El libro constituye un sublime grito de:
 
 Por ello podría utilizarse maravillosamente, al igual que los **siete Salmos penitenciales**, para manifestaciones públicas de contrición colectiva, como las que se realizaban en tiempos de mayor fe.
 
-## La penitencia pública
+### La penitencia pública
 
 Los grandes obispos **San Ambrosio** y **San Carlos Borromeo** promovieron especialmente estos actos de penitencia pública.
 

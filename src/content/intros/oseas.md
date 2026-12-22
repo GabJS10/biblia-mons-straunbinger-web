@@ -3,7 +3,7 @@ title: Introducción a Oseas
 book: oseas
 ---
 
-# Oseas
+## Oseas
 
 Con Oseas comienza la serie de los doce **Profetas Menores**. Se llaman Menores no porque fuesen profetas de una categoría menor, sino por la escasa extensión de sus profecías, con relación a los Profetas Mayores.
 
@@ -13,13 +13,13 @@ Sus discursos proféticos se dirigen casi exclusivamente al reino de Israel (Efr
 
 El estilo es sucinto y lacónico, pero muy elocuente y patético y a la vez riquísimo en imágenes y simbolismos.
 
-## División del libro
+### División del libro
 
 La primera parte (**capítulos 1-3**) comprende dos acciones simbólicas que se refieren a la infidelidad del reino de Israel como esposa de Yahvé.
 
 La segunda (**capítulos 4-14**) es una colección de cinco vaticinios (capítulos 4, 5, 6, 1-12; 12-14) en que se anuncian los castigos contra el mismo reino y luego la purificación de la esposa adúltera, en la cual se despierta la esperanza en el Mesías y su glorioso reinado.
 
-## El Profeta Oseas
+### El Profeta Oseas
 
 El _Martirologio Romano_ conmemora al santo Profeta el día **4 de julio**. Su sepulcro se muestra en el monte Nebí Oscha, no lejos de es-Salt (Transjordania).
 

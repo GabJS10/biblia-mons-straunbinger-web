@@ -11,6 +11,7 @@
  */
 import { buildChapterFlow, type BookData, type Chapter } from '../lib/chapterFlow';
 import Verse from './Verse.astro';
+import NoteRefs from './NoteRefs.astro';
 import FootnotesSection from './FootnotesSection.astro';
 
 interface Props {
@@ -43,7 +44,7 @@ const firstVerseIndex = items.findIndex((item) => item.kind === 'verse');
         return <h2 class="division">{item.title}</h2>;
       }
       if (item.kind === 'section') {
-        return <h3 class="section">{item.title}</h3>;
+        return <h3 class="section">{item.title}<NoteRefs notes={item.notes} /></h3>;
       }
       return (
         <Verse
@@ -93,6 +94,10 @@ const firstVerseIndex = items.findIndex((item) => item.kind === 'verse');
     -webkit-box-decoration-break: clone;
     box-decoration-break: clone;
     cursor: pointer;
+  }
+  /* Sobre ese fondo el acento solo no llega al contraste mínimo (4,5:1). */
+  .chapter :global(.verse.is-highlighted :is(.verse-num, .footnote-ref)) {
+    color: color-mix(in srgb, var(--accent) 80%, var(--text));
   }
 
   /* División: encabezado estructural prominente (números romanos del libro). */

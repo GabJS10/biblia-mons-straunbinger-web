@@ -3,9 +3,9 @@ title: Introducción a 1 Juan
 book: 1-juan
 ---
 
-# CARTAS DE SAN JUAN
+## CARTAS DE SAN JUAN
 
-## NOTA INTRODUCTORIA
+### NOTA INTRODUCTORIA
 
 Las tres Cartas que llevan el nombre de San Juan —una más general, importantísima, y las otras muy breves— han sido escritas por el mismo autor del cuarto Evangelio (véase su nota introductoria). Éste es, dice el Oficio de San Juan, aquel discípulo que Jesús amaba (Jn. 21, 7) y al que fueron revelados los secretos del cielo; aquel que se reclinó en la Cena sobre el pecho del Señor (Jn. 21, 20) y que allí bebió, en la fuente del sagrado Pecho, raudales de sabiduría que encerró en su Evangelio.
 

@@ -3,9 +3,9 @@ title: Introducción a los Salmos
 book: salmos
 ---
 
-# Los Salmos
+## Los Salmos
 
-## Introducción
+### Introducción
 
 Se ha dicho con verdad que los Salmos —para el que les presta la debida atención a fin de llegar a entenderlos— son como un resumen de toda la Biblia: historia y profecía, doctrina y oración. En ellos habla el Espíritu Santo (“qui locutus est per prophetas”) por boca de hombres, principalmente de David, y nos enseña lo que hemos de pensar, sentir y querer con respecto a Dios, a los hombres y a la naturaleza, y también nos enseña la conducta que más nos conviene observar en cada circunstancia de la vida.
 

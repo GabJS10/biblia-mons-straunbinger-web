@@ -3,7 +3,7 @@ title: Introducción a los Hechos de los Apóstoles
 book: hechos-de-los-apostoles
 ---
 
-# Los Hechos de los Apóstoles
+## Los Hechos de los Apóstoles
 
 El libro de los Hechos no pretende narrar lo que hizo cada uno de los apóstoles, sino que toma, como lo hicieron los evangelistas, los hechos principales que el Espíritu Santo ha sugerido al autor para alimento de nuestra fe (cf. Lc. 1, 4; Jn. 20, 31).
 
@@ -11,7 +11,7 @@ Dios nos muestra aquí, con un interés histórico y dramático incomparable, lo
 
 La parte más extensa se dedica, pues, a los viajes, trabajos y triunfos de este **Apóstol de los gentiles**, hasta su primer cautiverio en Roma. Con esto se detiene el autor casi inopinadamente, dando la impresión de que pensaba escribir más adelante otro tratado.
 
-## Autor y composición
+### Autor y composición
 
 No hay duda de que ese autor es la misma persona que escribió el tercer Evangelio.
 
@@ -23,7 +23,7 @@ Escribió, en griego, el idioma corriente entonces, de cuyo original procede la 
 
 La composición data de **Roma hacia el año 63**, poco antes del fin de la primera prisión romana de S. Pablo, es decir, cinco años antes de su muerte y también antes de la terrible destrucción de Jerusalén (70 d. C.), o sea, cuando la vida y el culto de Israel continuaban normalmente.
 
-## Objeto del Libro
+### Objeto del Libro
 
 El objeto de S. Lucas de este escrito es, como en su Evangelio (Lc. 1, 4), **confirmarnos en la fe y enseñar la universalidad de la salud traída por Cristo**, la cual se manifiesta primero entre los judíos de Jerusalén, después de Palestina y por fin entre los gentiles.
 
@@ -42,13 +42,13 @@ Se cumple así lo anunciado por Jesús a los apóstoles, cuando éstos reunidos 
 
 Este testimonio del Espíritu Santo y de los apóstoles lo había anunciado Jesús (Jn. 15, 26 s.) y lo ratifica S. Pedro (1, 22; 2, 32; 5, 32, etc.).
 
-## Los “Hechos de Cristo Resucitado”
+### Los “Hechos de Cristo Resucitado”
 
 El admirable Libro, cuya perfecta unidad reconoce aún la crítica más adversa, podría llamarse también de los **“Hechos de Cristo Resucitado”**.
 
 > “Sin él, fuera de algunos rasgos esparcidos en las Epístolas de S. Pablo, en las Epístolas Católicas y en los raros fragmentos que nos restan de los primeros escritores eclesiásticos, no conoceríamos nada del origen de la Iglesia” (Fillion).
 
-## San Jerónimo sobre los Hechos
+### San Jerónimo sobre los Hechos
 
 S. Jerónimo resume, en la carta al presbítero Paulino, su juicio sobre este divino Libro en las siguientes palabras:
 

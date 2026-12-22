@@ -3,9 +3,9 @@ title: Introducción a Lucas
 book: lucas
 ---
 
-# Evangelio de N. S. Jesucristo según San Lucas
+## Evangelio de N. S. Jesucristo según San Lucas
 
-## Nota introductoria
+### Nota introductoria
 
 El autor del tercer Evangelio, **“Lucas, el médico”** (Col. 4, 14), era un sirio nacido en Antioquía, de familia pagana. Tuvo la suerte de convertirse a la fe de Jesucristo y encontrarse con San Pablo, cuyo fiel compañero y discípulo fue por muchos años, compartiendo con él hasta la prisión en Roma.
 
@@ -17,7 +17,7 @@ Por sus noticias sobre el Niño y su Madre, se le llamó el **Evangelista de la 
 
 Lucas es llamado también el **Evangelista de la misericordia**, por ser el único que nos trae las parábolas del Hijo Pródigo, de la Dracma Perdida, del Buen Samaritano, etc.
 
-## Composición y destinatarios
+### Composición y destinatarios
 
 Este tercer Evangelio fue escrito en Roma a fines de la primera cautividad de San Pablo, o sea entre los años **62 y 63**.
 

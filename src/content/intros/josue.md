@@ -3,9 +3,9 @@ title: Introducción a Josue
 book: josue
 ---
 
-# Josué
+## Josué
 
-## Introducción
+### Introducción
 
 El **Libro de Josué** narra la conquista de la **Tierra Prometida**, llevada a cabo después de la muerte de Moisés por **Josué**, el nuevo caudillo y sucesor del gran legislador de Israel.
 
@@ -13,11 +13,11 @@ Su propósito principal es relatar cómo Dios cumplió la promesa hecha a su pue
 
 ---
 
-## Estructura del libro
+### Estructura del libro
 
 El libro se divide en **dos grandes partes**.
 
-### Primera parte (Josué 1–12)
+#### Primera parte (Josué 1–12)
 
 Relata la conquista de Canaán, incluyendo acontecimientos como:
 
@@ -27,17 +27,17 @@ Relata la conquista de Canaán, incluyendo acontecimientos como:
 - La batalla de Gabaón.
 - Otros episodios relacionados con la ocupación de la Tierra Prometida.
 
-### Segunda parte (Josué 13–22)
+#### Segunda parte (Josué 13–22)
 
 Describe el reparto de la tierra de Canaán entre las doce tribus de Israel, conforme a la herencia que cada una recibió por suerte.
 
-### Conclusión (Josué 23–24)
+#### Conclusión (Josué 23–24)
 
 El libro concluye, al igual que el Deuteronomio, con la **renovación de la Alianza** entre Dios y el pueblo de Israel.
 
 ---
 
-# Autor del libro
+## Autor del libro
 
 El hecho de que el libro lleve el nombre de **Josué** no significa necesariamente que él mismo sea su autor.
 
@@ -53,7 +53,7 @@ En cambio, la mayoría de los estudiosos modernos sostiene que fue redactado por
 
 ---
 
-# Fecha de composición
+## Fecha de composición
 
 Existen diversos indicios que permiten situar la redacción del libro en una época muy antigua.
 
@@ -68,7 +68,7 @@ Estos datos permiten suponer que el autor fue un contemporáneo de Josué o algu
 
 ---
 
-# Finalidad del libro
+## Finalidad del libro
 
 El objetivo principal del **Libro de Josué** es mostrar la **fidelidad de Dios** al cumplir la promesa hecha a Israel de entregarle la tierra de Canaán.
 
@@ -76,7 +76,7 @@ La conquista de la Tierra Prometida aparece como la realización histórica de l
 
 ---
 
-# Confirmación histórica
+## Confirmación histórica
 
 Los acontecimientos descritos en el Libro de Josué encuentran una confirmación indirecta en las **tablillas cuneiformes de Tell el-Amarna**.
 

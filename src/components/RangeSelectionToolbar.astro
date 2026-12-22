@@ -67,6 +67,17 @@
       let max = -Infinity;
       for (const el of chapter!.querySelectorAll<HTMLElement>('.verse')) {
         if (!range.intersectsNode(el)) continue;
+        // Tocar solo el borde no cuenta: tiene que haber texto suyo seleccionado.
+        const part = document.createRange();
+        part.selectNodeContents(el.querySelector('.verse-text')!);
+        if (!range.intersectsNode(part.startContainer)) continue;
+        if (range.compareBoundaryPoints(Range.START_TO_START, part) > 0) {
+          part.setStart(range.startContainer, range.startOffset);
+        }
+        if (range.compareBoundaryPoints(Range.END_TO_END, part) < 0) {
+          part.setEnd(range.endContainer, range.endOffset);
+        }
+        if (!part.toString().trim()) continue;
         const n = Number(el.id.replace('verse-', ''));
         if (!Number.isFinite(n)) continue;
         if (n < min) min = n;

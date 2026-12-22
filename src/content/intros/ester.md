@@ -3,9 +3,9 @@ title: Introducción a Ester
 book: ester
 ---
 
-# Ester
+## Ester
 
-## Introducción
+### Introducción
 
 El **Libro de Ester** contiene una de las escenas más emocionantes de la Historia Sagrada.
 
@@ -17,7 +17,7 @@ Entre los primeros objetivos de Amán se encontraba **Mardoqueo**, padre adoptiv
 
 ---
 
-# Ester intercede por su pueblo
+## Ester intercede por su pueblo
 
 Durante un banquete, Ester reveló al rey su nacionalidad hebrea y le pidió protección para ella y para su pueblo frente a la persecución de Amán.
 
@@ -31,7 +31,7 @@ En memoria de esta liberación, los judíos instituyeron la fiesta de **Purim**,
 
 ---
 
-# El texto hebreo y las adiciones deuterocanónicas
+## El texto hebreo y las adiciones deuterocanónicas
 
 El texto **masorético** conservado actualmente en la Biblia hebrea contiene solamente **10 capítulos**.
 
@@ -49,7 +49,7 @@ En esta edición, dichos fragmentos se presentan siguiendo el texto de la **Vulg
 
 ---
 
-# Historicidad
+## Historicidad
 
 El carácter histórico del Libro de Ester ha sido reconocido tradicionalmente tanto por la tradición **judía** como por la **cristiana**.
 
@@ -66,7 +66,7 @@ Mientras esta cuestión permanezca abierta, la introducción mantiene la **opini
 
 ---
 
-# Fecha de composición
+## Fecha de composición
 
 Existen distintas opiniones acerca de la fecha en que fue compuesto.
 
@@ -76,7 +76,7 @@ Otros consideran que su composición tuvo lugar durante la época de los **Macab
 
 ---
 
-# Canonicidad
+## Canonicidad
 
 La canonicidad del Libro de Ester está firmemente establecida.
 
@@ -93,7 +93,7 @@ La diferencia entre los cánones bíblicos se manifiesta aquí claramente:
 
 ---
 
-# Ester como figura de María
+## Ester como figura de María
 
 Los **Santos Padres** han visto en Ester una figura de la **Santísima Virgen María**.
 

@@ -3,9 +3,9 @@ title: Introducción a Sapienciales y Job
 book: job
 ---
 
-# Libros Sapienciales
+## Libros Sapienciales
 
-## Introducción
+### Introducción
 
 Después de los libros históricos, el canon del Antiguo Testamento presenta el grupo de los **Libros Sapienciales**, también llamados:
 
@@ -25,7 +25,7 @@ Este grupo comprende los siguientes libros:
 
 ---
 
-# ¿Qué es la sabiduría bíblica?
+## ¿Qué es la sabiduría bíblica?
 
 Estos libros reciben principalmente el nombre de **sapienciales** porque contienen la **Sabiduría** tal como la entiende la Sagrada Escritura.
 
@@ -46,7 +46,7 @@ Como afirma el Eclesiástico:
 
 ---
 
-# La verdadera sabiduría
+## La verdadera sabiduría
 
 La concepción bíblica de la sabiduría difiere profundamente de la idea moderna, que suele identificarla con una gran cantidad de conocimientos.
 
@@ -60,7 +60,7 @@ Por ello, la tradición cristiana reconoce la **Sabiduría** como uno de los **d
 
 ---
 
-# Los libros sapienciales en la liturgia
+## Los libros sapienciales en la liturgia
 
 La liturgia de la Iglesia suele citar estos libros, con excepción de **Job** y los **Salmos**, bajo la denominación general de **Libro de la Sabiduría**.
 
@@ -68,7 +68,7 @@ El antiguo **Targum** judío utilizaba igualmente el nombre **Séfer Hokmah** ("
 
 ---
 
-# La poesía hebrea
+## La poesía hebrea
 
 Desde el punto de vista literario, los libros sapienciales pertenecen al género **poético**.
 
@@ -84,15 +84,15 @@ Su rasgo principal es el llamado **paralelismo de los miembros**, es decir, la r
 
 Existen tres formas principales de paralelismo.
 
-### Paralelismo sinónimo
+#### Paralelismo sinónimo
 
 El segundo verso expresa la misma idea utilizando palabras semejantes.
 
-### Paralelismo antitético
+#### Paralelismo antitético
 
 El segundo verso presenta la idea contraria, estableciendo un contraste.
 
-### Paralelismo sintético
+#### Paralelismo sintético
 
 El segundo verso desarrolla o amplía el pensamiento del primero.
 
@@ -100,7 +100,7 @@ En algunos pasajes también pueden distinguirse estrofas.
 
 ---
 
-# La poesía en otros libros bíblicos
+## La poesía en otros libros bíblicos
 
 El género poético no se limita a los libros sapienciales.
 
@@ -112,9 +112,9 @@ También aparece en buena parte de los libros proféticos y en diversos pasajes 
 
 ---
 
-# Job
+## Job
 
-## Introducción
+### Introducción
 
 El **Libro de Job** nos traslada nuevamente a la época de los patriarcas.
 
@@ -128,9 +128,9 @@ En ello se distingue el santo del Antiguo Testamento del cristiano.
 
 ---
 
-# Estructura del libro
+## Estructura del libro
 
-## Prólogo (Job 1–2)
+### Prólogo (Job 1–2)
 
 El libro comienza mostrando cómo **Satanás** obtiene permiso de Dios para poner a prueba la fidelidad de Job.
 
@@ -144,7 +144,7 @@ A pesar de ello permanece fiel a Dios.
 
 ---
 
-## Los diálogos (Job 3–42,6)
+### Los diálogos (Job 3–42,6)
 
 La parte principal del libro consiste en un extenso diálogo entre Job y sus tres amigos.
 
@@ -164,7 +164,7 @@ Ninguno de ellos alcanza la explicación definitiva.
 
 ---
 
-## La intervención de Eliú
+### La intervención de Eliú
 
 Cuando el diálogo parece agotado, interviene **Eliú**, quien propone una comprensión más profunda.
 
@@ -178,7 +178,7 @@ Su enseñanza prepara la respuesta definitiva de Dios.
 
 ---
 
-## La respuesta de Dios
+### La respuesta de Dios
 
 Finalmente, Dios habla desde el torbellino.
 
@@ -196,13 +196,13 @@ El hombre no puede comprender plenamente los designios divinos, pero sí confiar
 
 ---
 
-## Epílogo (Job 42,7–17)
+### Epílogo (Job 42,7–17)
 
 Después de la prueba, Dios restituye a Job sus bienes y lo bendice con mayor abundancia que antes.
 
 ---
 
-# Historicidad de Job
+## Historicidad de Job
 
 La existencia histórica de Job está respaldada por diversos textos de la Sagrada Escritura.
 
@@ -222,7 +222,7 @@ Lo que sí parece admitirse es que Job **no pertenecía al pueblo de Israel**, l
 
 ---
 
-# Autor del libro
+## Autor del libro
 
 Se desconoce el nombre del autor inspirado.
 
@@ -243,7 +243,7 @@ Muchos consideran que fue compuesto **antes del cautiverio de Babilonia**, duran
 
 ---
 
-# Job como figura de Cristo
+## Job como figura de Cristo
 
 La tradición cristiana contempla a **Job** como una de las más profundas figuras de **Jesucristo**.
 
@@ -266,7 +266,7 @@ A la luz de la Cruz, el drama de Job adquiere su sentido pleno.
 
 ---
 
-# Job en la liturgia
+## Job en la liturgia
 
 La Iglesia concede un lugar privilegiado al Libro de Job en la **Liturgia de Difuntos**.
 

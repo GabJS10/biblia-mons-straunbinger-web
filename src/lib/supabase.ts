@@ -39,6 +39,19 @@ export const supabase = createClient<Database>(supabaseUrl, supabaseAnonKey, {
 });
 
 /**
+ * ¿Hay una sesión guardada en este navegador? Si no se puede renovar por falta de
+ * red, supabase-js informa de "sin sesión" pero la conserva; solo la borra al
+ * cerrarla o si ya no es válida.
+ */
+export function hasStoredSession(): boolean {
+  try {
+    return Object.keys(localStorage).some((k) => /^sb-.+-auth-token$/.test(k));
+  } catch {
+    return false;
+  }
+}
+
+/**
  * Lanza el login de Google (mismo flujo en todo el sitio: AuthWidget y el
  * resaltado del lector lo comparten en vez de duplicar `signInWithOAuth`).
  * Redirige a Google y de vuelta a la misma página desde la que se invocó.

@@ -3,9 +3,9 @@ title: Introducción a Isaías
 book: isaias
 ---
 
-# LIBROS PROFÉTICOS
+## LIBROS PROFÉTICOS
 
-## Introducción
+### Introducción
 
 La palabra **profeta** es de origen griego y designa al que habla por otro, es decir, en lugar de otro. Equivale, por tanto, en cierto sentido, a las palabras _intérprete_ o _vocero_.
 
@@ -18,7 +18,7 @@ Ambos nombres expresan la idea de que el profeta es **instrumento de Dios**, un 
 
 Según **I Reyes 9, 9**, el «vidente» es el precursor de los demás profetas. En efecto, durante la época de los patriarcas, el proceso profético se desarrolla principalmente mediante la **visión y la iluminación interior**, mientras que posteriormente, sobre todo en las «escuelas de profetas», se cultivaba el éxtasis, característica de los profetas posteriores, llamados precisamente _nabí_.
 
-### Otras denominaciones del profeta
+#### Otras denominaciones del profeta
 
 Existen también otras denominaciones metafóricas:
 
@@ -31,7 +31,7 @@ Existen también otras denominaciones metafóricas:
 
 Cf. **Isaías 21, 1; 52, 8; Ezequiel 3, 11; Jeremías 17, 16; IV Reyes 4, 25; 5, 8; Isaías 20, 3; Amós 3, 7; Ageo 1, 13.**
 
-## La misión del profeta
+### La misión del profeta
 
 El concepto de profeta se desprende de esos nombres. Él es **vidente u hombre inspirado por Dios**.
 
@@ -59,7 +59,7 @@ El mensaje profético no es otra cosa que:
 - «Carga de Yahvé».
 - «Así dijo el Señor».
 
-### Los grandes temas de los profetas
+#### Los grandes temas de los profetas
 
 Entre los temas principales de los profetas de Israel encontramos:
 
@@ -70,7 +70,7 @@ Entre los temas principales de los profetas de Israel encontramos:
 - La venida del Mesías.
 - La misión del pueblo de Dios entre las naciones.
 
-## ¿Cómo se producían las profecías?
+### ¿Cómo se producían las profecías?
 
 La luz profética no residía permanentemente en el profeta (**II Pedro 1, 20 ss.**), sino que se manifestaba como una especie de impresión o acción pasajera, según explica Santo Tomás.
 
@@ -91,7 +91,7 @@ Pero Dios no siempre iluminaba al profeta mediante actos o símbolos. A menudo l
 
 Un ejemplo de esto lo encontramos en **Isaías 7, 14**.
 
-## El profeta como signo de la profecía
+### El profeta como signo de la profecía
 
 En ocasiones, el propio profeta encarnaba una profecía.
 
@@ -105,7 +105,7 @@ También sus tres hijos recibieron nombres que encerraban una profecía:
 
 Cf. **Oseas 1**.
 
-## La vida del verdadero profeta
+### La vida del verdadero profeta
 
 El profeta auténtico subrayaba muchas veces el sentido de su mensaje mediante su propia manera de vivir.
 
@@ -118,7 +118,7 @@ Llevaba una vida austera, utilizaba vestidos ásperos y, en ocasiones, un saco d
 
 Algunos vivieron solos e incluso célibes, como **Elías, Eliseo y Jeremías**.
 
-## Los verdaderos y los falsos profetas
+### Los verdaderos y los falsos profetas
 
 No faltó en Israel la peste de los **falsos profetas**.
 
@@ -130,7 +130,7 @@ Aunque tenga que anunciar cosas duras, «cargas», está lleno del espíritu del
 
 El falso profeta, por el contrario, se acomoda al gusto de su auditorio. Habla de «paz», anuncia cosas agradables y adula a la mayoría, porque esto le proporciona beneficios.
 
-### Diferencias fundamentales
+#### Diferencias fundamentales
 
 | Profeta verdadero                          | Falso profeta                         |
 | ------------------------------------------ | ------------------------------------- |
@@ -158,7 +158,7 @@ Esto fue anunciado de manera tremenda para los últimos tiempos:
 - **Judas 18.**
 - **Mateo 24, 11.**
 
-### Advertencia de Jesucristo
+#### Advertencia de Jesucristo
 
 Jesús nos previene amorosamente, como Buen Pastor, para que nos guardemos de los falsos profetas y falsos pastores.
 
@@ -179,7 +179,7 @@ No se presentarían necesariamente como revolucionarios antirreligiosos, sino co
 
 Su sello sería el aplauso con que serían recibidos (**Lucas 6, 26**), mientras que la persecución sería el sello de los profetas verdaderos (**Lucas 6, 22 ss.**).
 
-## El lenguaje poético de los profetas
+### El lenguaje poético de los profetas
 
 En general, los profetas preferían el **lenguaje poético**.
 
@@ -196,7 +196,7 @@ Sólo en **Jeremías, Ezequiel y Daniel** encontramos considerables trozos de pr
 
 El estilo poético no sólo proporcionó a los videntes del Antiguo Testamento una extraordinaria capacidad para expresarse mediante imágenes llenas de esplendor y originalidad, sino que también les aseguró un lugar privilegiado en la literatura mundial.
 
-## Las dificultades para interpretar las profecías
+### Las dificultades para interpretar las profecías
 
 No es extraño, por tanto, que la interpretación de las profecías tropiece con numerosas oscuridades.
 
@@ -218,7 +218,7 @@ La lección de exégesis fue tan íntima y ardorosa que los discípulos sentían
 
 > «¿No ardían nuestros corazones dentro de nosotros, mientras nos hablaba en el camino y nos explicaba las Escrituras?» (Lucas 24, 32).
 
-### ¿Por qué son oscuras las profecías?
+#### ¿Por qué son oscuras las profecías?
 
 Las dificultades aumentan debido a:
 
@@ -230,13 +230,13 @@ Las dificultades aumentan debido a:
 
 Cf. **Jeremías 30, 24; Isaías 60, 22; Daniel 12, 4.**
 
-## Los descubrimientos arqueológicos
+### Los descubrimientos arqueológicos
 
 En cuanto a las alusiones históricas y culturales, el exegeta dispone actualmente de un conjunto muy amplio de conocimientos adquiridos mediante investigaciones y excavaciones sobre el antiguo mundo oriental.
 
 Como observa la Encíclica bíblica **Divino Afflante Spiritu**, estos descubrimientos permiten comprender mucho mejor la manera de pensar y expresarse de los profetas de Israel.
 
-## Profecías de múltiples cumplimientos
+### Profecías de múltiples cumplimientos
 
 Con todo, las profecías permanecen envueltas en el misterio, salvo aquellas que ya se han cumplido.
 
@@ -251,7 +251,7 @@ El primer acontecimiento funciona como **figura del segundo**.
 
 Muchas profecías resultan prácticamente enigmas si el expositor no tiene presente esta regla hermenéutica: el cumplimiento de una profecía puede constituir, a su vez, una figura de un acontecimiento futuro.
 
-## Los profetas como misioneros de Israel
+### Los profetas como misioneros de Israel
 
 Sería erróneo considerar a los profetas únicamente como portadores de predicciones sobre el futuro.
 
@@ -259,7 +259,7 @@ Fueron, ante todo, **misioneros de su propio pueblo**.
 
 Si Israel conservó su religión y su fe y permaneció firme en medio de un mundo idólatra, esto no se debió principalmente al mérito de la sinagoga oficial, sino a los profetas que, a pesar de las persecuciones sufridas, no desistieron de ser predicadores del Altísimo.
 
-## Los profetas y los cristianos
+### Los profetas y los cristianos
 
 Nosotros, que gozamos de la luz del Evangelio y estamos:
 
@@ -281,9 +281,9 @@ Porque:
 
 ---
 
-# ISAÍAS
+## ISAÍAS
 
-## Introducción
+### Introducción
 
 No todos los profetas nos han dejado sus visiones en forma escrita.
 
@@ -299,7 +299,7 @@ En el año **442 d. C.**, sus restos fueron transportados a Constantinopla.
 
 La Iglesia celebra su memoria el **6 de julio**.
 
-## Importancia de Isaías
+### Importancia de Isaías
 
 Isaías es el primero de los profetas del Antiguo Testamento, ante todo por la perfección de su lenguaje, que representa el **siglo de oro de la literatura hebrea**.
 
@@ -316,7 +316,7 @@ Nadie recibió tantas iluminaciones acerca de la salud mesiánica. Por ello **Sa
 
 > «El Evangelista entre los profetas».
 
-## Estructura del libro de Isaías
+### Estructura del libro de Isaías
 
 En el libro de Isaías pueden distinguirse:
 
@@ -325,7 +325,7 @@ En el libro de Isaías pueden distinguirse:
 3. **Sección histórica:** capítulos 36-39.
 4. **Segunda parte:** capítulos 40-66.
 
-### Primera parte: capítulos 2-35
+#### Primera parte: capítulos 2-35
 
 Es una colección de profecías, exhortaciones y amonestaciones cuyo punto de partida es el peligro asirio.
 
@@ -345,11 +345,11 @@ Por eso reciben también el nombre de:
 
 > **«Libro de Emmanuel»**.
 
-### Sección histórica: capítulos 36-39
+#### Sección histórica: capítulos 36-39
 
 Entre la primera y la segunda parte se encuentra un conjunto de cuatro capítulos, **36-39**, que constituye una especie de bosquejo histórico.
 
-### Segunda parte: capítulos 40-66
+#### Segunda parte: capítulos 40-66
 
 El capítulo 40 da comienzo a la segunda parte del libro.
 
@@ -363,7 +363,7 @@ Pero, además de esta finalidad inmediata, su objeto principal es anunciar el **
 
 A esta salud precede la **Pasión del Siervo de Dios**, descrita proféticamente con una claridad verdaderamente sorprendente.
 
-## La autenticidad de la segunda parte
+### La autenticidad de la segunda parte
 
 No es de extrañar que la crítica racionalista haya atacado la autenticidad de esta segunda parte, atribuyéndola a otro autor posterior al cautiverio babilónico.
 

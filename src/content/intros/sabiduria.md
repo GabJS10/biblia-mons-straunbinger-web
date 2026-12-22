@@ -3,9 +3,9 @@ title: Introducción a la Sabiduría
 book: sabiduria
 ---
 
-# Sabiduría
+## Sabiduría
 
-## Introducción
+### Introducción
 
 El Libro de la Sabiduría forma juego con los libros de los **Proverbios** y **Eclesiastés**.
 
@@ -13,7 +13,7 @@ Trata de la Sabiduría, pero presentándola no ya como aquel —en forma de virt
 
 Más que otros libros del Antiguo Testamento, tiene éste por objeto inculcar a los reyes y dirigentes la noción de su cometido, su alto destino y su tremenda responsabilidad ante Dios, y a todos la admiración y el amor de la sabiduría, la cual aparece dotada de personalidad y atributos divinos, como que no es sino el **Verbo eterno del Padre**, que había de encarnarse por obra del Espíritu Santo para revelarse a los hombres.
 
-## La Sabiduría como luz de Dios
+### La Sabiduría como luz de Dios
 
 En los Salmos presenta el Profeta David al sol como una imagen de Dios, de cuyo benéfico influjo nadie puede esconderse (Salmo 18, 6 s.).
 
@@ -47,7 +47,7 @@ Así es la divina maravilla de la Sabiduría.
 
 Es decir, que probarla es adoptarla, pero también que nadie la querrá mientras no la guste, porque, ni puede amarse lo que no se conoce, ni tampoco se puede dejar de amar aquello que se conoce como soberanamente amable.
 
-## El misterio de Dios Amor
+### El misterio de Dios Amor
 
 Tal es el misterio del Dios Amor:
 
@@ -74,7 +74,7 @@ Nacidos de Dios (Juan 1, 12-13), somos semejantes al mismo Jesucristo:
 
 para que Él sea nuestro Hermano mayor (Romanos 8, 29).
 
-## La Sabiduría y el amor de Dios
+### La Sabiduría y el amor de Dios
 
 Tal es la sabiduría cuya descripción, que es como decir su elogio, se hace en este libro sublime.
 
@@ -97,7 +97,7 @@ Cada uno puede hacer la experiencia, y preguntarse si, mientras está con su men
 
 Y así es como la Sabiduría lleva a la humildad, pues el que esto experimenta comprende bien que, si se libró del pecado, no fue por méritos propios, sino por virtud de la Palabra divina que le conquistó el corazón.
 
-## La Palabra divina como alimento
+### La Palabra divina como alimento
 
 Tal es exactamente lo que enseña, desde el Salmo 1° (versículos 1-3), el Profeta David, a quien Dios puso:
 
@@ -130,7 +130,7 @@ Y eso es lo que el Papa acaba de proponer a los Pastores de almas, recordándole
 
 He aquí lo que el Sumo Pontífice Pío XII se propone al promover con la nueva Encíclica _Divino Afflante Spiritu_ el amor a la Biblia, y su enseñanza al pueblo, sin detenerse hasta llegar a darla y comentarla en la prensa.
 
-## Autoría y composición
+### Autoría y composición
 
 El libro de la Sabiduría fue escrito en **griego** y pertenece, por lo tanto, a los **Libros deuterocanónicos** de la Biblia.
 
@@ -146,7 +146,7 @@ Ahora bien, como Salomón aparece hablando en los capítulos 7, 8 y 9, nada impi
 
 El verdadero autor, desconocido, debió de ser un varón piadoso que buscaba consuelo en la contemplación de los misterios de Dios, y parece que se propuso fortalecer a las víctimas de una persecución, para lo cual el Libro es de una inspiración incomparable.
 
-## Fecha y contexto de composición
+### Fecha y contexto de composición
 
 El tiempo de la composición no ha de fijarse antes del año **300 a. C.**
 

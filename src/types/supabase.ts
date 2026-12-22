@@ -68,11 +68,11 @@ export type Database = {
         }
         Relationships: [
           {
-            foreignKeyName: "highlights_collection_id_fkey"
-            columns: ["collection_id"]
+            foreignKeyName: "highlights_collection_owner_fkey"
+            columns: ["collection_id", "user_id"]
             isOneToOne: false
             referencedRelation: "collections"
-            referencedColumns: ["id"]
+            referencedColumns: ["id", "user_id"]
           },
         ]
       }

@@ -3,9 +3,9 @@ title: Introducción al Libro de Rut
 book: rut
 ---
 
-# Rut
+## Rut
 
-## Introducción
+### Introducción
 
 El **Libro de Rut** puede considerarse como un complemento del **Libro de los Jueces** y, al mismo tiempo, una introducción a los **Libros de los Reyes**.
 
@@ -17,7 +17,7 @@ Tanto **Booz** como **Rut** aparecen en la genealogía de Jesucristo (cf. Mateo 
 
 ---
 
-# Autor y fecha
+## Autor y fecha
 
 No se conoce con certeza cuándo fue escrito este breve libro.
 
@@ -27,7 +27,7 @@ Tradicionalmente se ha supuesto que su autor pudo ser el mismo que escribió el 
 
 ---
 
-# Finalidad del libro
+## Finalidad del libro
 
 El Libro de Rut ofrece un hermoso ejemplo de la **Providencia divina**, mostrando cómo Dios dispone incluso los acontecimientos más pequeños para realizar sus grandes designios.
 
@@ -35,9 +35,9 @@ A través de su relato enseña que la fidelidad, la virtud y la confianza en Dio
 
 ---
 
-# Personajes principales
+## Personajes principales
 
-## Rut
+### Rut
 
 Rut es presentada como un modelo de:
 
@@ -48,11 +48,11 @@ Rut es presentada como un modelo de:
 
 Su entrega a Noemí y su incorporación al pueblo de Israel manifiestan una fe ejemplar.
 
-## Noemí
+### Noemí
 
 La suegra de Rut aparece como ejemplo de confianza en Dios y de perseverancia en medio de la adversidad.
 
-## Booz
+### Booz
 
 Booz representa el ideal del israelita justo y generoso.
 
@@ -60,7 +60,7 @@ Además de ser un hombre virtuoso, pertenece a la estirpe real de la cual nacer�
 
 ---
 
-# Enseñanza principal
+## Enseñanza principal
 
 El libro enseña que Dios guía la historia con sabiduría y providencia, utilizando incluso los acontecimientos cotidianos para llevar adelante su plan de salvación.
 
@@ -68,7 +68,7 @@ La incorporación de Rut, una extranjera, al pueblo de Israel anticipa también 
 
 ---
 
-# El matrimonio levirático
+## El matrimonio levirático
 
 El Libro de Rut puede entenderse también como una recomendación del **matrimonio levirático**, mencionado en **Deuteronomio 25,5**.
 

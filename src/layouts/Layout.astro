@@ -27,14 +27,19 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
         wrong theme. `is:inline` deja el script tal cual en el <head> y bloquea
         el pintado hasta ejecutarse. */}
     <script is:inline>
-      const t = localStorage.getItem('theme');
+      let t, fs;
+      try {
+        t = localStorage.getItem('theme');
+        fs = parseFloat(localStorage.getItem('fontScale'));
+      } catch {
+        /* storage bloqueado: valores por defecto */
+      }
       document.documentElement.dataset.theme =
         t === 'light' || t === 'dark' || t === 'reading' ? t : 'light';
 
       /* Escala del texto de lectura: se aplica ANTES del primer render para que
          no haya salto de tamaño al cargar. Clave propia ('fontScale'),
          independiente del tema. Fallback a 1 si no existe o es inválida. */
-      const fs = parseFloat(localStorage.getItem('fontScale'));
       if (fs >= 0.85 && fs <= 1.45) {
         document.documentElement.style.setProperty('--verse-font-scale', String(fs));
       }

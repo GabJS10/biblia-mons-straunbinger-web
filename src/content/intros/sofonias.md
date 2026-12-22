@@ -3,7 +3,7 @@ title: Introducción a Sofonías
 book: sofonias
 ---
 
-# Sofonías
+## Sofonías
 
 Sofonías, contemporáneo de Habacuc, descendiente directo, según parece decirlo él mismo, del santo rey Exequías (cf. 1, 1), profetizó durante el reinado de Josías (638-608), probablemente antes o en el curso de la reforma del culto que llevó a cabo este otro santo rey.
 
@@ -11,7 +11,7 @@ El profeta se dirige contra la **idolatría y la injusticia reinantes en Judá**
 
 Luego vaticina contra los pueblos paganos, en primer lugar los filisteos y asirios, y termina, como casi todos los profetas, prediciendo la **salud mesiánica** con palabras que denotan un asombroso amor de Dios por Israel.
 
-## Memoria de Sofonías
+### Memoria de Sofonías
 
 La Iglesia celebra la memoria de Sofonías (**3 de diciembre**) como lo hace con los demás profetas y grandes santos del Antiguo Testamento.
 

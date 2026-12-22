@@ -1,0 +1,56 @@
+---
+/**
+ * Llamadas a nota (¹²³…) de un versículo o de un título de sección. Muestran el
+ * NÚMERO LOCAL del capítulo; el `href` usa el ID global para que el ancla
+ * `#footnote-<idGlobal>` sea única.
+ */
+import type { NoteRef } from '../lib/chapterFlow';
+
+interface Props {
+  notes: NoteRef[];
+}
+
+const { notes } = Astro.props;
+
+// Superíndices en dígitos Unicode (¹²³…) para el marcador local.
+const SUP = ['⁰', '¹', '²', '³', '⁴', '⁵', '⁶', '⁷', '⁸', '⁹'];
+const toSup = (n: number) =>
+  String(n)
+    .split('')
+    .map((d) => SUP[Number(d)])
+    .join('');
+---
+
+{
+  notes.map((note) => (
+    <a
+      class="footnote-ref"
+      href={`#footnote-${note.globalId}`}
+      aria-label={`Nota ${note.localNum}`}
+    >
+      {toSup(note.localNum)}
+    </a>
+  ))
+}
+
+<style>
+  .footnote-ref {
+    font-size: 0.85em;
+    color: var(--accent);
+    text-decoration: none;
+    /* Superíndice pequeño pero con área de toque ampliada: el padding vertical
+       agranda la caja clickeable sin cambiar el tamaño visible del marcador ni
+       el interlineado de la prosa. */
+    padding: 0.5em 0.35em;
+    margin: 0 -0.15em;
+  }
+  .footnote-ref:hover {
+    color: var(--accent);
+    text-decoration: underline;
+  }
+  .footnote-ref:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 1px;
+    border-radius: 3px;
+  }
+</style>

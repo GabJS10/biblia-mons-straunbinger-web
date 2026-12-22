@@ -5,17 +5,18 @@
  * - `id="verse-{number}"` en el contenedor: destino de los enlaces de retorno
  *   "↑" de las notas al pie.
  * - Número de versículo visible (color `--accent`).
- * - Superíndices de nota con el NÚMERO LOCAL del capítulo; el `href` usa el ID
- *   global para que el ancla `#footnote-<idGlobal>` sea única.
+ *   Es también el control de teclado para resaltar (ver HighlightPicker).
+ * - Llamadas a nota: ver `NoteRefs`.
  *
  * `dropcap`: cuando es el PRIMER versículo de un capítulo, su primera letra se
- * renderiza como versal (letra capitular). En ese caso se omite el número de
- * versículo visible (el "1" es redundante frente a la versal que abre el
- * capítulo; el ancla `#verse-1` se conserva en el contenedor). La versal se
+ * renderiza como versal (letra capitular). En ese caso el "1" solo aparece al
+ * enfocarlo con el teclado (es redundante frente a la versal). Si el capítulo
+ * empieza en otro número, porque falta el 1, sí se muestra. La versal se
  * separa como texto real —no `aria-hidden`— para que los lectores de pantalla
  * lean "E" + "n el principio…" de corrido, sin perder la palabra.
  */
 import type { NoteRef } from '../lib/chapterFlow';
+import NoteRefs from './NoteRefs.astro';
 
 interface Props {
   number: number;
@@ -26,14 +27,6 @@ interface Props {
 
 const { number, text, notes, dropcap = false } = Astro.props;
 
-// Superíndices en dígitos Unicode (¹²³…) para el marcador local.
-const SUP = ['⁰', '¹', '²', '³', '⁴', '⁵', '⁶', '⁷', '⁸', '⁹'];
-const toSup = (n: number) =>
-  String(n)
-    .split('')
-    .map((d) => SUP[Number(d)])
-    .join('');
-
 // Para la versal: separar la primera letra (ignorando espacios iniciales) del
 // resto del versículo. Ambas partes quedan como texto dentro de `.verse-text`.
 const trimmed = text.replace(/^\s+/, '');
@@ -42,27 +35,19 @@ const rest = trimmed.slice(1);
 ---
 
 <span class="verse" id={`verse-${number}`}>
+  <sup
+    class:list={['verse-num', { 'verse-num--foco': dropcap && number === 1 }]}
+    role="button"
+    tabindex="0"
+    aria-label={`Versículo ${number}: resaltar`}>{number}</sup>
   {
     dropcap ? (
       <span class="verse-text"><span class="dropcap">{initial}</span>{rest}</span>
     ) : (
-      <Fragment>
-        <sup class="verse-num" aria-hidden="true">{number}</sup>
-        <span class="verse-text">{text}</span>
-      </Fragment>
+      <span class="verse-text">{text}</span>
     )
   }
-  {
-    notes.map((note) => (
-      <a
-        class="footnote-ref"
-        href={`#footnote-${note.globalId}`}
-        aria-label={`Nota ${note.localNum}`}
-      >
-        {toSup(note.localNum)}
-      </a>
-    ))
-  }
+  <NoteRefs notes={notes} />
 </span>
 
 <style>
@@ -79,6 +64,16 @@ const rest = trimmed.slice(1);
     margin-right: 0.15em;
     vertical-align: super;
     line-height: 0;
+  }
+
+  .verse-num:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+    border-radius: 2px;
+  }
+  .verse-num--foco:not(:focus-visible) {
+    position: absolute;
+    clip-path: inset(50%);
   }
 
   .verse-text {
@@ -98,25 +93,5 @@ const rest = trimmed.slice(1);
     line-height: 0.8;
     color: var(--accent);
     margin: 0.1rem 0.12em 0 0;
-  }
-
-  .footnote-ref {
-    font-size: 0.85em;
-    color: var(--accent);
-    text-decoration: none;
-    /* Superíndice pequeño pero con área de toque ampliada: el padding vertical
-       agranda la caja clickeable sin cambiar el tamaño visible del marcador ni
-       el interlineado de la prosa. */
-    padding: 0.5em 0.35em;
-    margin: 0 -0.15em;
-  }
-  .footnote-ref:hover {
-    color: var(--accent);
-    text-decoration: underline;
-  }
-  .footnote-ref:focus-visible {
-    outline: 2px solid var(--accent);
-    outline-offset: 1px;
-    border-radius: 3px;
   }
 </style>

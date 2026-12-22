@@ -3,7 +3,7 @@ title: Introducción a Amós
 book: amos
 ---
 
-# Amós
+## Amós
 
 Antes de su vocación, Amós fue pastor y labrador que apacentaba sus ovejas y cultivaba cabrahígos en Tecoa, localidad de la montaña de Judá, situada a 20 kilómetros al sur de Jerusalén.
 
@@ -11,13 +11,13 @@ A pesar de su pertenencia al reino de Judá, Dios lo llamó al reino de Israel (
 
 Amós desempeñó su cargo en los días de Ocías (Azarías), rey de Judá (789-738), y Jeroboam II, rey de Israel (783-743).
 
-## El ministerio de Amós
+### El ministerio de Amós
 
 Desde un principio, el profeta se mostró intrépido defensor de la Ley de Dios, especialmente en su encarnizada lucha contra el culto del becerro adorado en Betel.
 
 Perseguido por Amasías, sacerdote de aquel becerro (7, 10), el profeta murió mártir, según una tradición judía. La Iglesia le conmemora en el calendario de los santos el **30 de marzo**.
 
-## División del libro
+### División del libro
 
 Los primeros dos capítulos contienen amenazas contra los pueblos vecinos, mientras los **capítulos 3-6** comprenden profecías contra el reino de Israel.
 

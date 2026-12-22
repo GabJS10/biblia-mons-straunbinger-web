@@ -3,9 +3,9 @@ title: Introducción a Cronicas
 book: i-paralipomenos-1-cronicas
 ---
 
-# I Paralipómenos (1 Crónicas)
+## I Paralipómenos (1 Crónicas)
 
-## Introducción
+### Introducción
 
 Los **Libros de los Paralipómenos** formaban originalmente una sola obra. Fueron divididos en dos por la traducción griega de los **Setenta (Septuaginta)**, probablemente por razones prácticas.
 
@@ -17,17 +17,17 @@ No deben confundirse con el **Libro de las Crónicas** o **Anales** citado repet
 
 ---
 
-# Estructura del libro
+## Estructura del libro
 
 El **Primer Libro de los Paralipómenos (1 Crónicas)** se divide en dos grandes partes.
 
-## Primera parte (1 Crónicas 1–9)
+### Primera parte (1 Crónicas 1–9)
 
 Presenta las genealogías desde **Adán** hasta **David**.
 
 Estas listas muestran la continuidad del pueblo elegido a través de la historia de la salvación.
 
-## Segunda parte (1 Crónicas 10–29)
+### Segunda parte (1 Crónicas 10–29)
 
 Está dedicada a la historia del rey **David**.
 
@@ -40,7 +40,7 @@ El relato pone especial atención en:
 
 ---
 
-# Contenido del Segundo Libro
+## Contenido del Segundo Libro
 
 El **Segundo Libro de los Paralipómenos (2 Crónicas)** comienza con la historia del reinado de **Salomón** (capítulos 1–9).
 
@@ -50,7 +50,7 @@ El libro concluye con el decreto del rey **Ciro**, que permitió el regreso de l
 
 ---
 
-# Finalidad del libro
+## Finalidad del libro
 
 Aunque los Paralipómenos resumen gran parte de la historia de Israel, constituyen una obra original e independiente.
 
@@ -64,7 +64,7 @@ Por ello, el autor:
 
 ---
 
-# Valor histórico
+## Valor histórico
 
 El hecho de que el autor seleccione principalmente acontecimientos religiosos no disminuye el valor histórico de la obra.
 
@@ -77,7 +77,7 @@ Estas fuentes probablemente no estuvieron disponibles para otros historiadores b
 
 ---
 
-# Las aparentes contradicciones
+## Las aparentes contradicciones
 
 Algunas diferencias entre los Paralipómenos y otros libros históricos del Antiguo Testamento se explican mediante una correcta interpretación de la Escritura.
 
@@ -85,7 +85,7 @@ Como recuerda **San Jerónimo**, el conocimiento de la historia sagrada encuentr
 
 ---
 
-# Autor
+## Autor
 
 El autor de los Paralipómenos es desconocido.
 
@@ -95,7 +95,7 @@ Otros consideran que ciertas secciones fueron ampliadas posteriormente, como la 
 
 ---
 
-# Fecha de composición
+## Fecha de composición
 
 Los libros fueron compuestos con toda probabilidad **después del cautiverio de Babilonia**, durante el período de la restauración del pueblo judío.
 
@@ -107,7 +107,7 @@ Su finalidad era:
 
 ---
 
-# Enseñanza principal
+## Enseñanza principal
 
 Los Paralipómenos presentan a Israel como un **pueblo teocrático**, es decir, un pueblo gobernado por Dios y elegido entre todas las naciones para rendir culto a Yahvé.
 
