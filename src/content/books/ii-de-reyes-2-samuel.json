@@ -405,10 +405,15 @@
       "verses": [
         {
           "number": 1,
-          "text": "Duró largo tiempo la guerra entre la casa de Saúl y la casa de David; pero David se hacía cada vez más fuerte y la casa de Saúl iba decayendo de día en día. 2Le nacieron a David hijos en Hebrón. Su primogénito fue Ammón, hijo de Ahinoam de Jesreel;",
+          "text": "Duró largo tiempo la guerra entre la casa de Saúl y la casa de David; pero David se hacía cada vez más fuerte y la casa de Saúl iba decayendo de día en día.",
           "footnoteRefs": [
             2025
           ]
+        },
+        {
+          "number": 2,
+          "text": "Le nacieron a David hijos en Hebrón. Su primogénito fue Ammón, hijo de Ahinoam de Jesreel;",
+          "footnoteRefs": []
         },
         {
           "number": 3,
@@ -506,7 +511,7 @@
         },
         {
           "number": 21,
-          "text": "Despues dijo Abner a David: “Me levantaré y partiré, para reunir a todo Israel con mi señor el rey; ellos harán alianza contigo y tú podrás reinar sobre cuanto desee tu alma.” Luego David despidió a Abner, el cual se marchó en paz.",
+          "text": "Después dijo Abner a David: “Me levantaré y partiré, para reunir a todo Israel con mi señor el rey; ellos harán alianza contigo y tú podrás reinar sobre cuanto desee tu alma.” Luego David despidió a Abner, el cual se marchó en paz.",
           "footnoteRefs": []
         },
         {
@@ -644,7 +649,12 @@
         },
         {
           "number": 5,
-          "text": "Fueron, pues, los hijos de Rimón beerotita, Recab y Baaná, y a la hora del calor del día entraron en casa de Isbóset, el cual estaba durmiendo la siesta del mediodía. Penetraron en el interior de la casa como para buscar trigo, y le hirieron en la ingle. Después huyeron Recab y su hermano Baaná.",
+          "text": "Fueron, pues, los hijos de Rimón beerotita, Recab y Baaná, y a la hora del calor del día entraron en casa de Isbóset, el cual estaba durmiendo la siesta del mediodía.",
+          "footnoteRefs": []
+        },
+        {
+          "number": 6,
+          "text": "Penetraron en el interior de la casa como para buscar trigo, y le hirieron en la ingle. Después huyeron Recab y su hermano Baaná.",
           "footnoteRefs": []
         },
         {
@@ -717,7 +727,12 @@
         },
         {
           "number": 2,
-          "text": "Ya anteriormente, cuando Saúl era rey sobre nosotros, capitaneabas tú a Israel en sus salidas y en sus entradas. Además te ha dicho Yahvé: ‘Tú apacentarás a Israel mi puedo, y tú serás el príncipe sobre Israel’.” ‘Llegaron, pues, todos los ancianos de Israel al rey, a Hebrón, y el rey David hizo alianza con ellos delante de Yahvé en Hebrón; y ellos ungieron a David por rey sobre Israel.",
+          "text": "Ya anteriormente, cuando Saúl era rey sobre nosotros, capitaneabas tú a Israel en sus salidas y en sus entradas. Además te ha dicho Yahvé: ‘Tú apacentarás a Israel mi pueblo, y tú serás el príncipe sobre Israel’.”",
+          "footnoteRefs": []
+        },
+        {
+          "number": 3,
+          "text": "Llegaron, pues, todos los ancianos de Israel al rey, a Hebrón, y el rey David hizo alianza con ellos delante de Yahvé en Hebrón; y ellos ungieron a David por rey sobre Israel.",
           "footnoteRefs": []
         },
         {
@@ -877,7 +892,7 @@
         },
         {
           "number": 3,
-          "text": "CoIocaron el Arca de Dios sobre un carro nuevo, y la llevaron de la casa de Abinadab, situada en el collado; Ozá y Ahío, hijos de Abinadab, conducían el carro nuevo.",
+          "text": "Colocaron el Arca de Dios sobre un carro nuevo, y la llevaron de la casa de Abinadab, situada en el collado; Ozá y Ahío, hijos de Abinadab, conducían el carro nuevo.",
           "footnoteRefs": []
         },
         {
@@ -1286,7 +1301,7 @@
         },
         {
           "number": 16,
-          "text": "Joab, hijo de Sarvia, mandaba el ejercito; Josafat, hijo de Ahilud, era cronista;",
+          "text": "Joab, hijo de Sarvia, mandaba el ejército; Josafat, hijo de Ahilud, era cronista;",
           "footnoteRefs": []
         },
         {
@@ -1326,7 +1341,12 @@
         },
         {
           "number": 3,
-          "text": "Dijo el rey: “¿Queda aún persona alguna de la casa de Saúl para que pueda yo hacerle misericordia de Dios?” Sibá respondió al rey: “Vive todavía un hijo de Jonatán, lisiado de ambos pies.” El rey le preguntó: “¿Dónde está?” Y dijo Sibá al rey: “He aquí que está en casa de Maquir, hijo de Amiel, en Lodebar.”",
+          "text": "Dijo el rey: “¿Queda aún persona alguna de la casa de Saúl para que pueda yo hacerle misericordia de Dios?” Sibá respondió al rey: “Vive todavía un hijo de Jonatán, lisiado de ambos pies.”",
+          "footnoteRefs": []
+        },
+        {
+          "number": 4,
+          "text": "El rey le preguntó: “¿Dónde está?” Y dijo Sibá al rey: “He aquí que está en casa de Maquir, hijo de Amiel, en Lodebar.”",
           "footnoteRefs": []
         },
         {
@@ -1454,10 +1474,15 @@
         },
         {
           "number": 12,
-          "text": "¡Ten buen ánimo, y esforcémonos por nuestro pueblo y por las ciudades de nuestro Dios; y que haga Yahvé lo que sea de su mayor agrado!” Efectivamente, cuando Joab y la gente que con él estaba avanzaron para atacar a los sirios, éstos huyeron delante de él.",
+          "text": "¡Ten buen ánimo, y esforcémonos por nuestro pueblo y por las ciudades de nuestro Dios; y que haga Yahvé lo que sea de su mayor agrado!”",
           "footnoteRefs": [
             2076
           ]
+        },
+        {
+          "number": 13,
+          "text": "Efectivamente, cuando Joab y la gente que con él estaba avanzaron para atacar a los sirios, éstos huyeron delante de él.",
+          "footnoteRefs": []
         },
         {
           "number": 14,
@@ -1558,15 +1583,25 @@
         },
         {
           "number": 9,
-          "text": "Pero Urías durmió a la entrada de la casa del rey con los demás siervos de su señor, y no bajó a su casa. 10Lo contaron a David, diciendo: “Urías no ha bajado a su casa.” Y dijo David a Urías: “¿No has venido de viaje? ¿Por qué, pues, no has bajado a tu casa?”",
+          "text": "Pero Urías durmió a la entrada de la casa del rey con los demás siervos de su señor, y no bajó a su casa.",
+          "footnoteRefs": []
+        },
+        {
+          "number": 10,
+          "text": "Lo contaron a David, diciendo: “Urías no ha bajado a su casa.” Y dijo David a Urías: “¿No has venido de viaje? ¿Por qué, pues, no has bajado a tu casa?”",
           "footnoteRefs": []
         },
         {
           "number": 11,
-          "text": "Urías respondió a David: “El Arca e Israel y Judá viven en tiendas, y mi señor Joab, con los servidores de mi señor, están acampados al raso; ¿e iría yo a mi casa, para comer y beber y acostarme con mi mujer? ¡Por tu vida, y por la vida de tu alma, que no haré tal cosa!” Replicó David a Urías: “Quédate aquí también hoy, y mañana te despacharé.” Y se quedó Urías en Jerusalén aquel día y el día siguiente.",
+          "text": "Urías respondió a David: “El Arca e Israel y Judá viven en tiendas, y mi señor Joab, con los servidores de mi señor, están acampados al raso; ¿e iría yo a mi casa, para comer y beber y acostarme con mi mujer? ¡Por tu vida, y por la vida de tu alma, que no haré tal cosa!”",
           "footnoteRefs": [
             2081
           ]
+        },
+        {
+          "number": 12,
+          "text": "Replicó David a Urías: “Quédate aquí también hoy, y mañana te despacharé.” Y se quedó Urías en Jerusalén aquel día y el día siguiente.",
+          "footnoteRefs": []
         },
         {
           "number": 13,
@@ -1869,11 +1904,16 @@
         },
         {
           "number": 2,
-          "text": "Amnón se apasionó tanto que por amor de su hermana Tamar vino a enfermar; pues siendo ella virgen le parecía a Amnón imposible hacer con ella cosa alguna. Tenía Amnón un amigo que se llamaba Jonadab, hijo de Sammá, hermano de David. Jonadab era un hombre muy astuto,",
+          "text": "Amnón se apasionó tanto que por amor de su hermana Tamar vino a enfermar; pues siendo ella virgen le parecía a Amnón imposible hacer con ella cosa alguna.",
           "footnoteRefs": []
         },
         {
           "number": 3,
+          "text": "Tenía Amnón un amigo que se llamaba Jonadab, hijo de Sammá, hermano de David. Jonadab era un hombre muy astuto,",
+          "footnoteRefs": []
+        },
+        {
+          "number": 4,
           "text": "y le preguntó: “¿Por qué, hijo del rey, te pones cada vez más flaco? ¿No quieres descubrírmelo?” Amnón le contestó: “Estoy enamorado de Tamar, hermana de mi hermano Absalón.”",
           "footnoteRefs": []
         },
@@ -3184,7 +3224,7 @@
         },
         {
           "number": 26,
-          "text": "Respóndió él: “¡Oh rey y señor mío, mi siervo me ha engañado! Porque tu siervo había dicho: Me aparejaré el asno, y montaré en él para ir con el rey, por cuanto tu siervo es cojo.",
+          "text": "Respondió él: “¡Oh rey y señor mío, mi siervo me ha engañado! Porque tu siervo había dicho: Me aparejaré el asno, y montaré en él para ir con el rey, por cuanto tu siervo es cojo.",
           "footnoteRefs": []
         },
         {
@@ -4415,7 +4455,7 @@
     "2115": "Los cereteos y feleteos, es decir, cretenses y filisteos, eran la guardia personal del rey (véase I Reyes 30, 14 y nota; II Reyes 8, 18). David los conoció cuando, perseguido por Saúl, estaba con los filisteos. Gat (o Get) es aquella ciudad filistea, en la cual David se había refugiado (I Reyes caps. 21 y 27). De ahí el nombre de geteos.",
     "2116": "La fidelidad con que el oficial filisteo responde a la magnanimidad de David, vale tanto más cuanto que los propios hijos habían abandonado al rey. El mismo caso ocurrirá cuando los gentiles abracen la religión de Cristo mientras “los hijos del reino”, los judíos, lo desechan (Mateo 8, 12).",
     "2117": "Hacia el desierto: a Jericó y al Jordán, atravesando el norte del desierto de Judá.",
-    "2118": "Esta orden de volver el Arca de Dios a la ciudad, es muy significativa. “El piadoso rey no quiere que el trono terrestre de Yahvé comparta con él las humillaciones. Las palabras que siguen, revelan una admirable sumisión a los decretos de Dios, sean ellos cuales fueren, y la confianza más completa2 (Fillion).",
+    "2118": "Esta orden de volver el Arca de Dios a la ciudad, es muy significativa. “El piadoso rey no quiere que el trono terrestre de Yahvé comparta con él las humillaciones. Las palabras que siguen, revelan una admirable sumisión a los decretos de Dios, sean ellos cuales fueren, y la confianza más completa (Fillion).",
     "2119": "La salida de David de la ingrata ciudad, y su subida al monte de los Olivos para adorar y llorar, es una imagen profética de lo que hizo Jesucristo el Jueves Santo. David es aquí imagen de Jesucristo, el verdadero David. Entristecido y humillado pasa el rey el Cedrón (versículo 23) y sube a aquel monte en que Cristo recibirá con perfecta sumisión el cáliz que el Padre le tiene preparado (Mateo 26, 30 ss.; Juan 18, 1 ss.). Cf. Salmo 109, 7.",
     "2120": "Arquita, o sea, oriundo del pueblo de Arac, situado al norte de Jerusalén, cerca de Betel.",
     "2121": "1 ss. La actitud de Sibá no es del todo trasparente. Parece que quiere traicionar a su señor para ponerse en posesión de sus bienes. Véase la defensa de Mefibóset en 19, 24-30.",
@@ -4453,7 +4493,7 @@
     "2153": "Cf. Josué 9, 3 y nota. Los gabaonitas no eran israelitas, sino restos de los cananeos, a los que Josué había jurado no extirparlos (Josué 9, 15). La conducta de Saúl contrasta con la que observó en I Reyes 15, 9.",
     "2154": "En Gabaa de Saúl, el elegido de Yahvé. Así también San Jerónimo. Algunas ediciones críticas traducen: en Gabaón, en el monte de Yahvé. Los gabaonitas invocan en su favor la ley del talión (Levítico 24, 20) y la de la expiación del homicidio (Núm. 35, 33). Nácar-Colunga explica este caso de la siguiente manera: La sangre sólo con sangre puede ser expiada, y los ejecutores de la sentencia, “vengadores de la sangre”, serán los mismos ofendidos. Mas el culpable era ya muerto. Pagará su casa, esto es, sus descendientes, porque contra la ley que manda: “No pagarán los hijos por los padres” (cf. Ezequiel 18, 1 ss.), está la otra que dice que Dios “castiga los pecados de los padres en los hijos hasta la tercera y cuarta generación” (Éxodo 20, 5). En todo este hecho resalta cuan grave cosa es el juramento y cómo Dios mira por la fidelidad de las palabras selladas con la invocación de su nombre.",
     "2155": "Merob: Así leen las ediciones críticas en vez de Micol. Cf. 6, 23 y nota; I Reyes 18, 19.",
-    "2156": "Los colgaron: Vulgata: los crucificaron. En Resfá se revela el amor materno en toda su grandeza. Se expuso al sol abrasador del día y al frio de la noche, estando en peligro de ser devorada por las fieras ella misma. “Defendió a los siete aunque sólo dos de ellos eran sus hijos. Los otros no tenían su sangre, pero eran también hijos de una madre. En su gran corazón había lugar para todos, su amor materno no podía excluir a los hijos de otra madre tan infeliz como ella, hijos que compartieron la triste suerte con los suyos” (Elpis).",
+    "2156": "Los colgaron: Vulgata: los crucificaron. En Resfá se revela el amor materno en toda su grandeza. Se expuso al sol abrasador del día y al frío de la noche, estando en peligro de ser devorada por las fieras ella misma. “Defendió a los siete aunque sólo dos de ellos eran sus hijos. Los otros no tenían su sangre, pero eran también hijos de una madre. En su gran corazón había lugar para todos, su amor materno no podía excluir a los hijos de otra madre tan infeliz como ella, hijos que compartieron la triste suerte con los suyos” (Elpis).",
     "2157": "David se apresura a hacer esta obra de misericordia para con los ajusticiados. Cf. Tob. 12, 12.",
     "2158": "La antorcha de Israel es David.",
     "2159": "18 ss. Elhanán, hijo de Jaaré-Oregim. San Jerónimo vierte, según la etimología: Adeodato, hijo del Bosque, y lo refiere a David. Goliat geteo: No se trata aquí de aquel Goliat a quien mató David. Un autorizado hebraísta propone la siguiente traducción. Elhanán, hijo de Yair betlehemita mató a Galeyat heteo. Cf. I Paralipómenos 20, 4-8.",

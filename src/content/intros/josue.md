@@ -1,5 +1,5 @@
 ---
-title: Introducción a Josue
+title: Introducción a Josué
 book: josue
 ---
 

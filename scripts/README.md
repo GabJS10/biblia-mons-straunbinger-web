@@ -90,6 +90,11 @@ números repetidos de: Génesis 24 y 39; Éxodo 6, 10, 23, 28 y 32; Levítico 4,
 Jueces 20; 1 Samuel 30; 1 Crónicas 15; Tobías 5; 2 Macabeos 5; Salmo 71; Eclesiastés 2;
 Isaías 19; Jeremías 8; Lamentaciones 5 y 3 Juan. El "24" tras Juan 18,13 es de Straubinger.
 
+También a mano: erratas del escaneo en todos los libros, palabras pegadas de Josué,
+versículos que venían unidos al anterior, y Jeremías 47,1 y Sofonías 2,1 (tomados de
+bibliastraubinger.com). Siguen sin texto Génesis 17,24, 42,31 y 43,13: tampoco están
+en el origen, donde el número faltante aparecía corrido.
+
 ## Notas de implementación
 
 - **Una página por capítulo (formato actual del sitio)**: la página del libro (`/<slug>/`)

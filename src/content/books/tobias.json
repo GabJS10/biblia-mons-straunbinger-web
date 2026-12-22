@@ -751,7 +751,7 @@
         },
         {
           "number": 22,
-          "text": "Despues de haber preparado todo lo necesario para el viaje, se despidió Tobías de su padre y de su madre, y los dos se pusieron en camino.",
+          "text": "Después de haber preparado todo lo necesario para el viaje, se despidió Tobías de su padre y de su madre, y los dos se pusieron en camino.",
           "footnoteRefs": []
         },
         {
@@ -974,10 +974,15 @@
         },
         {
           "number": 7,
-          "text": "dijo: “Bendito seas tú, hijo mío, porque eres hijo de un varón bueno, muy bueno.” Lloraron también Ana, su mujer, y Sara, hija de ambos.",
+          "text": "dijo: “Bendito seas tú, hijo mío, porque eres hijo de un varón bueno, muy bueno.”",
           "footnoteRefs": [
             3219
           ]
+        },
+        {
+          "number": 8,
+          "text": "Lloraron también Ana, su mujer, y Sara, hija de ambos.",
+          "footnoteRefs": []
         },
         {
           "number": 9,
@@ -1149,7 +1154,7 @@
         },
         {
           "number": 16,
-          "text": "VoIvió a dar la buena noticia, y tanto Ragüel como Ana, su mujer, alabaron a Dios,",
+          "text": "Volvió a dar la buena noticia, y tanto Ragüel como Ana, su mujer, alabaron a Dios,",
           "footnoteRefs": []
         },
         {
@@ -1518,7 +1523,12 @@
       "verses": [
         {
           "number": 1,
-          "text": "Entonces Tobías llamó aparte a su hijo, y le dijo: “¿Qué podemos dar a este santo varón que ha ido contigo?” Respondiendo Tobías, dijo a su padre: “Oh padre, ¿qué salario le daremos? ¿O qué cosa podría considerarse como equivalente de sus beneficios?",
+          "text": "Entonces Tobías llamó aparte a su hijo, y le dijo: “¿Qué podemos dar a este santo varón que ha ido contigo?”",
+          "footnoteRefs": []
+        },
+        {
+          "number": 2,
+          "text": "Respondiendo Tobías, dijo a su padre: “Oh padre, ¿qué salario le daremos? ¿O qué cosa podría considerarse como equivalente de sus beneficios?",
           "footnoteRefs": []
         },
         {

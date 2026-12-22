@@ -882,7 +882,12 @@
         },
         {
           "number": 9,
-          "text": "Al día octavo tuvo lugar la asamblea solemne, porque habían hecho la dedicación del altar por siete días, de manera que la fiesta (duró) siete días. 10 El día veinte y tres del mes séptimo (Salomón) envió al pueblo a sus casas, y estaban alegres y contentos en su corazón por todos los beneficios que Yahvé había hecho a David, a Salomón y a Israel, su pueblo.",
+          "text": "Al día octavo tuvo lugar la asamblea solemne, porque habían hecho la dedicación del altar por siete días, de manera que la fiesta (duró) siete días.",
+          "footnoteRefs": []
+        },
+        {
+          "number": 10,
+          "text": "El día veinte y tres del mes séptimo (Salomón) envió al pueblo a sus casas, y estaban alegres y contentos en su corazón por todos los beneficios que Yahvé había hecho a David, a Salomón y a Israel, su pueblo.",
           "footnoteRefs": []
         },
         {
@@ -1114,10 +1119,15 @@
         },
         {
           "number": 6,
-          "text": "Yo no creía lo que se decía, hasta que he venido y lo han visto mis propios ojos; y he aquí que no se me había contado ni la mitad de la grandeza de tu sabiduría, pues tú sobrepujas la fama que yo Había oído. ¡Dichosas tus gentes! ¡Dichosos estos tus siervos, los cuales están siempre en tu presencia y oyen tu sabiduría!",
+          "text": "Yo no creía lo que se decía, hasta que he venido y lo han visto mis propios ojos; y he aquí que no se me había contado ni la mitad de la grandeza de tu sabiduría, pues tú sobrepujas la fama que yo Había oído.",
           "footnoteRefs": [
             2862
           ]
+        },
+        {
+          "number": 7,
+          "text": "¡Dichosas tus gentes! ¡Dichosos estos tus siervos, los cuales están siempre en tu presencia y oyen tu sabiduría!",
+          "footnoteRefs": []
         },
         {
           "number": 8,
@@ -1323,7 +1333,7 @@
         },
         {
           "number": 12,
-          "text": "VoIvieron Jeroboam y todo el pueblo al tercer día a Roboam, como el rey había mandado, diciendo: “Volved a mí al tercer día”;",
+          "text": "Volvieron Jeroboam y todo el pueblo al tercer día a Roboam, como el rey había mandado, diciendo: “Volved a mí al tercer día”;",
           "footnoteRefs": []
         },
         {
@@ -1803,7 +1813,7 @@
         },
         {
           "number": 8,
-          "text": "Asa tenía un ejército de trescientos mil hombres de Judá, que llevaban broquel y lanza, y de doscientos ochenta mil de Benjamín, que llevaban escudos y eran arqueros; todos éstos valientes guerreros.",
+          "text": "Asá tenía un ejército de trescientos mil hombres de Judá, que llevaban broquel y lanza, y de doscientos ochenta mil de Benjamín, que llevaban escudos y eran arqueros; todos éstos valientes guerreros.",
           "footnoteRefs": []
         },
         {
@@ -2005,10 +2015,15 @@
         },
         {
           "number": 4,
-          "text": "Benhadad accedió al pedido del rey Asá y envió a los jefes de sus tropas contra las ciudades de Israel; y ellos derrotaron a Iyón, Dan, Abelmaim y todas las ciudades de provisiones situadas en Neftalí. Cuando Baasá lo supo, desistió de fortificar a Ramá, suspendiendo su obra.",
+          "text": "Benhadad accedió al pedido del rey Asá y envió a los jefes de sus tropas contra las ciudades de Israel; y ellos derrotaron a Iyón, Dan, Abelmaim y todas las ciudades de provisiones situadas en Neftalí.",
           "footnoteRefs": [
             2900
           ]
+        },
+        {
+          "number": 5,
+          "text": "Cuando Baasá lo supo, desistió de fortificar a Ramá, suspendiendo su obra.",
+          "footnoteRefs": []
         },
         {
           "number": 6,
@@ -2163,7 +2178,7 @@
         },
         {
           "number": 16,
-          "text": "Tras éste seguía Amasias, hijo de Sierí, que se había consagrado espontáneamente a Yahvé, y con él doscientos mil hombres valientes.",
+          "text": "Tras éste seguía Amasías, hijo de Sierí, que se había consagrado espontáneamente a Yahvé, y con él doscientos mil hombres valientes.",
           "footnoteRefs": []
         },
         {
@@ -2501,7 +2516,12 @@
         },
         {
           "number": 3,
-          "text": "Entonces Josafat, atemorizado, se dedicó todo a buscar a Yahvé y promulgó un ayuno para todo Judá. 4Se congregó, por lo tanto, Judá para implorar a Yahvé, y de todas las ciudades de Judá vino gente para suplicar a Yahvé.",
+          "text": "Entonces Josafat, atemorizado, se dedicó todo a buscar a Yahvé y promulgó un ayuno para todo Judá.",
+          "footnoteRefs": []
+        },
+        {
+          "number": 4,
+          "text": "Se congregó, por lo tanto, Judá para implorar a Yahvé, y de todas las ciudades de Judá vino gente para suplicar a Yahvé.",
           "footnoteRefs": []
         },
         {
@@ -2521,7 +2541,12 @@
         },
         {
           "number": 8,
-          "text": "Ellos fijaron allí su morada, y te han edificado allí un Santuario para tu Nombre, diciendo: 9 «Si viniere sobre nosotros algún mal, espada, castigo, peste o hambre, nos presentaremos delante de esta Casa, y delante de tu Rostro, porque tu Nombre reside en esta Casa; y clamaremos a Ti en nuestra angustia; y Tú oirás y nos salvarás.»",
+          "text": "Ellos fijaron allí su morada, y te han edificado allí un Santuario para tu Nombre, diciendo:",
+          "footnoteRefs": []
+        },
+        {
+          "number": 9,
+          "text": "«Si viniere sobre nosotros algún mal, espada, castigo, peste o hambre, nos presentaremos delante de esta Casa, y delante de tu Rostro, porque tu Nombre reside en esta Casa; y clamaremos a Ti en nuestra angustia; y Tú oirás y nos salvarás.»",
           "footnoteRefs": []
         },
         {
@@ -2948,7 +2973,12 @@
         },
         {
           "number": 8,
-          "text": "Los levitas y todo Judá hicieron exactamente lo que había mandado el sacerdote Joiadá. Tomó cada uno sus hombres, así los que entraban el sábado, como los que salían el sábado; pues el sacerdote Joiadá no había despedido ninguna clase (de levitas). 9El sacerdote Joiadá entregó a los centuriones las lanzas y los escudos, grandes y pequeños, del rey David, que se hallaban en la Casa de Dios,",
+          "text": "Los levitas y todo Judá hicieron exactamente lo que había mandado el sacerdote Joiadá. Tomó cada uno sus hombres, así los que entraban el sábado, como los que salían el sábado; pues el sacerdote Joiadá no había despedido ninguna clase (de levitas).",
+          "footnoteRefs": []
+        },
+        {
+          "number": 9,
+          "text": "El sacerdote Joiadá entregó a los centuriones las lanzas y los escudos, grandes y pequeños, del rey David, que se hallaban en la Casa de Dios,",
           "footnoteRefs": []
         },
         {
@@ -3036,10 +3066,15 @@
       "verses": [
         {
           "number": 1,
-          "text": "Siete años tenía Joás cuando empezó a reinar, y reinó cuarenta años en Jerusalén. Su madre se llamaba Sibiá, de Bersabee. 2Hizo Joás lo que era recto a los ojos de Yahvé durante toda la vida del sacerdote Joiadá.",
+          "text": "Siete años tenía Joás cuando empezó a reinar, y reinó cuarenta años en Jerusalén. Su madre se llamaba Sibiá, de Bersabee.",
           "footnoteRefs": [
             2941
           ]
+        },
+        {
+          "number": 2,
+          "text": "Hizo Joás lo que era recto a los ojos de Yahvé durante toda la vida del sacerdote Joiadá.",
+          "footnoteRefs": []
         },
         {
           "number": 3,
@@ -3270,7 +3305,12 @@
         },
         {
           "number": 12,
-          "text": "A (otros) diez mil los apresaron vivos los hijos de Judá, y llevándolos a la cumbre de la peña los precipitaron desde la cumbre de la peña, y todos ellos quedaron destrozados. “Entretanto los de la gente que Amasías había despedido, para que no fuesen con él a la guerra, se derramaron por las ciudades de Judá, desde Samaría hasta Bethorón, mataron en ellas tres mil personas y tomaron mucho botín.",
+          "text": "A (otros) diez mil los apresaron vivos los hijos de Judá, y llevándolos a la cumbre de la peña los precipitaron desde la cumbre de la peña, y todos ellos quedaron destrozados.",
+          "footnoteRefs": []
+        },
+        {
+          "number": 13,
+          "text": "Entretanto los de la gente que Amasías había despedido, para que no fuesen con él a la guerra, se derramaron por las ciudades de Judá, desde Samaría hasta Bethorón, mataron en ellas tres mil personas y tomaron mucho botín.",
           "footnoteRefs": []
         },
         {
@@ -3348,7 +3388,7 @@
         },
         {
           "number": 27,
-          "text": "Después que Amasías se apartó de Yahvé, conspiraron contra él en Jerusalén, por lo cual huyo a Laquís; pero enviaron tras él gentes a Laquís que allí le dieron muerte.",
+          "text": "Después que Amasías se apartó de Yahvé, conspiraron contra él en Jerusalén, por lo cual huyó a Laquís; pero enviaron tras él gentes a Laquís que allí le dieron muerte.",
           "footnoteRefs": []
         },
         {
@@ -3538,7 +3578,7 @@
         },
         {
           "number": 4,
-          "text": "Consfruyó también ciudades en la montaña de Judá, y en los bosques edificó castillos y torres.",
+          "text": "Construyó también ciudades en la montaña de Judá, y en los bosques edificó castillos y torres.",
           "footnoteRefs": []
         },
         {
@@ -3593,10 +3633,15 @@
       "verses": [
         {
           "number": 1,
-          "text": "Tenía Acaz veinte años cuando empezó a reinar, y reinó diez y seis años en Jerusalén. No hizo lo que era recto a los ojos de Yahvé, como lo había hecho su padre David. Siguió los caminos de los reyes de Israel, hasta hacer estatuas de fundición para los Baales.",
+          "text": "Tenía Acaz veinte años cuando empezó a reinar, y reinó diez y seis años en Jerusalén. No hizo lo que era recto a los ojos de Yahvé, como lo había hecho su padre David.",
           "footnoteRefs": [
             2967
           ]
+        },
+        {
+          "number": 2,
+          "text": "Siguió los caminos de los reyes de Israel, hasta hacer estatuas de fundición para los Baales.",
+          "footnoteRefs": []
         },
         {
           "number": 3,
@@ -3607,7 +3652,12 @@
         },
         {
           "number": 4,
-          "text": "Ofrecía sacrificios y quemaba incienso en los lugares altos, sobre los collados y bajo todo árbol frondoso. Yahvé, su Dios, lo entregó en manos del rey de los sirios, que lo derrotaron, haciéndole gran número de prisioneros, a los que llevaron a Damasco. Fue entregado también en manos del rey de Israel, el cual le infligió una gran derrota.",
+          "text": "Ofrecía sacrificios y quemaba incienso en los lugares altos, sobre los collados y bajo todo árbol frondoso.",
+          "footnoteRefs": []
+        },
+        {
+          "number": 5,
+          "text": "Yahvé, su Dios, lo entregó en manos del rey de los sirios, que lo derrotaron, haciéndole gran número de prisioneros, a los que llevaron a Damasco. Fue entregado también en manos del rey de Israel, el cual le infligió una gran derrota.",
           "footnoteRefs": []
         },
         {
@@ -3686,7 +3736,7 @@
         },
         {
           "number": 20,
-          "text": "En efecto, vino a él Teglatfalnasar, rey de Asiria; pero le estrechó en vez de fortalecerle.",
+          "text": "En efecto, vino a él Teglatfalasar, rey de Asiria; pero le estrechó en vez de fortalecerle.",
           "footnoteRefs": []
         },
         {
@@ -4006,7 +4056,7 @@
         },
         {
           "number": 9,
-          "text": "Porque si os volvéis a Yahvé, vuestros hermanos y vuestros hijos hallarán misericordia ante aquellos que los llevaron cautivos, y volverán a este país, pues Yahvé, vuestro Dios, es clemente y misericordioso y no apartara de vosotros su rostro, si vosotros os convertís a Él.”",
+          "text": "Porque si os volvéis a Yahvé, vuestros hermanos y vuestros hijos hallarán misericordia ante aquellos que los llevaron cautivos, y volverán a este país, pues Yahvé, vuestro Dios, es clemente y misericordioso y no apartará de vosotros su rostro, si vosotros os convertís a Él.”",
           "footnoteRefs": []
         },
         {
@@ -4550,7 +4600,7 @@
         },
         {
           "number": 13,
-          "text": "Oró a Yahvé, y Éste le fue propicio, oyó su oración y le concedió el retorno a Jerusalén, a su reino. Entonces conoció Manases que Yahvé es Dios.",
+          "text": "Oró a Yahvé, y Éste le fue propicio, oyó su oración y le concedió el retorno a Jerusalén, a su reino. Entonces conoció Manasés que Yahvé es Dios.",
           "footnoteRefs": [
             3007
           ]
@@ -4675,7 +4725,12 @@
         },
         {
           "number": 6,
-          "text": "En las ciudades de Manasés, de Efraím y de Simeón, y hasta en Neftalí —en medio de las ruinas que las rodeaban— derribó los altares, demolió las ascheras y las estatuas y las redujo a polvo, y cortó todos los pilares del sol en toda la tierra de Israel. Después regresó a Jerusalén.",
+          "text": "En las ciudades de Manasés, de Efraím y de Simeón, y hasta en Neftalí —en medio de las ruinas que las rodeaban—",
+          "footnoteRefs": []
+        },
+        {
+          "number": 7,
+          "text": "derribó los altares, demolió las ascheras y las estatuas y las redujo a polvo, y cortó todos los pilares del sol en toda la tierra de Israel. Después regresó a Jerusalén.",
           "footnoteRefs": []
         },
         {
@@ -5022,7 +5077,12 @@
         },
         {
           "number": 2,
-          "text": "Joacaz tenía veinte y tres años cuando empezó a reinar, y reinó tres meses en Jerusalén. El rey de Egipto le destituyó en Jerusalén, e impuso al país una contribución de cien talentos de plata y un talento de oro.",
+          "text": "Joacaz tenía veinte y tres años cuando empezó a reinar, y reinó tres meses en Jerusalén.",
+          "footnoteRefs": []
+        },
+        {
+          "number": 3,
+          "text": "El rey de Egipto le destituyó en Jerusalén, e impuso al país una contribución de cien talentos de plata y un talento de oro.",
           "footnoteRefs": []
         },
         {

@@ -71,7 +71,7 @@
         },
         {
           "number": 10,
-          "text": "de los hijos de José: de Efraím, Elisamá, hijo de Amiud; de Manases, Gamaliel, hijo de Pedasur:",
+          "text": "de los hijos de José: de Efraím, Elisamá, hijo de Amiud; de Manasés, Gamaliel, hijo de Pedasur:",
           "footnoteRefs": []
         },
         {
@@ -745,7 +745,7 @@
         },
         {
           "number": 47,
-          "text": "tomarás cinco siclos por cabeza; los tomaras según el siclo del Santuario, que es de veinte güeras;",
+          "text": "tomarás cinco siclos por cabeza; los tomarás según el siclo del Santuario, que es de veinte güeras;",
           "footnoteRefs": [
             912
           ]
@@ -1096,10 +1096,15 @@
         },
         {
           "number": 6,
-          "text": "“Di a los hijos de Israel: Si un hombre o una mujer cometiere cualquier pecado de los que suelen cometer los hombres, ofendiendo a Yahvé, téngase por culpable, confiese el pecado cometido y restituya íntegramente aquello en que haya delinquido, añadiendo un quinto; lo restituirá a aquel contra quien se hizo culpable.",
+          "text": "“Di a los hijos de Israel: Si un hombre o una mujer cometiere cualquier pecado de los que suelen cometer los hombres, ofendiendo a Yahvé, téngase por culpable,",
           "footnoteRefs": [
             921
           ]
+        },
+        {
+          "number": 7,
+          "text": "confiese el pecado cometido y restituya íntegramente aquello en que haya delinquido, añadiendo un quinto; lo restituirá a aquel contra quien se hizo culpable.",
+          "footnoteRefs": []
         },
         {
           "number": 8,
@@ -1340,12 +1345,12 @@
         },
         {
           "number": 17,
-          "text": "Ofrecerá también a Yahvé el carnero como sacrificio pacífico, junto con el canasto de los panes ácimos; después presentará el sacerdote h ofrenda y la libación.",
+          "text": "Ofrecerá también a Yahvé el carnero como sacrificio pacífico, junto con el canasto de los panes ácimos; después presentará el sacerdote la ofrenda y la libación.",
           "footnoteRefs": []
         },
         {
           "number": 18,
-          "text": "El nazareo raerá la cabeza de su nazareato a la entrada del Tabernáculo de la Reunión; y tomando su cabellera consagrada, la echara al fuego que arde debajo del sacrificio pacífico.",
+          "text": "El nazareo raerá la cabeza de su nazareato a la entrada del Tabernáculo de la Reunión; y tomando su cabellera consagrada, la echará al fuego que arde debajo del sacrificio pacífico.",
           "footnoteRefs": []
         },
         {
@@ -1417,7 +1422,12 @@
         },
         {
           "number": 2,
-          "text": "presentaron sus ofrendas los príncipes de Israel, las cabezas de sus casas paternas: ellos eran los príncipes de las tribus, quienes habían presidido el censo. Presentaron como ofrenda suya delante de Yahvé, seis carros cubiertos y doce bueyes: un carro por cada dos príncipes, y un buey por cada uno de ellos, y los llevaron ante la Morada.",
+          "text": "presentaron sus ofrendas los príncipes de Israel, las cabezas de sus casas paternas: ellos eran los príncipes de las tribus, quienes habían presidido el censo.",
+          "footnoteRefs": []
+        },
+        {
+          "number": 3,
+          "text": "Presentaron como ofrenda suya delante de Yahvé, seis carros cubiertos y doce bueyes: un carro por cada dos príncipes, y un buey por cada uno de ellos, y los llevaron ante la Morada.",
           "footnoteRefs": []
         },
         {
@@ -2784,10 +2794,15 @@
         },
         {
           "number": 17,
-          "text": "Moisés los envió para que explorasen la tierra de Canaán, diciéndoles: “Subid por acá al Négueb, luego subid a la serranía, explorad el país cómo es; y el pueblo que habita en ella, si fuerte o débil, si poco o mucho;",
+          "text": "Moisés los envió para que explorasen la tierra de Canaán, diciéndoles: “Subid por acá al Négueb, luego subid a la serranía,",
           "footnoteRefs": [
             973
           ]
+        },
+        {
+          "number": 18,
+          "text": "explorad el país cómo es; y el pueblo que habita en ella, si fuerte o débil, si poco o mucho;",
+          "footnoteRefs": []
         },
         {
           "number": 19,
@@ -3017,7 +3032,7 @@
         },
         {
           "number": 23,
-          "text": "no verán la tierra que prometí con juramento á sus padres. Ninguno de los que me han despreciado la verá.",
+          "text": "no verán la tierra que prometí con juramento a sus padres. Ninguno de los que me han despreciado la verá.",
           "footnoteRefs": []
         },
         {
@@ -3598,7 +3613,7 @@
         },
         {
           "number": 38,
-          "text": "De los incensarios de estos que pecaron contra sus propias almas, háganse laminas delgadas, para revestir el altar, pues los han presentado ante Yahvé, por tanto son santificados y servirán de señal para los hijos de Israel.”",
+          "text": "De los incensarios de estos que pecaron contra sus propias almas, háganse láminas delgadas, para revestir el altar, pues los han presentado ante Yahvé, por tanto son santificados y servirán de señal para los hijos de Israel.”",
           "footnoteRefs": []
         },
         {
@@ -3933,7 +3948,7 @@
         },
         {
           "number": 30,
-          "text": "Y les dirás: Guando ofreciereis lo mejor de ellos, entonces (el diezmo) será reputado a los levitas como el producto de la era y como el producto del lagar.",
+          "text": "Y les dirás: Cuando ofreciereis lo mejor de ellos, entonces (el diezmo) será reputado a los levitas como el producto de la era y como el producto del lagar.",
           "footnoteRefs": []
         },
         {
@@ -4116,7 +4131,7 @@
         },
         {
           "number": 3,
-          "text": "Litigiaba el pueblo con Moisés y decía: “¡Ojalá hubiéramos perecido cuando perecieron nuestros hermanos delante de Yahvé!",
+          "text": "Litigaba el pueblo con Moisés y decía: “¡Ojalá hubiéramos perecido cuando perecieron nuestros hermanos delante de Yahvé!",
           "footnoteRefs": []
         },
         {
@@ -4202,7 +4217,12 @@
         },
         {
           "number": 19,
-          "text": "Los hijos de Israel le respondieron: “Subiremos por el camino trillado, y si bebemos de tus aguas, yo y mi ganado, pagaré lo que cueste. No habrá ninguna dificultad; pasare solamente a pie.” 20Pero él dijo: “No pasarás.” Y salió Edom a su encuentro con mucha gente y con mano fuerte.",
+          "text": "Los hijos de Israel le respondieron: “Subiremos por el camino trillado, y si bebemos de tus aguas, yo y mi ganado, pagaré lo que cueste. No habrá ninguna dificultad; pasare solamente a pie.”",
+          "footnoteRefs": []
+        },
+        {
+          "number": 20,
+          "text": "Pero él dijo: “No pasarás.” Y salió Edom a su encuentro con mucha gente y con mano fuerte.",
           "footnoteRefs": []
         },
         {
@@ -5090,7 +5110,7 @@
         },
         {
           "number": 6,
-          "text": "En esto he aquí que uno de los hijos de Israel venia trayendo a casa de sus hermanos una mujer madianita, a vista de Moisés y a vista de toda la Congregación de los hijos de Israel, que lloraban a la entrada del Tabernáculo de la Reunión.",
+          "text": "En esto he aquí que uno de los hijos de Israel venía trayendo a casa de sus hermanos una mujer madianita, a vista de Moisés y a vista de toda la Congregación de los hijos de Israel, que lloraban a la entrada del Tabernáculo de la Reunión.",
           "footnoteRefs": []
         },
         {
@@ -5450,7 +5470,7 @@
         },
         {
           "number": 53,
-          "text": "“Entre éstos será repartido el país, para que lo posean, según el numero de los individuos.",
+          "text": "“Entre éstos será repartido el país, para que lo posean, según el número de los individuos.",
           "footnoteRefs": []
         },
         {
@@ -5932,7 +5952,12 @@
         },
         {
           "number": 15,
-          "text": "y un décimo por cada uno de los catorce corderos; lay también un macho cabrío en sacrificio por el pecado, además del holocausto perpetuo con su oblación y su libación.",
+          "text": "y un décimo por cada uno de los catorce corderos;",
+          "footnoteRefs": []
+        },
+        {
+          "number": 16,
+          "text": "y también un macho cabrío en sacrificio por el pecado, además del holocausto perpetuo con su oblación y su libación.",
           "footnoteRefs": []
         },
         {
@@ -6150,7 +6175,7 @@
         },
         {
           "number": 16,
-          "text": "Si él, después de enterado los anula más tarde, llevara sobre sí la iniquidad de ella.”",
+          "text": "Si él, después de enterado los anula más tarde, llevará sobre sí la iniquidad de ella.”",
           "footnoteRefs": []
         },
         {
@@ -7545,13 +7570,13 @@
     "931": "2 ss. El nazareato (o nazireato, de “nazir”) es una de las instituciones más sagradas del Antiguo Testamento. Nazareo (nazir) significa “separado”: el nazareo se segrega del mundo y sus placeres, para consagrarse por completo a Dios, sea por determinado tiempo o para siempre. De ahí que el nazareo no pueda tomar bebidas embriagantes, puesto que éstas son símbolos de los placeres mundanos. Tenía que evitar la presencia de un cadáver, ya que el cadáver es imagen de la corrupción o impureza. Tampoco podía cortarse la cabellera, porque toda su persona pertenecía a Dios. La Ley autorizaba también a las mujeres a hacer el voto del nazareato. Comúnmente duraba treinta días, pero podía ser emitido para toda la vida. Así, por ejemplo, por orden de Dios, Sansón fue destinado al nazareato ya antes de nacer (Jueces 13, 5). De igual manera Samuel fue consagrado por su madre Ana (I Reyes 1, 11). y la consagración de San Juan Bautista la anuncia el Ángel en Lucas 1, 15. Otros ejemplos de nazareato se encuentran en los Hechos de loa Apóstoles (18, 18; 21, 23 ss.). El apóstol Santiago el Menor siguió observando todo el rigor de la disciplina de los nazareos; lo cual explica la veneración que los mismos judíos tenían por él. Ejemplos de mujeres nazareas nos relatan Flavio Josefo y la Mischna (Berenice, hermana del Rey Agripa, y Helena, reina de Adiabene). El Nazareo por excelencia fue Jesús (cf. Mateo 2, 23; Isaías 11, 1), por su perfecta separación del mundo (Hebreos 7. 26). y por no cumplir su propia voluntad sino la del Padre (Juan 4, 34; 5, 30; 6, 39). El nazareato es, según San Gregorio, figura de los santos solitarios y de los religiosos que se separan del mundo para vivir con Dios. La figura ha sido superada en el Nuevo Testamento, pues los ritos del Antiguo Testamento eran solamente pedagogos que preparaban a la humanidad para Cristo (Gálatas 3, 24). En Lucas 10, 41 Jesús enseña expresamente la superioridad de la vida contemplativa.",
     "932": "Panes ácimos: Cf. Éxodo 12, 8 y nota.",
     "933": "Según sus recursos: literalmente: lo que alcanzaren sus manos, es decir, los sacrificios que quiera ofrecer voluntariamente.",
-    "934": "24 ss. He aquí la fórmula clásica de la bendición litúrgica del Antiguo Testamento (cf. Eclesiástico 50, 22). Es la que hoy llamamos Bendición de San Francisco. El alma cristiana descubre en la triple repetición del nombre de Yahvé una intima revelación del Dios Uno y Trino; pues diciendo: Yahvé te… guarde, indica el poder y la protección del Padre; y diciendo: haga Yahvé brillar sobre ti su Rostro y tenga misericordia de ti, señala al Hijo como Mediador de la gracia y misericordia. Yahvé… te conceda la paz, es la manifestación del Espíritu Santo, pues la paz es fruto del Espíritu Santo (Gálatas 5, 22). Fray Luis de León, refiriéndose a la manifestación de Cristo bajo el nombre de Rostro, dice en su hermoso libro “Los nombres de Cristo”: “No podemos dudar sino que Cristo y su nacimiento entre nosotros son estas faces (Rostro) que el sacerdote pedía en este lugar a Dios que descubriese a su pueblo; como Teodoreto y como San Cirilo, lo afirman doctores santos y antiguos. Y además de su testimonio, que es de grande autoridad, se convence lo mismo de que en el Salmo 66, en el cual, según todos lo confiesan, David pide a Dios que envíe al mundo a Jesucristo, comienza el profeta con las palabras de esta bendición y casi la señala con el dedo y la declara, y no le falta sino decir a Dios claramente: «La bendición que por orden tuya echa sobre el pueblo el sacerdote, eso, Señor, es lo que te suplico, y te pido que nos descubras ya a tu Hijo y Salvador nuestro».”",
+    "934": "24 ss. He aquí la fórmula clásica de la bendición litúrgica del Antiguo Testamento (cf. Eclesiástico 50, 22). Es la que hoy llamamos Bendición de San Francisco. El alma cristiana descubre en la triple repetición del nombre de Yahvé una íntima revelación del Dios Uno y Trino; pues diciendo: Yahvé te… guarde, indica el poder y la protección del Padre; y diciendo: haga Yahvé brillar sobre ti su Rostro y tenga misericordia de ti, señala al Hijo como Mediador de la gracia y misericordia. Yahvé… te conceda la paz, es la manifestación del Espíritu Santo, pues la paz es fruto del Espíritu Santo (Gálatas 5, 22). Fray Luis de León, refiriéndose a la manifestación de Cristo bajo el nombre de Rostro, dice en su hermoso libro “Los nombres de Cristo”: “No podemos dudar sino que Cristo y su nacimiento entre nosotros son estas faces (Rostro) que el sacerdote pedía en este lugar a Dios que descubriese a su pueblo; como Teodoreto y como San Cirilo, lo afirman doctores santos y antiguos. Y además de su testimonio, que es de grande autoridad, se convence lo mismo de que en el Salmo 66, en el cual, según todos lo confiesan, David pide a Dios que envíe al mundo a Jesucristo, comienza el profeta con las palabras de esta bendición y casi la señala con el dedo y la declara, y no le falta sino decir a Dios claramente: «La bendición que por orden tuya echa sobre el pueblo el sacerdote, eso, Señor, es lo que te suplico, y te pido que nos descubras ya a tu Hijo y Salvador nuestro».”",
     "935": "La construcción de la Morada (Tabernáculo) se cuenta en Éxodo capítulo 40, y también su inauguración por el mismo Dios (Ex, 40, 32 ss.). Por eso se cree comúnmente que los acontecimientos aquí narrados van en forma de apéndice, fuera del orden cronológico. Sobre el tributo para el Tabernáculo véase Éxodo 30,12.",
     "936": "Los caatitas no recibieron ni carros ni bueyes, porque no los necesitaban; llevaban a hombros las cargas que les tocaba transportar durante el viaje.",
     "937": "Monotonía llama el hombre moderno a esta tan minuciosa enumeración de las ofrendas de cada una de las tribus. En vez de decir doce veces lo mismo, se podría resumir todo en una frase, y en vez de 72 versículos bastarían unos pocos. ¡Cuidado con este juicio! Tenemos aquí no sólo un ejemplo del estilo hebreo que se complace en repetir las mismas cosas, sino también, un acto del amor paternal de Dios, que apunta los dones de las tribus de su pueblo tan cariñosa y circunstanciadamente como un padre de familia que, al examinar los regalos de sus hijos, en el día de su onomástico o de sus bodas de plata, abraza a cada hijo en particular y no se contenta con expresar sus satisfacciones en forma global. Es el corazón del Padre que habla en estos versículos, literariamente monótonos y secos, pero escritos por inspiración divina, como toda la Escritura, para que sepamos que Dios anota en el libro de la vida los servicios más pequeños hechos en honor suyo. Véase en el Nuevo Testamento la actitud de Jesucristo respecto de los honores y regalos que recibía de los hombres (Mateo 25, 45; Juan 12, 7) y su actitud en el caso de la viuda que dio la ofrenda mínima y recibió el más grande elogio.",
     "938": "2.400 siclos, o sea, 40 kilos más o menos.",
     "939": "Véase Éxodo 25, 22, donde, Dios promete hablar con Moisés desde encima del propiciatorio y en medio de los dos querubines.",
-    "940": "Sobre el candelabro véase Éxodo 25, 31-40; 37, 17-24; Levítico 24, 1-4. Coloca las siete lámparas, etc.: La Vulgata dice parafraseando: Dispón, pues, que tas lámparas miren al norte, enfrente de la mesa de los panes de la proposición. Deben alumbrar hacia aquella parte a la que mira el candelero. En la edición Sixtina de la Vulgata faltan las palabras dispón… proposición. San Jerónimo, el traductor de la Vulgata, parece haber tenido otro texto hebreo o se trata tal vez de una glosa (Vercellone). Nótese que las lámparas estaban frente a los panes, como antiguamente el Evangelio estaba frente a la Eucaristía (véase Imitación de Cristo, Libro IV, capítulo 11). Son numerosos los significados simbólicos que se han dado al candelabro de oro. Flavio Josefo ve en los siete brazos una figura de la santidad de Yahvé, Filón la de los siete planetas. Verdad es que en la Biblia el número siete reviste carácter sagrado y juega un papel tan extraordinario que se le puede llamar el número de la perfección. Para nosotros el candelabro de oro es figura de las velas que alumbran nuestras Iglesias, y simboliza particularmente la lámpara del Santísimo.",
+    "940": "Sobre el candelabro véase Éxodo 25, 31-40; 37, 17-24; Levítico 24, 1-4. Coloca las siete lámparas, etc.: La Vulgata dice parafraseando: Dispón, pues, que las lámparas miren al norte, enfrente de la mesa de los panes de la proposición. Deben alumbrar hacia aquella parte a la que mira el candelero. En la edición Sixtina de la Vulgata faltan las palabras dispón… proposición. San Jerónimo, el traductor de la Vulgata, parece haber tenido otro texto hebreo o se trata tal vez de una glosa (Vercellone). Nótese que las lámparas estaban frente a los panes, como antiguamente el Evangelio estaba frente a la Eucaristía (véase Imitación de Cristo, Libro IV, capítulo 11). Son numerosos los significados simbólicos que se han dado al candelabro de oro. Flavio Josefo ve en los siete brazos una figura de la santidad de Yahvé, Filón la de los siete planetas. Verdad es que en la Biblia el número siete reviste carácter sagrado y juega un papel tan extraordinario que se le puede llamar el número de la perfección. Para nosotros el candelabro de oro es figura de las velas que alumbran nuestras Iglesias, y simboliza particularmente la lámpara del Santísimo.",
     "941": "Probablemente sólo los príncipes de las doce tribus impusieron las manos, no todos los hombres. La imposición de las manos significa que los levitas son ofrendas consagradas a Dios, en lugar de los primogénitos de todo el pueblo. Cf. Éxodo 13, 2 y nota.",
     "942": "Como ofrenda mecida: Acerca de este rito cf. Éxodo 29, 24 ss. Levítico 7, 30 y notas. Cf. v. 21.",
     "943": "A fin de que no sean castigados: Véase 16, 5; 17, 12 s.",
@@ -7652,7 +7677,7 @@
     "1038": "Pueblo de Camos: Los moabitas. Camos era el ídolo principal de los moabitas. Cf. III Reyes 11, 7 y 33; IV Reyes 3, 27.",
     "1039": "Basan es nombre de la región que se extiende al este del Mar de Galilea. Su nombre posterior es Gaulanitis, Traconitis, Batanea.",
     "1040": "Estos dos grandes triunfos, relatados también en Deuteronomio capítulo 3, son a menudo rememorados en la Biblia como otras tantas pruebas de la misericordia de Dios con su pueblo. Cf. Salmos 134, 11 y 135, 19 s.; Josué 2, 10; Nehemías 9, 22.",
-    "1041": "2 ss. Balac, rey de Moab, renuncia a la resistencia activa y busca, en unión con los madianitas, vecinos de su país (v. 4), otro remedio para deshacerse de los israelitas. Recurre a la magia, que estaba muy en boga entre los pueblos paganos. Envió una embajada al más famoso mago que conocía y que vivía junto al Rio (v. 5), es decir, en la región del Éufrates. Su nombre era Balaam. Balaam temía a Yahvé, como se ve por el versículo 8, y tal vez también los prodigios que Yahvé hiciera en favor de su pueblo. Lo cierto es que sus vaticinios sobre Israel fueron inspirados por Dios. Santo Tomás toma a Balaam por profeta del demonio, mas añade que éstos no siempre hablan por revelación de los demonios, sino que algunas veces por revelación divina. Véase 24, 14 y nota. Balaam es el prototipo de los falsos profetas y predicadores que juran no decir otra cosa que la palabra de Dios, mas en realidad no se distinguen del mundo contrario a Dios, buscan su propia ventaja y dan consejos (cf. 31, 16) que pervierten a las almas rectas. A pesar de haber sido prevenido dos veces (v. 12 y 20) por el mismo Yahvé, Balaam no se sometió interiormente a la voluntad de Dios, sino que bendijo a Israel de mala gana porque temía la espada del ángel que le había amenazado en el camino. San Pedro se refiere a este profeta al hablar de la codicia de los falsos maestros y predicadores que “con halagos atraen las almas superficiales y su corazón está versado en la codicia; son hijos de la maldición que, dejando el camino derecho, se han extraviado para seguir el camino de Balaam, hijo de Beor, que amó el salario de la iniquidad” (II Pedro 2, 14 s.). Cf. Judas 11 y Apocalipsis 2, 14 y notas.",
+    "1041": "2 ss. Balac, rey de Moab, renuncia a la resistencia activa y busca, en unión con los madianitas, vecinos de su país (v. 4), otro remedio para deshacerse de los israelitas. Recurre a la magia, que estaba muy en boga entre los pueblos paganos. Envió una embajada al más famoso mago que conocía y que vivía junto al Río (v. 5), es decir, en la región del Éufrates. Su nombre era Balaam. Balaam temía a Yahvé, como se ve por el versículo 8, y tal vez también los prodigios que Yahvé hiciera en favor de su pueblo. Lo cierto es que sus vaticinios sobre Israel fueron inspirados por Dios. Santo Tomás toma a Balaam por profeta del demonio, mas añade que éstos no siempre hablan por revelación de los demonios, sino que algunas veces por revelación divina. Véase 24, 14 y nota. Balaam es el prototipo de los falsos profetas y predicadores que juran no decir otra cosa que la palabra de Dios, mas en realidad no se distinguen del mundo contrario a Dios, buscan su propia ventaja y dan consejos (cf. 31, 16) que pervierten a las almas rectas. A pesar de haber sido prevenido dos veces (v. 12 y 20) por el mismo Yahvé, Balaam no se sometió interiormente a la voluntad de Dios, sino que bendijo a Israel de mala gana porque temía la espada del ángel que le había amenazado en el camino. San Pedro se refiere a este profeta al hablar de la codicia de los falsos maestros y predicadores que “con halagos atraen las almas superficiales y su corazón está versado en la codicia; son hijos de la maldición que, dejando el camino derecho, se han extraviado para seguir el camino de Balaam, hijo de Beor, que amó el salario de la iniquidad” (II Pedro 2, 14 s.). Cf. Judas 11 y Apocalipsis 2, 14 y notas.",
     "1042": "El estipendio de mago: lo que se daba a los magos en recompensa de sus conjuros. Balac no escatimaba los regalos, puesto que una maldición eficaz hubiera librado a él y a su pueblo.",
     "1043": "El Ángel de Yahvé: o el mismo Yahvé, como en Génesis 32, 24, o, según Orígenes el Arcángel San Miguel, protector del pueblo de Israel (Daniel 10, 13 y 12, 1).",
     "1044": "SI texto no permite dudar de que se trataba de un suceso milagroso. Si un ser irracional se pone a hablar es por obra de Dios, quien de esta manera confunde el soberbio entendimiento de los hombres. Por esto dice San Pedro que el animal hablando en voz humana, reprimió la locura del profeta (II Pedro 2, 16); y San Agustín observa que el milagro no consistió en que Dios diese entendimiento a un animal, sino en que por boca de éste hizo oír a Balaam de una manera comprensible lo que quería decirle.",
@@ -7679,7 +7704,7 @@
     "1065": "Sitim, o Setim, abreviación de Abel-Hassittim, situada en la ribera oriental del Jordán, frente a Jericó.",
     "1066": "Baalfegor, o Fegor (v. 18), era una divinidad obscena, a la cual daban culto los moabitas. Véase 23, 28.",
     "1067": "San Pablo (I Corintios 10, 8) habla de 23.000, pero añade: “en un solo día”, así que no entran en su cuenta los que fueron muertos por los caudillos (v. 5).",
-    "1068": "Su celo por Dios le valió a Finés el pacto de1 sacerdocio. “Finés sucedió, en efecto, a Eleazar en la dignidad de Sumo Sacerdote (Jueces 20, 28). Más tarde, después de una interrupción momentánea que duró desde Helí a David, Sadoc, del linaje de Finés, fue instalado en las funciones pontificales, que permanecieron en la familia de Finés hasta la caída del Estado judío” (Fillion). Se alaba a Finés también en Salmo 105, 30 s. y Eclesiástico 45, 28-31. Cf. I Paralipómenos 6, 4 s.",
+    "1068": "Su celo por Dios le valió a Finés el pacto del sacerdocio. “Finés sucedió, en efecto, a Eleazar en la dignidad de Sumo Sacerdote (Jueces 20, 28). Más tarde, después de una interrupción momentánea que duró desde Helí a David, Sadoc, del linaje de Finés, fue instalado en las funciones pontificales, que permanecieron en la familia de Finés hasta la caída del Estado judío” (Fillion). Se alaba a Finés también en Salmo 105, 30 s. y Eclesiástico 45, 28-31. Cf. I Paralipómenos 6, 4 s.",
     "1069": "2 ss. Cf. el relato del primer censo (capítulo 1). En algunas tribus son las cifras inferiores a las del censo anterior, a causa de las pérdidas narradas en 11, 33; 14, 15; 21, 7; 25, 9. Además de estos dos censos hubo un censo indirecto con motivo de la recaudación de los tributos para el Santuario.",
     "1070": "Véase capítulo 16.",
     "1071": "La disminución catastrófica de la tribu de Simeón se explica por el castigo referido en el capítulo precedente, el que afectó, más que a las otras tribus, a la de Simeón, porque uno de sus príncipes había pecado por lujuria. Cargaba, además, sobre Simeón la maldición de Jacob (Génesis 49, 6 s.). En lo sucesivo la infeliz descendencia de Simeón desaparece casi completamente de la historia.",
