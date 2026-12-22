@@ -1,0 +1,269 @@
+---
+/** Ajustes: tema, color litúrgico, tamaño del texto y cuenta. Todo por dispositivo. */
+import Layout from '../../layouts/Layout.astro';
+import FontSizeControl from '../../components/FontSizeControl.astro';
+import LiturgicalColorSwitch from '../../components/LiturgicalColorSwitch.astro';
+
+const THEMES = [
+  ['light', 'Claro'],
+  ['dark', 'Oscuro'],
+  ['reading', 'Lectura'],
+];
+const COLORS = [
+  ['morado', 'Morado', 'Adviento y Cuaresma'],
+  ['dorado', 'Dorado, en lugar del blanco', 'Navidad, Pascua y solemnidades'],
+  ['verde', 'Verde', 'Tiempo Ordinario'],
+  ['rojo', 'Rojo', 'Domingo de Ramos, Viernes Santo, Pentecostés, y San Pedro y San Pablo'],
+  ['rosa', 'Rosa', 'tercer domingo de Adviento y cuarto de Cuaresma'],
+];
+---
+
+<Layout title="Ajustes — Biblia Straubinger">
+  <main class="settings">
+    <h1 class="page-title">Ajustes</h1>
+
+    <section>
+      <h2>Tema</h2>
+      {/* `data-theme` en cada botón hace que se pinte con los colores de su tema. */}
+      <div class="themes">
+        {
+          THEMES.map(([id, name]) => (
+            <button type="button" class="theme" data-theme={id} data-set-theme={id} aria-pressed="false">
+              <span class="sample" aria-hidden="true">Aa</span>
+              {name}
+            </button>
+          ))
+        }
+      </div>
+    </section>
+
+    <section>
+      <h2>Color</h2>
+      <LiturgicalColorSwitch />
+      <ul class="legend">
+        {
+          COLORS.map(([id, name, when]) => (
+            <li>
+              <span class="swatch" data-theme="light" data-color={id} data-swatch aria-hidden="true" />
+              <span><strong>{name}:</strong> {when}</span>
+            </li>
+          ))
+        }
+      </ul>
+    </section>
+
+    <section>
+      <h2>Tamaño del texto</h2>
+      <div class="size">
+        <FontSizeControl />
+        <output class="percent" data-percent>100 %</output>
+      </div>
+      <p class="example">
+        ¡La voz de mi amado! Helo aquí que viene, saltando por los montes, brincando sobre los collados.
+      </p>
+    </section>
+
+    <section>
+      <h2>Cuenta</h2>
+      <p class="account" role="status" data-account>Comprobando la sesión…</p>
+      <button type="button" class="btn btn--main" data-signin hidden>Iniciar sesión con Google</button>
+      <button type="button" class="btn" data-signout hidden>Cerrar sesión</button>
+    </section>
+
+    <section>
+      <h2>Sobre esta Biblia</h2>
+      <a class="line" href="/prologo/">Prólogo de Mons. Straubinger</a>
+      <p class="credits">
+        Citas del día: <a href="https://evangelizo.org" target="_blank" rel="noopener noreferrer">Evangelizo.org</a>.
+        Creado por <a href="https://www.linkedin.com/in/gabriel-ballesteros-3114b916a/" target="_blank" rel="noopener noreferrer">Gabriel Ballesteros</a>.
+      </p>
+    </section>
+  </main>
+</Layout>
+
+<script>
+  import { signInWithGoogle, supabase } from '../../lib/supabase';
+  import { subscribeSession } from '../../lib/authState';
+  import { clearCollectionsCache } from '../../lib/highlights';
+
+  const root = document.documentElement;
+  const find = (name: string) => document.querySelector<HTMLElement>(`[data-${name}]`)!;
+  const themes = document.querySelectorAll<HTMLButtonElement>('[data-set-theme]');
+
+  // <html> es la fuente de verdad: tema, color y tamaño los cambian varios controles.
+  function sync() {
+    for (const btn of themes) {
+      btn.setAttribute('aria-pressed', String(btn.dataset.setTheme === root.dataset.theme));
+      if (root.dataset.color) btn.dataset.color = root.dataset.color;
+      else delete btn.dataset.color;
+    }
+    for (const swatch of document.querySelectorAll<HTMLElement>('[data-swatch]')) {
+      swatch.dataset.theme = root.dataset.theme;
+    }
+    const scale = Number(getComputedStyle(root).getPropertyValue('--verse-font-scale')) || 1;
+    find('percent').textContent = `${Math.round(scale * 100)} %`;
+  }
+  new MutationObserver(sync).observe(root, { attributes: true });
+  sync();
+
+  for (const btn of themes) {
+    btn.addEventListener('click', () => {
+      root.dataset.theme = btn.dataset.setTheme;
+      try {
+        // La misma clave que lee Layout.astro antes del primer pintado.
+        localStorage.setItem('theme', btn.dataset.setTheme!);
+      } catch {
+        /* sin storage: vale solo para esta página */
+      }
+    });
+  }
+
+  // ---------- Cuenta ----------
+  let known = false;
+  function showAccount(text: string, signedIn: boolean) {
+    find('account').textContent = text;
+    find('signin').hidden = signedIn;
+    find('signout').hidden = !signedIn;
+  }
+  subscribeSession((session) => {
+    known = true;
+    if (session) {
+      showAccount(`Has entrado como ${session.user.email}.`, true);
+    } else {
+      clearCollectionsCache();
+      showAccount('Inicia sesión para resaltar versículos y verlos en todos tus dispositivos.', false);
+    }
+  });
+  setTimeout(() => {
+    if (!known) find('account').textContent = 'No se pudo comprobar la sesión. Revisa tu conexión y recarga la página.';
+  }, 8000);
+  find('signin').addEventListener('click', () => void signInWithGoogle());
+  find('signout').addEventListener('click', () => void supabase.auth.signOut());
+</script>
+
+<style>
+  .settings {
+    max-width: 46.25rem;
+    margin: 0 auto;
+    padding: 1.75rem 1.25rem 4rem;
+    font-family: var(--font-sans);
+  }
+  section {
+    display: grid;
+    justify-items: start;
+    gap: 1rem;
+    padding: 1.75rem 0;
+    border-bottom: 1px solid var(--border);
+  }
+  section:last-child {
+    gap: 0.4rem;
+    border: 0;
+  }
+  h2 {
+    margin: 0;
+    font-family: var(--font-display);
+    font-size: 1.5rem;
+    font-weight: 600;
+    line-height: 1.25;
+  }
+
+  .themes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    width: 100%;
+  }
+  .theme {
+    display: flex;
+    flex: 1 1 6rem;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 7rem;
+    padding: 1rem;
+    font: 600 0.9375rem var(--font-sans);
+    text-align: left;
+    color: var(--text);
+    background: var(--bg);
+    border: 3px solid var(--border);
+    border-radius: 18px;
+    cursor: pointer;
+  }
+  .theme[aria-pressed='true'] {
+    border-color: var(--accent);
+  }
+  .sample {
+    font-family: var(--font-display);
+    font-size: 2.125rem;
+    line-height: 1;
+    color: var(--accent);
+  }
+
+  .legend {
+    display: grid;
+    gap: 0.6rem;
+    margin: 0;
+    padding: 0;
+    font-size: 0.9375rem;
+    line-height: 1.35;
+    list-style: none;
+  }
+  .legend li {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+  }
+  .legend strong {
+    font-weight: 600;
+  }
+  .swatch {
+    flex: none;
+    width: 1.375rem;
+    height: 1.375rem;
+    background: var(--accent);
+    border-radius: 50%;
+  }
+
+  .size {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+  .percent {
+    font-weight: 600;
+  }
+  .example,
+  .account {
+    margin: 0;
+    font-family: var(--font-body);
+    line-height: 1.5;
+  }
+  .example {
+    /* Alto del tamaño máximo: que lo de abajo no baile al cambiarlo. */
+    min-height: 8.8rem;
+    font-size: calc(1.375rem * var(--verse-font-scale));
+  }
+  .account {
+    font-size: 1.3rem;
+    overflow-wrap: anywhere;
+  }
+  .btn {
+    flex: none;
+  }
+
+  .line {
+    display: flex;
+    align-items: center;
+    min-height: 3rem;
+    font-weight: 600;
+  }
+  .credits {
+    margin: 0;
+    font-size: 0.875rem;
+    color: var(--text-secondary);
+  }
+  .theme:focus-visible,
+  .line:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+  }
+</style>

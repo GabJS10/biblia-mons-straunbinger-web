@@ -7,7 +7,7 @@
  * `/api/verses/`. La conversión de numeración está en `lib/liturgia.ts`.
  */
 import Layout from '../../layouts/Layout.astro';
-import ReaderHeader from '../../components/ReaderHeader.astro';
+import WeekStrip from '../../components/WeekStrip.astro';
 import { getBookCatalog } from '../../lib/bookCatalog';
 
 const names = Object.fromEntries((await getBookCatalog()).map((b) => [b.slug, b.name]));
@@ -17,34 +17,30 @@ const names = Object.fromEntries((await getBookCatalog()).map((b) => [b.slug, b.
   title="Liturgia de la Palabra de hoy — Biblia Straubinger"
   description="Lecturas de la misa de cada día: primera lectura, salmo y evangelio en la traducción de Mons. Juan Straubinger, con sus notas."
 >
-  <div class="reader">
-    <ReaderHeader eyebrow="Lecturas de la misa" title="Liturgia de la Palabra" />
-
-    <main class="liturgia" data-liturgia data-names={JSON.stringify(names)}>
-      <p class="date" data-date></p>
+  <div class="liturgia" data-liturgia data-names={JSON.stringify(names)}>
+    <header class="day">
       <p class="day-title" data-day-title></p>
-      <nav class="days" aria-label="Cambiar de día">
-        <a data-prev>← Anterior</a>
-        <a href="/liturgia/">Hoy</a>
-        <a data-next>Siguiente →</a>
-      </nav>
-
-      <p class="status" role="status" data-status></p>
-      <button type="button" class="retry" data-retry hidden>Reintentar</button>
-      <noscript><p class="status">Activa JavaScript para ver las lecturas del día.</p></noscript>
-
-      <div data-readings></div>
-
+      <h1 data-date>Liturgia de la Palabra</h1>
+      <WeekStrip />
+      <a class="today-link" href="/liturgia/" data-today hidden>Volver a hoy</a>
+      <nav class="index" aria-label="Lecturas" data-index></nav>
       <p class="credit">
         Citas del día: <a href="https://evangelizo.org" target="_blank" rel="noopener noreferrer">Evangelizo.org</a>.
         Texto y notas: Mons. Juan Straubinger.
       </p>
+    </header>
+
+    <main>
+      <p class="status" role="status" data-status></p>
+      <button type="button" class="pill" data-retry hidden>Reintentar</button>
+      <noscript><p class="status">Activa JavaScript para ver las lecturas del día.</p></noscript>
+      <div class="readings" data-readings></div>
     </main>
   </div>
 </Layout>
 
 <script>
-  import { MAX_DAYS, addDays, inRange, parseCitation, parseISO, selectVerses, toISO } from '../../lib/liturgia';
+  import { MAX_DAYS, inRange, parseCitation, parseISO, selectVerses, toISO } from '../../lib/liturgia';
   import { READINGS, getCitation, getDayTitle, getVerses, type Verse } from '../../lib/lecturas';
 
 
@@ -62,19 +58,22 @@ const names = Object.fromEntries((await getBookCatalog()).map((b) => [b.slug, b.
     node.textContent = text;
     return node;
   }
-  const toSup = (n: number) => String(n).replace(/\d/g, (d) => '⁰¹²³⁴⁵⁶⁷⁸⁹'[Number(d)]);
 
   /** `id` prefija las anclas: dos lecturas pueden compartir números de versículo. */
   async function renderReading(id: string, label: string, raw: string): Promise<HTMLElement> {
     const section = el('section', 'reading');
     section.id = id; // destino de las tarjetas de la portada
     const citation = parseCitation(raw);
-    section.append(
-      el('p', 'reading-label', label),
-      el('h2', 'reading-ref', citation ? `${names[citation.slug]} ${citation.reference}` : raw),
-    );
+    const head = el('header', 'reading-head');
+    const heading = el('div', '');
+    const ref = el('h2', 'reading-ref', citation ? `${names[citation.slug]} ` : raw);
+    // La cita no se parte por el guion: "2,8-14".
+    if (citation) ref.append(el('span', 'reading-verses', citation.reference));
+    heading.append(el('p', 'reading-label', label), ref);
+    head.append(heading);
+    section.append(head);
     if (!citation) {
-      section.append(el('p', 'notice', 'No se pudo localizar este pasaje. Puedes buscarlo con “Elegir libro”.'));
+      section.append(el('p', 'notice', 'No se pudo localizar este pasaje. Puedes buscarlo con el menú Biblia.'));
       return section;
     }
 
@@ -90,7 +89,8 @@ const names = Object.fromEntries((await getBookCatalog()).map((b) => [b.slug, b.
     }
 
     const text = el('p', 'reading-text');
-    const notes = el('ol', 'notes-list');
+    const notes = el('details', 'notes');
+    let noteCount = 0;
     try {
       const ids = [...new Set(segments.map((s) => s.chapter))];
       const chapters = new Map(
@@ -105,37 +105,30 @@ const names = Object.fromEntries((await getBookCatalog()).map((b) => [b.slug, b.
           const span = el('span', 'verse');
           span.append(el('sup', 'verse-num', String(verse.number)), verse.text);
           for (const note of verse.notes ?? []) {
-            const n = notes.childElementCount + 1;
-            const ref = el('a', 'note-ref', toSup(n));
-            ref.id = `${id}-ref-${n}`;
-            ref.href = `#${id}-nota-${n}`;
-            ref.setAttribute('aria-label', `Nota ${n}`);
-            span.append(ref);
-
-            const back = el('a', 'note-back', '↑');
-            back.href = `#${ref.id}`;
-            back.setAttribute('aria-label', 'Volver al texto');
-            const item = el('li', 'note');
-            item.id = `${id}-nota-${n}`;
-            item.append(el('span', 'note-num', toSup(n)), el('span', 'note-text', note), back);
+            noteCount++;
+            const item = el('p', 'note');
+            item.append(el('strong', 'note-num', String(verse.number)), ` ${note}`);
             notes.append(item);
           }
           text.append(span, ' ');
         }
       }
     } catch {
-      section.append(el('p', 'notice', 'No se pudo cargar el texto. Ábrelo en su capítulo:'));
+      section.append(el('p', 'notice', 'No se pudo cargar el texto. Ábrelo con “Ver capítulo”.'));
     }
 
     section.append(text);
-    for (const chapter of new Set(segments.map((s) => s.chapter))) {
+    const chapterIds = [...new Set(segments.map((s) => s.chapter))];
+    for (const chapter of chapterIds) {
       const first = segments.find((s) => s.chapter === chapter)!.from;
-      const link = el('a', 'reading-link', `Leer en ${names[slug]} ${chapter}`);
+      const link = el('a', 'reading-link', chapterIds.length > 1 ? `Ver capítulo ${chapter}` : 'Ver capítulo');
       link.href = `/${slug}/${chapter}/${wholeChapter ? '' : `#verse-${first}`}`;
-      section.append(link);
+      link.setAttribute('aria-label', `Ver capítulo: ${names[slug]} ${chapter}`);
+      head.append(link);
     }
-    if (notes.childElementCount) {
-      section.append(el('h3', 'notes-title', 'Notas de Mons. Straubinger'), notes);
+    if (noteCount) {
+      notes.prepend(el('summary', '', `Notas de Mons. Straubinger (${noteCount})`));
+      section.append(notes);
     }
     return section;
   }
@@ -144,14 +137,9 @@ const names = Object.fromEntries((await getBookCatalog()).map((b) => [b.slug, b.
   const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
   const date = parseISO(new URLSearchParams(location.search).get('fecha')) ?? today;
 
-  find('date').textContent = new Intl.DateTimeFormat('es', { dateStyle: 'full' }).format(date);
-  for (const [name, days] of [['prev', -1], ['next', 1]] as const) {
-    const target = addDays(date, days);
-    const link = find<HTMLAnchorElement>(name);
-    // Sin href, el enlace queda inactivo en los extremos del rango.
-    if (inRange(target, now)) link.href = `?fecha=${toISO(target)}`;
-    else link.setAttribute('aria-disabled', 'true');
-  }
+  const long = new Intl.DateTimeFormat('es', { weekday: 'long', day: 'numeric', month: 'long' }).format(date);
+  find('date').textContent = long;
+  find('today').hidden = toISO(date) === toISO(today);
 
   async function load() {
     retry.hidden = true;
@@ -178,7 +166,15 @@ const names = Object.fromEntries((await getBookCatalog()).map((b) => [b.slug, b.
         }
       }),
     );
-    readings.replaceChildren(...sections.filter((s) => s !== null));
+    const shown = sections.filter((s) => s !== null);
+    readings.replaceChildren(...shown);
+    find('index').replaceChildren(
+      ...shown.map((section) => {
+        const link = el('a', '', section.querySelector('.reading-label')!.textContent!);
+        link.href = `#${section.id}`;
+        return link;
+      }),
+    );
     retry.hidden = failed === 0;
     status.textContent =
       failed === 0
@@ -186,7 +182,7 @@ const names = Object.fromEntries((await getBookCatalog()).map((b) => [b.slug, b.
         : failed === READINGS.length
           ? 'No se pudieron obtener las lecturas de este día. Inténtalo de nuevo en unos minutos.'
           : 'No se pudo obtener alguna lectura de este día. Inténtalo de nuevo en unos minutos.';
-    // El navegador resolvió el ancla antes de que existieran las notas.
+    // El navegador resolvió el ancla antes de que existieran las lecturas.
     if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
   }
   retry.addEventListener('click', load);
@@ -194,187 +190,190 @@ const names = Object.fromEntries((await getBookCatalog()).map((b) => [b.slug, b.
 </script>
 
 <style>
-  .reader {
-    max-width: 44rem;
+  .liturgia {
+    max-width: 46.25rem;
     margin: 0 auto;
-    padding: 2rem 1.5rem 5rem;
-  }
-
-  .date {
-    font-family: var(--font-display);
-    font-size: 1.4rem;
-    color: var(--text);
-    margin: 0;
-  }
-  .date::first-letter {
-    text-transform: uppercase;
+    padding: 1.75rem 1.25rem 4rem;
+    font-family: var(--font-sans);
   }
   .day-title {
+    min-height: 1.35em; /* llega después: que no empuje lo de abajo */
+    margin: 0 0 0.4rem;
     font-family: var(--font-body);
-    font-size: 1.15rem;
-    font-style: italic;
+    font-size: 1.3rem;
+    line-height: 1.35;
     color: var(--text-secondary);
-    margin: 0.25rem 0 1rem;
   }
-
-  .days {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.25rem 1.5rem;
-    margin-bottom: 2rem;
+  h1 {
+    margin: 0 0 1.25rem;
+    font-family: var(--font-display);
+    font-size: clamp(2.1rem, 4vw, 2.875rem);
+    font-weight: 600;
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
   }
-  .days a,
-  .retry,
-  .liturgia :global(.reading-link) {
+  h1::first-letter {
+    text-transform: uppercase;
+  }
+  .today-link {
     display: inline-flex;
     align-items: center;
-    min-height: 2.75rem; /* área táctil cómoda en móvil (~44px) */
-    font-family: var(--font-sans);
-    font-size: 0.8rem;
+    min-height: 2.75rem;
+    font-size: 0.9375rem;
     font-weight: 600;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    text-decoration: none;
-    color: var(--accent);
   }
-  .days a:hover,
-  .liturgia :global(.reading-link:hover) {
-    text-decoration: underline;
-  }
-  .days a[aria-disabled] {
-    color: var(--text-secondary);
-    opacity: 0.5;
-    text-decoration: none;
-  }
-  .retry {
-    background: transparent;
-    border: 1px solid var(--accent);
-    border-radius: 2px;
-    padding: 0.5rem 1.1rem;
-    cursor: pointer;
-  }
-  .retry[hidden] {
+  .today-link[hidden] {
     display: none;
+  }
+  .index {
+    display: none;
+  }
+  .credit {
+    margin: 1rem 0 1.75rem;
+    font-size: 0.875rem;
+    color: var(--text-secondary);
   }
 
   .status,
-  .liturgia :global(.notice) {
+  .readings :global(.notice) {
+    margin: 0 0 1rem;
     font-family: var(--font-body);
-    font-size: 1.1rem;
+    font-size: 1.2rem;
     font-style: italic;
+    line-height: 1.45;
     color: var(--text-secondary);
   }
   .status:empty {
     display: none;
   }
+  .status + .pill {
+    margin-bottom: 2rem;
+  }
 
   /* Las lecturas se crean en el cliente, sin el atributo de ámbito de Astro:
-     de ahí los `:global`. Misma tipografía que Verse y FootnotesSection. */
-  .liturgia :global(.reading) {
-    margin-bottom: 3.5rem;
-    padding-top: 2rem;
-    border-top: 1px solid var(--border);
+     de ahí los `:global`. */
+  .readings {
+    display: grid;
+    gap: 3rem;
   }
-  .liturgia :global(.reading-label),
-  .liturgia :global(.notes-title) {
-    font-family: var(--font-sans);
-    font-size: 0.8rem;
+  .readings :global(.reading) {
+    min-width: 0;
+    scroll-margin-top: 1.5rem;
+  }
+  .readings :global(.reading-head) {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.25rem 1.5rem;
+    margin-bottom: 1rem;
+  }
+  .readings :global(.reading-label) {
+    margin: 0 0 0.25rem;
+    font-size: 0.9375rem;
     font-weight: 600;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--text-secondary);
-    margin: 0 0 0.35rem;
+    color: var(--accent);
   }
-  .liturgia :global(.reading-ref) {
+  .readings :global(.reading-ref) {
+    margin: 0;
     font-family: var(--font-display);
-    font-size: 1.55rem;
+    font-size: clamp(1.55rem, 3.4vw, 2rem);
     font-weight: 600;
-    color: var(--text);
+    line-height: 1.15;
     overflow-wrap: anywhere;
-    margin: 0 0 1rem;
   }
-  .liturgia :global(.reading-text) {
-    font-family: var(--font-body);
-    font-size: calc(1.25rem * var(--verse-font-scale));
-    line-height: 1.8;
-    color: var(--text);
-    text-align: justify;
-    hyphens: auto;
-    margin: 0 0 0.5rem;
+  .readings :global(.reading-verses) {
+    display: inline-block; /* salta entera de línea y solo se parte si no cabe */
   }
-  .liturgia :global(.reading-link) {
-    margin-right: 1.5rem;
-  }
-  .liturgia :global(.verse-num) {
-    font-family: var(--font-sans);
+  .readings :global(.reading-link) {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.75rem;
+    font-size: 0.9375rem;
     font-weight: 600;
-    font-size: 0.7em;
+  }
+  .readings :global(.reading-text) {
+    margin: 0 0 1rem;
+    font-family: var(--font-body);
+    font-size: calc(1.375rem * var(--verse-font-scale));
+    line-height: 1.55;
+  }
+  .readings :global(.verse-num) {
+    margin-right: 0.15em;
+    font-family: var(--font-sans);
+    font-size: 0.58em;
+    font-weight: 600;
     line-height: 0;
     color: var(--accent);
-    margin-right: 0.15em;
-  }
-  .liturgia :global(.note-ref) {
-    font-size: 0.85em;
-    color: var(--accent);
-    text-decoration: none;
-    padding: 0.5em 0.35em;
-    margin: 0 -0.15em;
-    scroll-margin-top: 5rem;
   }
 
-  .liturgia :global(.notes-title) {
-    margin: 1.5rem 0 1.25rem;
+  .readings :global(.notes) {
+    border-block: 1px solid var(--border);
   }
-  .liturgia :global(.notes-list) {
-    list-style: none;
-    margin: 0;
-    padding: 0;
-    display: flex;
-    flex-direction: column;
-    gap: 0.85rem;
-  }
-  .liturgia :global(.note) {
-    display: grid;
-    grid-template-columns: auto 1fr auto;
-    gap: 0.5rem;
-    font-family: var(--font-body);
-    font-size: calc(1.05rem * var(--verse-font-scale));
-    line-height: 1.5;
-    color: var(--text-secondary);
-    scroll-margin-top: 5rem;
-  }
-  .liturgia :global(.note-num) {
-    font-family: var(--font-sans);
+  .readings :global(summary) {
+    min-height: 3rem;
+    font-size: 0.9375rem;
     font-weight: 600;
+    line-height: 3rem;
     color: var(--accent);
+    cursor: pointer;
   }
-  .liturgia :global(.note-text) {
-    min-width: 0;
+  .readings :global(.note) {
+    margin: 0 0 0.9rem;
+    font-family: var(--font-body);
+    font-size: calc(1.1875rem * var(--verse-font-scale));
+    line-height: 1.5;
     overflow-wrap: break-word;
   }
-  .liturgia :global(.note-back) {
-    display: inline-grid;
-    place-items: center;
-    min-width: 2.75rem;
-    height: 2.75rem;
-    margin: -0.5rem -0.5rem 0 0;
+  .readings :global(.note-num) {
+    font-weight: 500;
     color: var(--accent);
-    text-decoration: none;
   }
 
   .liturgia :global(a:focus-visible),
-  .retry:focus-visible {
+  .readings :global(summary:focus-visible) {
     outline: 2px solid var(--accent);
     outline-offset: 2px;
-    border-radius: 2px;
+    border-radius: 4px;
   }
 
-  .credit {
-    font-family: var(--font-sans);
-    font-size: 0.8rem;
-    color: var(--text-secondary);
-  }
-  .credit a {
-    color: var(--accent);
+  @media (min-width: 64rem) {
+    .liturgia {
+      display: grid;
+      grid-template-columns: 20rem minmax(0, 45rem);
+      align-items: start;
+      justify-content: space-between;
+      gap: 4rem;
+      max-width: 74.5rem;
+      padding-top: 3rem;
+    }
+    .day {
+      position: sticky;
+      top: 3rem;
+    }
+    .index {
+      display: grid;
+      margin-top: 1.5rem;
+      border-top: 1px solid var(--border);
+    }
+    .index:empty {
+      display: none;
+    }
+    .index :global(a) {
+      display: flex;
+      align-items: center;
+      min-height: 3.25rem;
+      font-weight: 600;
+      color: var(--text);
+      text-decoration: none;
+      border-bottom: 1px solid var(--border);
+    }
+    .index :global(a:hover) {
+      color: var(--accent);
+    }
+    .readings :global(.reading-text) {
+      font-size: calc(1.5rem * var(--verse-font-scale));
+    }
   }
 </style>

@@ -6,6 +6,7 @@
 import Layout from '../layouts/Layout.astro';
 import LiturgicalColorSwitch from '../components/LiturgicalColorSwitch.astro';
 import SiteNav from '../components/SiteNav.astro';
+import WeekStrip from '../components/WeekStrip.astro';
 import { getBookCatalog } from '../lib/bookCatalog';
 
 const names = Object.fromEntries((await getBookCatalog()).map((b) => [b.slug, b.name]));
@@ -22,7 +23,7 @@ const names = Object.fromEntries((await getBookCatalog()).map((b) => [b.slug, b.
       </p>
       <p class="day-title" data-day-title></p>
       <LiturgicalColorSwitch />
-      <nav class="week" aria-label="Lecturas de otros días" data-week></nav>
+      <WeekStrip />
     </header>
 
     <div class="content">
@@ -52,31 +53,17 @@ const names = Object.fromEntries((await getBookCatalog()).map((b) => [b.slug, b.
 </Layout>
 
 <script>
-  import { addDays, parseCitation, selectVerses, toISO } from '../lib/liturgia';
+  import { parseCitation, selectVerses, toISO } from '../lib/liturgia';
   import { READINGS, getCitation, getDayTitle, getVerses } from '../lib/lecturas';
 
   const find = <T extends HTMLElement>(name: string) => document.querySelector<T>(`[data-${name}]`)!;
   const now = new Date();
   const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
-  const format = (options: Intl.DateTimeFormatOptions, date = today) =>
-    new Intl.DateTimeFormat('es', options).format(date);
+  const format = (options: Intl.DateTimeFormatOptions) => new Intl.DateTimeFormat('es', options).format(today);
 
   find('weekday').textContent = format({ weekday: 'long' });
   find('day').textContent = String(today.getDate());
   find('month').textContent = `${format({ month: 'long' })} de ${today.getFullYear()}`;
-
-  const INITIALS = ['D', 'L', 'M', 'X', 'J', 'V', 'S'];
-  for (let i = -3; i <= 3; i++) {
-    const date = addDays(today, i);
-    const link = document.createElement('a');
-    link.href = i === 0 ? '/liturgia/' : `/liturgia/?fecha=${toISO(date)}`;
-    link.setAttribute('aria-label', format({ weekday: 'long', day: 'numeric', month: 'long' }, date));
-    if (i === 0) link.setAttribute('aria-current', 'date');
-    const initial = document.createElement('span');
-    initial.textContent = INITIALS[date.getDay()];
-    link.append(initial, String(date.getDate()));
-    find('week').append(link);
-  }
 
   // Lo guarda la página de capítulo (ver src/pages/[slug]/[capitulo]/index.astro).
   try {
@@ -153,6 +140,8 @@ const names = Object.fromEntries((await getBookCatalog()).map((b) => [b.slug, b.
 
   /* ---------- Panel de la fecha ---------- */
   .today {
+    --day-bg: var(--panel-strong);
+    --day-fg: var(--panel);
     display: flex;
     flex-direction: column;
     gap: 0.9rem;
@@ -202,45 +191,6 @@ const names = Object.fromEntries((await getBookCatalog()).map((b) => [b.slug, b.
     font-family: var(--font-body);
     font-size: 1.2rem;
     line-height: 1.35;
-  }
-
-  .week {
-    display: flex;
-    gap: 2px;
-    min-height: 3.75rem;
-  }
-  .week :global(a) {
-    display: flex;
-    flex: 1 1 0;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 0.1rem;
-    font-size: 1.0625rem;
-    font-weight: 600;
-    line-height: 1.3;
-    color: inherit;
-    text-decoration: none;
-    border-radius: 12px;
-  }
-  .week :global(a span) {
-    font-size: 0.8125rem;
-    font-weight: 400;
-  }
-  .week :global(a:hover) {
-    text-decoration: underline;
-  }
-  .week :global(a[aria-current]) {
-    color: var(--accent);
-    background: var(--bg);
-  }
-  :global([data-theme='dark']) .week :global(a[aria-current]) {
-    color: var(--bg);
-    background: var(--accent);
-  }
-  .week :global(a:focus-visible) {
-    outline: 2px solid currentColor;
-    outline-offset: -2px;
   }
 
   /* ---------- Lecturas ---------- */
@@ -312,27 +262,8 @@ const names = Object.fromEntries((await getBookCatalog()).map((b) => [b.slug, b.
     margin-top: 1.5rem;
   }
   .btn {
-    display: inline-flex;
     flex: 1 1 16rem;
-    align-items: center;
-    justify-content: center;
-    min-height: 3.25rem;
-    padding: 0.5rem 1.5rem;
-    font-weight: 600;
-    line-height: 1.3;
-    text-align: center;
-    text-decoration: none;
-    border: 2px solid var(--accent);
-    border-radius: 1.75rem;
   }
-  .btn--main {
-    color: var(--bg);
-    background: var(--accent);
-  }
-  .btn:hover {
-    text-decoration: underline;
-  }
-  .btn:focus-visible,
   .about a:focus-visible,
   .cards :global(.card:focus-visible) {
     outline: 2px solid var(--accent);

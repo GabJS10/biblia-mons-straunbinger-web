@@ -1,0 +1,75 @@
+---
+/**
+ * Siete días alrededor del que se está viendo (`?fecha=`, o hoy), con enlace a
+ * sus lecturas. Quien la usa puede cambiar los colores del día elegido con
+ * `--day-bg` y `--day-fg`.
+ */
+---
+
+<nav class="week" aria-label="Lecturas de otros días" data-week></nav>
+
+<script>
+  import { addDays, inRange, parseISO, toISO } from '../lib/liturgia';
+
+  const nav = document.querySelector<HTMLElement>('[data-week]')!;
+  const now = new Date();
+  const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  const selected = parseISO(new URLSearchParams(location.search).get('fecha')) ?? today;
+  const name = new Intl.DateTimeFormat('es', { weekday: 'long', day: 'numeric', month: 'long' });
+
+  for (let i = -3; i <= 3; i++) {
+    const date = addDays(selected, i);
+    const link = document.createElement('a');
+    // Sin href, el enlace queda inactivo fuera del rango de la fuente.
+    if (inRange(date, now)) link.href = `/liturgia/${toISO(date) === toISO(today) ? '' : `?fecha=${toISO(date)}`}`;
+    else link.setAttribute('aria-disabled', 'true');
+    link.setAttribute('aria-label', name.format(date));
+    if (i === 0) link.setAttribute('aria-current', 'date');
+    const initial = document.createElement('span');
+    initial.textContent = 'DLMXJVS'[date.getDay()];
+    link.append(initial, String(date.getDate()));
+    nav.append(link);
+  }
+</script>
+
+<style>
+  .week {
+    display: flex;
+    gap: 2px;
+    min-height: 3.75rem;
+    font-family: var(--font-sans);
+  }
+  .week :global(a) {
+    display: flex;
+    flex: 1 1 0;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.1rem;
+    font-size: 1.0625rem;
+    font-weight: 600;
+    line-height: 1.3;
+    color: inherit;
+    text-decoration: none;
+    border-radius: 12px;
+  }
+  .week :global(a span) {
+    font-size: 0.8125rem;
+    font-weight: 400;
+  }
+  .week :global(a:hover) {
+    text-decoration: underline;
+  }
+  .week :global(a[aria-current]) {
+    color: var(--day-fg, var(--bg));
+    background: var(--day-bg, var(--accent));
+  }
+  .week :global(a[aria-disabled]) {
+    opacity: 0.45;
+    text-decoration: none;
+  }
+  .week :global(a:focus-visible) {
+    outline: 2px solid currentColor;
+    outline-offset: -2px;
+  }
+</style>

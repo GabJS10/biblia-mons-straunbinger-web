@@ -2,7 +2,7 @@
 /**
  * Selector de resaltado de versículo (Paso 7b).
  *
- * `<dialog>` nativo (mismo patrón que BookPickerModal), incluido UNA vez en las
+ * `<dialog>` nativo (`showModal()`), incluido UNA vez en las
  * páginas de capítulo. Arranca vacío: su contenido se puebla por JS cada vez que
  * se abre para un versículo concreto.
  *
@@ -60,6 +60,7 @@
   import { signInWithGoogle } from '../lib/supabase';
   import {
     getCollections,
+    clearCollectionsCache,
     createCollection,
     getChapterHighlights,
     createHighlight,
@@ -355,7 +356,7 @@
 
       if (userId === undefined) return; // no mandar al login a quien quizá ya entró
       if (!userId) {
-        void signInWithGoogle(); // sin sesión: mismo login que AuthWidget
+        void signInWithGoogle(); // sin sesión: el login vuelve a esta página
         return;
       }
 
@@ -442,6 +443,7 @@
         void loadChapter();
       } else {
         highlights = [];
+        clearCollectionsCache();
         clearAllMarks();
       }
     }
@@ -454,7 +456,7 @@
 </script>
 
 <style>
-  /* ---------- Diálogo / backdrop (mismo patrón que BookPickerModal) ---------- */
+  /* ---------- Diálogo / backdrop (`showModal()`) ---------- */
   .hp {
     padding: 0;
     border: none;

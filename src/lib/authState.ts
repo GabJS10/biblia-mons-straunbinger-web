@@ -2,8 +2,8 @@
  * Estado de sesión compartido para las islas del cliente.
  *
  * El sitio es multipágina (MPA): cada navegación recarga el documento y con él
- * todas las islas. Antes, cada isla (`AuthWidget`, `HighlightPicker`,
- * `RangeSelectionToolbar`, `HighlightsManager`) llamaba por su cuenta a
+ * todas las islas. Antes, cada isla (`HighlightPicker`,
+ * `RangeSelectionToolbar`, `HighlightsManager`, Ajustes) llamaba por su cuenta a
  * `supabase.auth.getSession()` Y registraba su propio `onAuthStateChange`. Como
  * `onAuthStateChange` emite un evento `INITIAL_SESSION` al suscribirse, el
  * callback se disparaba DOS veces por carga (una por `getSession`, otra por el
@@ -53,7 +53,18 @@ function ensureInit() {
     if (first || userChanged) {
       for (const cb of subscribers) cb(currentSession);
     }
+    if (first) reportLoginError(uid !== null);
   });
+}
+
+/** Si Google rechaza o se cancela el login, vuelve a esta página con `?error=…`. */
+function reportLoginError(signedIn: boolean) {
+  const url = new URL(location.href);
+  if (!url.searchParams.has('error')) return;
+  for (const k of ['error', 'error_code', 'error_description']) url.searchParams.delete(k);
+  if (/^#error=/.test(url.hash)) url.hash = '';
+  history.replaceState(null, '', url);
+  if (!signedIn) alert('No se pudo iniciar sesión. Inténtalo de nuevo.');
 }
 
 /**

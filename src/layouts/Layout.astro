@@ -1,8 +1,6 @@
 ---
 import '../styles/global.css';
-import BookPickerModal from '../components/BookPickerModal.astro';
 import SiteNav from '../components/SiteNav.astro';
-import { getBookCatalog } from '../lib/bookCatalog';
 import { colorLiturgico } from '../lib/colorLiturgico';
 
 interface Props {
@@ -15,7 +13,6 @@ interface Props {
 const base = 'La Santa Biblia traducida y comentada por Mons. Juan Straubinger: texto completo con sus notas, en línea.';
 const { title = 'Biblia Straubinger', description = Astro.props.title ? `${Astro.props.title}. ${base}` : base, ownNav = false } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site);
-const books = await getBookCatalog();
 ---
 
 <!doctype html>
@@ -65,7 +62,5 @@ const books = await getBookCatalog();
   <body>
     {!ownNav && <SiteNav />}
     <slot />
-    {/* Lo abre cualquier `data-open-picker`; el menú tiene uno en cada página. */}
-    <BookPickerModal books={books} />
   </body>
 </html>

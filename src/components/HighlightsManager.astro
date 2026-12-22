@@ -1,10 +1,8 @@
 ---
 /**
- * Gestor de "Mis resaltados" (Paso 7c).
- *
- * Isla que agrupa los versículos resaltados del usuario por colección y permite
- * crear/renombrar/borrar colecciones y mover/quitar resaltados. Toda la lógica
- * de datos reutiliza `src/lib/highlights.ts` (no duplica fetch a Supabase).
+ * Página "Guardado": los versículos resaltados del usuario, filtrados por
+ * colección y por libro. Permite crear, renombrar y borrar colecciones, y mover,
+ * compartir o quitar resaltados. Los datos pasan por `src/lib/highlights.ts`.
  *
  * El mapa slug → nombre visible del libro llega como prop desde la ruta (build
  * time) y se serializa a un data-attribute para que el script cliente arme las
@@ -19,12 +17,10 @@ const { bookNames } = Astro.props;
 <section class="hm" data-hm data-book-names={JSON.stringify(bookNames)}>
   {/* Sin sesión */}
   <div class="hm-signedout" data-hm-signedout hidden>
-    <p class="hm-signedout-text">
-      Inicia sesión para ver y organizar los versículos que has resaltado.
-    </p>
-    <button type="button" class="hm-btn-primary" data-hm-signin>
-      Iniciar sesión con Google
-    </button>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4h10v16l-5-4-5 4z" /></svg>
+    <h2>Guarda los versículos que quieras recordar</h2>
+    <p>Inicia sesión para ver y organizar los versículos que has resaltado.</p>
+    <button type="button" class="btn btn--main" data-hm-signin>Iniciar sesión con Google</button>
   </div>
 
   {/* Cargando */}
@@ -37,24 +33,28 @@ const { bookNames } = Astro.props;
 
   {/* Con sesión */}
   <div class="hm-content" data-hm-content hidden>
-    <form class="hm-create" data-hm-create>
-      <input
-        type="text"
-        class="hm-input"
-        data-hm-newname
-        placeholder="Nueva colección…"
-        autocomplete="off"
-        maxlength="80"
-      />
-      <button type="submit" class="hm-btn">Crear colección</button>
-    </form>
+    <aside class="hm-side">
+      <div class="hm-filters" role="group" aria-label="Colecciones" data-hm-filters></div>
+      <form class="hm-create" data-hm-create>
+        <label for="hm-newname">Nueva colección</label>
+        <input id="hm-newname" type="text" class="hm-input" data-hm-newname placeholder="Nombre" autocomplete="off" maxlength="80" />
+        <button type="submit" class="pill pill--main">Crear</button>
+      </form>
+    </aside>
 
-    <div class="hm-groups" data-hm-groups></div>
-
-    <p class="hm-empty" data-hm-empty hidden>
-      Aún no tienes versículos resaltados. Abre un capítulo en el lector y toca un
-      versículo para resaltarlo.
-    </p>
+    <div class="hm-main">
+      <div class="hm-head">
+        <h2 class="hm-title" tabindex="-1" data-hm-title></h2>
+        <div class="hm-actions">
+          <select class="hm-select" aria-label="Filtrar por libro" data-hm-book></select>
+          <button type="button" class="pill" data-hm-rename>Renombrar</button>
+          <button type="button" class="pill" data-hm-delete>Borrar colección</button>
+        </div>
+      </div>
+      <p class="hm-empty" data-hm-empty hidden></p>
+      <div class="hm-items" data-hm-items></div>
+      <button type="button" class="pill" data-hm-more hidden>Mostrar más</button>
+    </div>
   </div>
 </section>
 
@@ -64,6 +64,7 @@ const { bookNames } = Astro.props;
   import {
     getAllHighlights,
     getCollections,
+    clearCollectionsCache,
     createCollection,
     renameCollection,
     deleteCollection,
@@ -88,7 +89,13 @@ const { bookNames } = Astro.props;
     const loadingEl = root.querySelector<HTMLElement>('[data-hm-loading]')!;
     const errorEl = root.querySelector<HTMLElement>('[data-hm-error]')!;
     const contentEl = root.querySelector<HTMLElement>('[data-hm-content]')!;
-    const groupsEl = root.querySelector<HTMLElement>('[data-hm-groups]')!;
+    const filtersEl = root.querySelector<HTMLElement>('[data-hm-filters]')!;
+    const itemsEl = root.querySelector<HTMLElement>('[data-hm-items]')!;
+    const titleEl = root.querySelector<HTMLElement>('[data-hm-title]')!;
+    const bookEl = root.querySelector<HTMLSelectElement>('[data-hm-book]')!;
+    const renameBtn = root.querySelector<HTMLButtonElement>('[data-hm-rename]')!;
+    const deleteBtn = root.querySelector<HTMLButtonElement>('[data-hm-delete]')!;
+    const moreBtn = root.querySelector<HTMLButtonElement>('[data-hm-more]')!;
     const emptyEl = root.querySelector<HTMLElement>('[data-hm-empty]')!;
     const signinBtn = root.querySelector<HTMLButtonElement>('[data-hm-signin]')!;
     const createForm = root.querySelector<HTMLFormElement>('[data-hm-create]')!;
@@ -115,152 +122,97 @@ const { bookNames } = Astro.props;
     }
 
     // ---------- Render ----------
+    const PAGE = 30; // hay quien tiene cientos: cada tarjeta pide su texto
+    let filter = 'all'; // 'all', 'none' (sin colección) o el id de una colección
+    let book = ''; // slug, o '' para todos
+    let limit = PAGE;
+
+    // Los de colecciones que no están en la lista (creadas en otro dispositivo
+    // entre las dos consultas) cuentan como sueltos: que ninguno quede sin mostrar.
+    function inFilter(h: Highlight, id: string) {
+      if (id === 'all') return true;
+      if (id === 'none') return !collections.some((c) => c.id === h.collection_id);
+      return h.collection_id === id;
+    }
+
     function render() {
-      groupsEl.replaceChildren();
-      const hasAny = collections.length > 0 || highlights.length > 0;
-      emptyEl.hidden = hasAny;
-      if (!hasAny) return;
+      const own = collections.find((c) => c.id === filter);
+      const hasLoose = highlights.some((h) => inFilter(h, 'none'));
+      if (!own && !(filter === 'none' && hasLoose)) filter = 'all';
 
-      // `highlights` ya viene del más reciente al más antiguo; los grupos se
-      // ordenan por su resaltado más reciente (colecciones vacías al final).
-      const groups: { el: HTMLElement; latest: number }[] = [];
-      const latestOf = (items: Highlight[]) =>
-        items.length ? Date.parse(items[0].created_at ?? '') || 0 : -Infinity;
-      for (const c of collections) {
-        const items = highlights.filter((h) => h.collection_id === c.id);
-        groups.push({ el: renderCollection(c, items), latest: latestOf(items) });
-      }
-      // Incluye los de colecciones que no están en la lista (creadas en otro
-      // dispositivo entre las dos consultas): que ninguno quede sin mostrar.
-      const known = new Set(collections.map((c) => c.id));
-      const loose = highlights.filter((h) => !h.collection_id || !known.has(h.collection_id));
-      if (loose.length > 0) {
-        groups.push({ el: renderLoose(loose), latest: latestOf(loose) });
-      }
-      groups.sort((a, b) => b.latest - a.latest);
-      for (const g of groups) groupsEl.appendChild(g.el);
+      const filters = [
+        { id: 'all', name: 'Todos' },
+        ...collections,
+        ...(hasLoose ? [{ id: 'none', name: 'Sin colección' }] : []),
+      ];
+      const focused = filtersEl.contains(document.activeElement);
+      filtersEl.replaceChildren(
+        ...filters.map(({ id, name }) => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'hm-filter';
+          btn.setAttribute('aria-pressed', String(id === filter));
+          const label = document.createElement('span');
+          label.textContent = name;
+          btn.append(label, ` ${highlights.filter((h) => inFilter(h, id)).length}`);
+          btn.addEventListener('click', () => {
+            filter = id;
+            book = '';
+            limit = PAGE;
+            render();
+          });
+          return btn;
+        }),
+      );
+      if (focused) filtersEl.querySelector<HTMLElement>('[aria-pressed="true"]')!.focus();
+
+      titleEl.textContent = filters.find((f) => f.id === filter)!.name;
+      renameBtn.hidden = deleteBtn.hidden = !own;
+
+      // `highlights` ya viene del más reciente al más antiguo.
+      const inCollection = highlights.filter((h) => inFilter(h, filter));
+      // Libros en el orden de la Biblia, que es el de `bookNames`.
+      const books = Object.keys(bookNames).filter((slug) => inCollection.some((h) => h.book_slug === slug));
+      if (!books.includes(book)) book = '';
+      bookEl.replaceChildren(
+        new Option('Todos los libros', ''),
+        ...books.map((slug) => new Option(bookNames[slug], slug)),
+      );
+      bookEl.value = book;
+      bookEl.hidden = books.length < 2;
+
+      const items = book ? inCollection.filter((h) => h.book_slug === book) : inCollection;
+      itemsEl.replaceChildren(...items.slice(0, limit).map(renderItem));
+      moreBtn.hidden = items.length <= limit;
+      emptyEl.hidden = items.length > 0;
+      emptyEl.textContent = highlights.length
+        ? 'Sin versículos todavía.'
+        : 'Aún no tienes versículos resaltados. Abre un capítulo en el lector y toca un versículo para resaltarlo.';
     }
 
-    // Grupos plegables (<details> nativo). Se recuerda qué grupos plegó el
-    // usuario para que render() (al mover/quitar) no los vuelva a abrir.
-    const collapsed = new Set<string>();
-    function collapsible(key: string, summary: HTMLElement, level: string): HTMLDetailsElement {
-      const details = document.createElement('details');
-      details.className = `hm-fold hm-fold--${level}`;
-      details.open = !collapsed.has(key);
-      details.addEventListener('toggle', () => {
-        if (details.open) collapsed.delete(key);
-        else collapsed.add(key);
-      });
-      details.appendChild(summary);
-      return details;
-    }
-
-    // Evita que un clic en un control dentro del <summary> pliegue el grupo.
-    const noToggle = (el: HTMLElement) => el.addEventListener('click', (e) => e.preventDefault());
-
-    function renderCollection(collection: Collection, items: Highlight[]): HTMLElement {
-      const key = `c:${collection.id}`;
-      const header = document.createElement('summary');
-      header.className = 'hm-group-header';
-
-      const title = document.createElement('h2');
-      title.className = 'hm-group-title';
-      title.textContent = collection.name;
-
-      const actions = document.createElement('div');
-      actions.className = 'hm-group-actions';
-
-      const renameBtn = document.createElement('button');
-      renameBtn.type = 'button';
-      renameBtn.className = 'hm-textbtn';
-      renameBtn.textContent = 'Renombrar';
-      noToggle(renameBtn);
-      renameBtn.addEventListener('click', () => startRename(collection, title));
-
-      const deleteBtn = document.createElement('button');
-      deleteBtn.type = 'button';
-      deleteBtn.className = 'hm-textbtn';
-      deleteBtn.textContent = 'Borrar colección';
-      noToggle(deleteBtn);
-      deleteBtn.addEventListener('click', () => void removeCollection(collection));
-
-      actions.append(renameBtn, deleteBtn);
-      header.append(title, actions);
-      const section = collapsible(key, header, 'group');
-      section.classList.add('hm-group');
-      section.appendChild(renderItems(items, key));
-      return section;
-    }
-
-    function renderLoose(items: Highlight[]): HTMLElement {
-      const key = 'c:none';
-      const header = document.createElement('summary');
-      header.className = 'hm-group-header';
-      const title = document.createElement('h2');
-      title.className = 'hm-group-title hm-group-title--loose';
-      title.textContent = 'Sin colección';
-      header.appendChild(title);
-      const section = collapsible(key, header, 'group');
-      section.classList.add('hm-group');
-      section.appendChild(renderItems(items, key));
-      return section;
-    }
-
-    // Agrupa conservando el orden de aparición (= más reciente primero).
-    function groupBy(items: Highlight[], by: (h: Highlight) => string) {
-      const map = new Map<string, Highlight[]>();
-      for (const h of items) {
-        const k = by(h);
-        const list = map.get(k);
-        if (list) list.push(h);
-        else map.set(k, [h]);
-      }
-      return map;
-    }
-
-    function foldSummary(text: string, count: number): HTMLElement {
-      const summary = document.createElement('summary');
-      summary.className = 'hm-fold-summary';
-      summary.textContent = text;
-      const badge = document.createElement('span');
-      badge.className = 'hm-fold-count';
-      badge.textContent = String(count);
-      summary.appendChild(badge);
-      return summary;
-    }
-
-    // Colección → libro → capítulo → versículos.
-    function renderItems(items: Highlight[], key: string): HTMLElement {
-      if (items.length === 0) {
-        const list = document.createElement('ul');
-        list.className = 'hm-items';
-        const empty = document.createElement('li');
-        empty.className = 'hm-item-empty';
-        empty.textContent = 'Sin versículos todavía.';
-        list.appendChild(empty);
-        return list;
-      }
-      const books = document.createElement('div');
-      for (const [slug, bookItems] of groupBy(items, (h) => h.book_slug)) {
-        const bookKey = `${key}/b:${slug}`;
-        const book = collapsible(bookKey, foldSummary(bookNames[slug] ?? slug, bookItems.length), 'book');
-        for (const [chapter, chItems] of groupBy(bookItems, (h) => h.chapter)) {
-          const ch = collapsible(`${bookKey}/ch:${chapter}`, foldSummary(`Capítulo ${chapter}`, chItems.length), 'chapter');
-          const list = document.createElement('ul');
-          list.className = 'hm-items';
-          for (const h of chItems) list.appendChild(renderItem(h));
-          ch.appendChild(list);
-          book.appendChild(ch);
-        }
-        books.appendChild(book);
-      }
-      return books;
-    }
+    bookEl.addEventListener('change', () => {
+      book = bookEl.value;
+      limit = PAGE;
+      render();
+    });
+    moreBtn.addEventListener('click', () => {
+      const next = limit;
+      limit += PAGE;
+      render();
+      itemsEl.children[next]?.querySelector<HTMLElement>('.hm-ref')?.focus();
+    });
+    renameBtn.addEventListener('click', () => {
+      const own = collections.find((c) => c.id === filter);
+      if (own) startRename(own);
+    });
+    deleteBtn.addEventListener('click', () => {
+      const own = collections.find((c) => c.id === filter);
+      if (own) void removeCollection(own);
+    });
 
     function renderItem(h: Highlight): HTMLElement {
-      const li = document.createElement('li');
-      li.className = 'hm-item';
+      const card = document.createElement('article');
+      card.className = 'hm-item';
 
       const link = document.createElement('a');
       link.className = 'hm-ref';
@@ -269,12 +221,7 @@ const { bookNames } = Astro.props;
 
       const controls = document.createElement('div');
       controls.className = 'hm-item-controls';
-      controls.append(
-        shareButton(h, 'square', 'Cuadrado'),
-        shareButton(h, 'story', 'Historia'),
-        moveSelect(h),
-        removeButton(h),
-      );
+      controls.append(moveSelect(h), shareMenu(h), removeButton(h));
 
       const text = document.createElement('p');
       text.className = 'hm-text';
@@ -282,29 +229,42 @@ const { bookNames } = Astro.props;
         .then((t) => (text.textContent = t))
         .catch(() => text.remove());
 
-      li.append(link, controls, text);
-      return li;
+      card.append(link, text, controls);
+      return card;
     }
 
-    // Ícono de descarga (mismo trazo de contorno que el resto de la UI).
-    const DOWNLOAD_ICON =
-      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>';
+    const SHARE_ICON =
+      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V4M8 7l4-4 4 4M5 13v6h14v-6"/></svg>';
 
-    // Botón "Descargar cuadrado/historia": genera y descarga el PNG de la
+    // "Compartir" despliega los dos formatos de imagen.
+    function shareMenu(h: Highlight): HTMLDetailsElement {
+      const details = document.createElement('details');
+      details.className = 'hm-share';
+      const summary = document.createElement('summary');
+      summary.className = 'pill';
+      summary.innerHTML = `${SHARE_ICON}Compartir`;
+      details.append(
+        summary,
+        shareButton(h, 'square', 'Imagen cuadrada'),
+        shareButton(h, 'story', 'Imagen vertical'),
+      );
+      return details;
+    }
+
+    // Genera y descarga el PNG de la
     // tarjeta del resaltado. Muestra estado de carga (deshabilitado + texto
     // "Generando…") mientras la imagen se construye, y revierte al terminar o
     // fallar sin romper el resto de la página.
     function shareButton(h: Highlight, format: CardFormat, label: string): HTMLButtonElement {
       const btn = document.createElement('button');
       btn.type = 'button';
-      btn.className = 'hm-textbtn hm-share';
-      btn.innerHTML = `${DOWNLOAD_ICON}<span>${label}</span>`;
-      btn.setAttribute('aria-label', `Descargar imagen ${label.toLowerCase()} de ${reference(h)}`);
+      btn.className = 'pill';
+      btn.textContent = label;
+      btn.setAttribute('aria-label', `Descargar ${label.toLowerCase()} de ${reference(h)}`);
 
       btn.addEventListener('click', async () => {
-        const original = btn.innerHTML;
         btn.disabled = true;
-        btn.innerHTML = `${DOWNLOAD_ICON}<span>Generando…</span>`;
+        btn.textContent = 'Generando…';
         try {
           const text = await getPassageText(h.book_slug, h.chapter, h.verse_start, h.verse_end);
           if (!text) throw new Error('El pasaje no tiene texto');
@@ -319,7 +279,7 @@ const { bookNames } = Astro.props;
           alert('No se pudo generar la imagen. Revisa tu conexión e inténtalo de nuevo.');
         } finally {
           btn.disabled = false;
-          btn.innerHTML = original;
+          btn.textContent = label;
         }
       });
       return btn;
@@ -340,7 +300,8 @@ const { bookNames } = Astro.props;
         try {
           await moveHighlight(h.id, target);
           h.collection_id = target;
-          render(); // reubica el item en el grupo correcto
+          render();
+          titleEl.focus({ preventScroll: true }); // la tarjeta con el foco ya no existe
         } catch (err) {
           console.error('No se pudo mover el resaltado', err);
           sel.value = prev ?? '';
@@ -354,7 +315,7 @@ const { bookNames } = Astro.props;
     function removeButton(h: Highlight): HTMLButtonElement {
       const btn = document.createElement('button');
       btn.type = 'button';
-      btn.className = 'hm-textbtn hm-remove';
+      btn.className = 'pill';
       btn.textContent = 'Quitar';
       btn.setAttribute('aria-label', `Quitar resaltado de ${reference(h)}`);
       btn.addEventListener('click', async () => {
@@ -363,6 +324,7 @@ const { bookNames } = Astro.props;
           await deleteHighlight(h.id);
           highlights = highlights.filter((x) => x.id !== h.id);
           render();
+          titleEl.focus({ preventScroll: true });
         } catch (err) {
           console.error('No se pudo quitar el resaltado', err);
           alert('No se pudo quitar el resaltado. Revisa tu conexión.');
@@ -372,28 +334,28 @@ const { bookNames } = Astro.props;
     }
 
     // ---------- Renombrar inline ----------
-    function startRename(collection: Collection, titleEl: HTMLElement) {
+    function startRename(collection: Collection) {
       const input = document.createElement('input');
       input.type = 'text';
       input.className = 'hm-rename-input';
       input.value = collection.name;
       input.maxLength = 80;
-      noToggle(input);
-      // Firefox pliega el <details> con la barra espaciadora dentro del summary.
-      input.addEventListener('keyup', (e) => {
-        if (e.key === ' ') e.preventDefault();
-      });
+      input.setAttribute('aria-label', 'Nombre de la colección');
       titleEl.replaceWith(input);
       input.focus();
       input.select();
 
       let done = false;
+      const finish = () => {
+        input.replaceWith(titleEl);
+        render();
+      };
       const commit = async () => {
         if (done) return;
         done = true;
         const name = input.value.trim();
         if (!name || name === collection.name) {
-          render();
+          finish();
           return;
         }
         try {
@@ -403,12 +365,12 @@ const { bookNames } = Astro.props;
           console.error('No se pudo renombrar la colección', err);
           alert('No se pudo renombrar la colección. Revisa tu conexión.');
         }
-        render();
+        finish();
       };
       const cancel = () => {
         if (done) return;
         done = true;
-        render();
+        finish();
       };
 
       input.addEventListener('keydown', (event) => {
@@ -455,6 +417,7 @@ const { bookNames } = Astro.props;
         const col = await createCollection(name, userId);
         collections.push(col);
         newNameInput.value = '';
+        filter = col.id;
         render();
       } catch (err) {
         console.error('No se pudo crear la colección', err);
@@ -472,7 +435,8 @@ const { bookNames } = Astro.props;
       if (!uid) {
         highlights = [];
         collections = [];
-        groupsEl.replaceChildren();
+        clearCollectionsCache();
+        itemsEl.replaceChildren();
         setView('signedout');
         return;
       }
@@ -508,373 +472,261 @@ const { bookNames } = Astro.props;
 <style>
   .hm {
     font-family: var(--font-sans);
-    color: var(--text);
   }
-
-  /* El atributo `hidden` debe ganar sobre los `display` explícitos (flex) de las
-     vistas; si no, la vista "sin sesión" quedaría visible aun con hidden=true. */
-  [data-hm] [hidden] {
+  /* Debe ganar a los `display` de abajo. */
+  .hm [hidden] {
     display: none !important;
   }
-
-  /* ---------- Estados sin contenido ---------- */
-  .hm-signedout {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 1.25rem;
-    padding: 2rem 0;
-  }
-  .hm-signedout-text,
   .hm-loading,
   .hm-loaderror,
   .hm-empty {
+    max-width: 34rem;
     margin: 0;
-    font-size: 1.05rem;
-    color: var(--text-secondary);
+    padding: 1.5rem 0;
     line-height: 1.6;
+    color: var(--text-secondary);
   }
-  .hm-loading,
-  .hm-loaderror,
-  .hm-empty {
-    padding: 2rem 0;
-  }
-  .hm-empty {
+
+  /* ---------- Sin sesión ---------- */
+  .hm-signedout {
+    display: grid;
+    justify-items: start;
+    gap: 1.25rem;
     max-width: 32rem;
+    padding: clamp(1.5rem, 8vh, 5rem) 0;
   }
-
-  /* Botón primario (contorno, como btn-picker de ReaderHeader). */
-  .hm-btn-primary {
-    display: inline-flex;
-    align-items: center;
-    min-height: 2.75rem;
-    padding: 0.5rem 1.1rem;
-    font-family: var(--font-sans);
-    font-size: 0.85rem;
-    font-weight: 600;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
+  .hm-signedout svg {
+    width: 3.5rem;
+    height: 3.5rem;
+    margin-left: -0.8rem;
     color: var(--accent);
-    background: transparent;
-    border: 1px solid var(--accent);
-    border-radius: 2px;
-    cursor: pointer;
-    transition: background 0.15s ease, color 0.15s ease;
   }
-  .hm-btn-primary:hover {
-    background: var(--accent);
-    color: var(--bg);
+  .hm-signedout h2 {
+    margin: 0;
+    font-family: var(--font-display);
+    font-size: 2rem;
+    font-weight: 600;
+    line-height: 1.12;
+  }
+  .hm-signedout p {
+    margin: 0;
+    font-family: var(--font-body);
+    font-size: 1.375rem;
+    line-height: 1.45;
   }
 
-  /* ---------- Crear colección ---------- */
-  .hm-create {
-    display: flex;
-    gap: 0.5rem;
-    margin-bottom: 2.5rem;
+  /* ---------- Colecciones ---------- */
+  .hm-side {
+    display: grid;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
   }
-  .hm-input {
-    flex: 1;
-    min-width: 0;
-    padding: 0.6rem 0.7rem;
-    font-family: var(--font-sans);
-    font-size: 0.95rem;
+  .hm-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+  .hm-filters :global(.hm-filter) {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.4rem;
+    max-width: 100%;
+    min-height: 2.75rem;
+    padding: 0.25rem 1rem;
+    font: 600 0.9375rem/1.25 var(--font-sans);
+    text-align: left;
     color: var(--text);
     background: transparent;
     border: 1px solid var(--border);
-    border-radius: 2px;
+    border-radius: 1.5rem;
+    cursor: pointer;
+  }
+  .hm-filters :global(.hm-filter span) {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+  .hm-filters :global(.hm-filter:hover) {
+    border-color: var(--accent);
+  }
+  .hm-filters :global(.hm-filter[aria-pressed='true']) {
+    color: var(--bg);
+    background: var(--accent);
+    border-color: var(--accent);
+  }
+  .hm-create {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 0.5rem;
+  }
+  .hm-create label {
+    grid-column: 1 / -1;
+    font-size: 0.875rem;
+    font-weight: 600;
+  }
+  .hm-input {
+    min-width: 0;
+    height: 3rem;
+    padding: 0 1rem;
+    font-family: var(--font-sans);
+    font-size: 1rem;
+    color: var(--text);
+    background: var(--bg);
+    border: 1px solid var(--text-secondary);
+    border-radius: 12px;
   }
   .hm-input::placeholder {
     color: var(--text-secondary);
   }
-  .hm-btn {
-    flex: none;
-    padding: 0.6rem 1rem;
-    font-family: var(--font-sans);
-    font-size: 0.85rem;
-    font-weight: 600;
-    color: var(--text-secondary);
-    background: transparent;
-    border: 1px solid var(--border);
-    border-radius: 2px;
-    cursor: pointer;
-    transition: color 0.2s ease, border-color 0.2s ease;
-  }
-  .hm-btn:hover {
-    color: var(--accent);
-    border-color: var(--accent);
+  .pill--main {
+    color: var(--bg);
+    background: var(--accent);
   }
 
-  /* ---------- Grupos (colecciones) ----------
-     Todo lo que vive dentro de `.hm-groups` se renderiza por JS y NO recibe el
-     atributo de scope de Astro; se de-scopea con `.hm-groups :global(...)` (mismo
-     idiom que `ChapterReader` con `.chapter :global(.verse)`) para que los
-     estilos apliquen sin perder la encapsulación por el contenedor del template. */
-  .hm-groups :global(.hm-group) {
-    margin-bottom: 3.25rem;
-  }
-  .hm-groups :global(.hm-group-header) {
+  /* ---------- Versículos ---------- */
+  .hm-head {
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
     justify-content: space-between;
-    gap: 1rem 1.25rem;
-    flex-wrap: wrap;
-    margin-bottom: 1.25rem;
-    padding-bottom: 0.75rem;
-    border-bottom: 1px solid var(--border);
+    gap: 0.75rem;
+    min-height: 3.75rem;
+    margin-bottom: 1rem;
   }
-  /* ---------- Plegables (colección / libro / capítulo) ---------- */
-  .hm-groups :global(summary) {
-    cursor: pointer;
-    list-style: none;
-  }
-  .hm-groups :global(summary::-webkit-details-marker) {
-    display: none;
-  }
-  /* Chevron propio: apunta a la derecha plegado, abajo desplegado. */
-  .hm-groups :global(summary::before) {
-    content: '';
-    flex: none;
-    width: 0.45rem;
-    height: 0.45rem;
-    margin-right: 0.15rem;
-    border-right: 1.5px solid var(--text-secondary);
-    border-bottom: 1.5px solid var(--text-secondary);
-    transform: rotate(-45deg);
-    transition: transform 0.15s ease;
-  }
-  .hm-groups :global(details[open] > summary::before) {
-    transform: rotate(45deg);
-  }
-  .hm-groups :global(summary:focus-visible) {
-    outline: 2px solid var(--accent);
-    outline-offset: 2px;
-  }
-  .hm-groups :global(.hm-group:not([open]) > .hm-group-header) {
-    margin-bottom: 0;
-  }
-  .hm-groups :global(.hm-group-header) {
-    justify-content: flex-start;
-  }
-  .hm-groups :global(.hm-group-actions) {
-    margin-left: auto;
-  }
-  .hm-groups :global(.hm-fold-summary) {
-    display: flex;
-    align-items: center;
-    gap: 0.6rem;
-    padding: 0.6rem 0;
-    font-family: var(--font-display);
-    font-size: 1.15rem;
-    font-weight: 600;
-    color: var(--text);
-  }
-  .hm-groups :global(.hm-fold--chapter) {
-    padding-left: 1.1rem;
-  }
-  .hm-groups :global(.hm-fold--chapter > .hm-fold-summary) {
-    font-size: 1rem;
-    color: var(--text-secondary);
-  }
-  .hm-groups :global(.hm-fold--chapter > .hm-items) {
-    padding-left: 1.1rem;
-  }
-  .hm-groups :global(.hm-fold-count) {
-    font-family: var(--font-sans);
-    font-size: 0.75rem;
-    font-weight: 600;
-    color: var(--text-secondary);
-  }
-
-  .hm-groups :global(.hm-group-title) {
-    margin: 0;
-    font-family: var(--font-display);
-    font-size: 1.5rem;
-    font-weight: 600;
-    color: var(--text);
-    min-width: 0;
-    overflow-wrap: anywhere;
-  }
-  .hm-groups :global(.hm-group-title--loose) {
-    font-style: italic;
-    color: var(--text-secondary);
-  }
-  .hm-groups :global(.hm-group-actions) {
-    display: flex;
-    gap: 1rem;
-    flex: none;
-  }
-
-  /* Renombrado inline: el input hereda el tamaño del título. */
-  .hm-groups :global(.hm-rename-input) {
-    font-family: var(--font-display);
-    font-size: 1.5rem;
-    font-weight: 600;
-    color: var(--text);
-    background: transparent;
-    border: none;
-    border-bottom: 1px solid var(--accent);
-    padding: 0 0 0.15rem;
+  .hm-title,
+  .hm-head :global(.hm-rename-input) {
     min-width: 0;
     max-width: 100%;
+    margin: 0;
+    font-family: var(--font-display);
+    font-size: 1.875rem;
+    font-weight: 600;
+    line-height: 1.2;
+    color: var(--text);
+    overflow-wrap: anywhere;
   }
-  .hm-groups :global(.hm-rename-input:focus-visible) {
+  .hm-title:focus {
+    outline: none; /* recibe el foco por código, no es un control */
+  }
+  .hm-head :global(.hm-rename-input) {
+    padding: 0;
+    background: transparent;
+    border: 0;
+    border-bottom: 2px solid var(--accent);
     outline: none;
   }
-
-  /* Botón secundario de gestión (renombrar / borrar / quitar): contorno discreto
-     con hairline var(--border) y texto secundario, menor énfasis que la acción
-     principal de la página (que va en color de acento). */
-  .hm-groups :global(.hm-textbtn) {
-    min-height: 2rem;
-    padding: 0.3rem 0.7rem;
-    font-family: var(--font-sans);
-    font-size: 0.78rem;
-    font-weight: 600;
-    letter-spacing: 0.03em;
-    color: var(--text-secondary);
-    background: transparent;
-    border: 1px solid var(--border);
-    border-radius: 2px;
-    cursor: pointer;
-    transition: color 0.15s ease, border-color 0.15s ease;
-  }
-  .hm-groups :global(.hm-textbtn:hover) {
-    color: var(--text);
-    border-color: var(--text-secondary);
-  }
-  .hm-groups :global(.hm-textbtn:focus-visible) {
-    outline: 2px solid var(--accent);
-    outline-offset: 2px;
-    border-radius: 2px;
-  }
-
-  /* Botón de descarga de tarjeta: ícono + texto, mismo contorno que hm-textbtn.
-     El ícono hereda el color del texto (currentColor). Al deshabilitar (mientras
-     genera) baja la opacidad y quita el cursor de acción. */
-  .hm-groups :global(.hm-share) {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.35rem;
-  }
-  .hm-groups :global(.hm-share svg) {
-    width: 0.9rem;
-    height: 0.9rem;
-    flex: none;
-  }
-  .hm-groups :global(.hm-share:disabled) {
-    opacity: 0.6;
-    cursor: default;
-  }
-
-  /* Acciones destructivas (borrar colección / quitar resaltado): mismo botón de
-     contorno, pero con un tono de advertencia sutil en hover. El rojo apagado se
-     fija inline (no hay token en themes.css) y se eligió legible en los 3 temas,
-     incluido el negro real del modo oscuro. */
-  .hm-groups :global(.hm-group-actions .hm-textbtn:last-child:hover),
-  .hm-groups :global(.hm-remove:hover) {
-    color: #c1583d;
-    border-color: #c1583d;
-  }
-
-  /* ---------- Items (versículos) ---------- */
-  .hm-groups :global(.hm-items) {
-    list-style: none;
-    margin: 0;
-    padding: 0;
-  }
-  .hm-groups :global(.hm-item) {
+  .hm-actions {
     display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 0.85rem 1rem;
     flex-wrap: wrap;
-    padding: 0.9rem 0;
-    border-bottom: 1px solid var(--border);
+    gap: 0.5rem;
   }
-  .hm-groups :global(.hm-item:last-child) {
-    border-bottom: none;
+  .hm-items {
+    display: grid;
+    gap: 1rem;
+    margin-bottom: 1rem;
   }
-  .hm-groups :global(.hm-item-empty) {
-    padding: 0.7rem 0;
-    font-size: 0.9rem;
-    font-style: italic;
-    color: var(--text-secondary);
+  /* Lo que sigue se crea por JS y no recibe el ámbito de Astro. */
+  .hm-items :global(.hm-item) {
+    display: grid;
+    gap: 0.75rem;
+    min-width: 0;
+    padding: 1.125rem 1.25rem;
+    background: var(--bg-raised);
+    border: 1px solid var(--border);
+    border-radius: 18px;
   }
-
-  .hm-groups :global(.hm-ref) {
-    font-family: var(--font-display);
-    font-size: 1.15rem;
-    color: var(--text);
+  .hm-items :global(.hm-ref) {
+    justify-self: start;
+    font-size: 0.9375rem;
+    font-weight: 600;
     text-decoration: none;
-    transition: color 0.15s ease;
   }
-  .hm-groups :global(.hm-ref:hover) {
-    color: var(--accent);
+  .hm-items :global(.hm-ref:hover) {
     text-decoration: underline;
-    text-underline-offset: 0.15em;
   }
-  .hm-groups :global(.hm-ref:focus-visible) {
-    outline: 2px solid var(--accent);
-    outline-offset: 2px;
-    border-radius: 2px;
-  }
-
-  .hm-groups :global(.hm-text) {
-    flex-basis: 100%;
+  .hm-items :global(.hm-text) {
     margin: 0;
+    min-height: 1.4em;
     font-family: var(--font-body);
-    font-size: 1rem;
-    line-height: 1.6;
-    color: var(--text-secondary);
+    font-size: 1.3125rem;
+    line-height: 1.4;
   }
-  .hm-groups :global(.hm-text:empty) {
+  .hm-items :global(.hm-item-controls),
+  .hm-items :global(.hm-share[open]) {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+  .hm-items :global(summary) {
+    list-style: none;
+  }
+  .hm-items :global(summary::-webkit-details-marker) {
     display: none;
   }
-
-  .hm-groups :global(.hm-item-controls) {
-    display: flex;
-    align-items: center;
-    gap: 0.75rem;
-    flex-wrap: wrap;
-    min-width: 0;
+  .hm-items :global(.hm-share[open] > summary) {
+    border-color: var(--accent);
   }
-  /* Select nativo re-estilizado: se conserva el elemento real (accesibilidad),
-     pero se quita el chrome del navegador con appearance:none y se dibuja una
-     flecha propia como SVG de fondo. El gris del chevron se eligió legible en los
-     3 temas; el padding derecho reserva su espacio. */
-  .hm-groups :global(.hm-select) {
+  /* Select real con aspecto de píldora; la flecha es un SVG de fondo con un gris
+     legible en los tres temas. */
+  .hm-select,
+  .hm-items :global(.hm-select) {
     appearance: none;
-    -webkit-appearance: none;
-    padding: 0.45rem 2rem 0.45rem 0.6rem;
-    font-family: var(--font-sans);
-    font-size: 0.85rem;
+    max-width: 12rem;
+    min-height: 2.75rem;
+    padding: 0 2.1rem 0 1rem;
+    font: 600 0.9375rem var(--font-sans);
+    text-overflow: ellipsis;
     color: var(--text);
-    background-color: var(--bg);
-    background-image: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='16'%20height='16'%20viewBox='0%200%2016%2016'%20fill='none'%20stroke='%23938f82'%20stroke-width='1.5'%20stroke-linecap='round'%20stroke-linejoin='round'%3E%3Cpath%20d='M4%206l4%204%204-4'/%3E%3C/svg%3E");
-    background-repeat: no-repeat;
-    background-position: right 0.6rem center;
-    background-size: 0.8rem;
+    background: var(--bg)
+      url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='16'%20height='16'%20viewBox='0%200%2016%2016'%20fill='none'%20stroke='%23938f82'%20stroke-width='1.5'%20stroke-linecap='round'%20stroke-linejoin='round'%3E%3Cpath%20d='M4%206l4%204%204-4'/%3E%3C/svg%3E")
+      no-repeat right 0.8rem center / 0.9rem;
     border: 1px solid var(--border);
-    border-radius: 2px;
+    border-radius: 1.5rem;
     cursor: pointer;
-    max-width: min(12rem, 100%);
   }
-  .hm-groups :global(.hm-select:hover) {
-    border-color: var(--text-secondary);
+  .hm-select:hover,
+  .hm-items :global(.hm-select:hover) {
+    border-color: var(--accent);
   }
-  .hm-groups :global(.hm-select:focus-visible) {
+  .hm-select:focus-visible,
+  .hm-input:focus-visible,
+  .hm-filters :global(.hm-filter:focus-visible),
+  .hm-items :global(.hm-select:focus-visible),
+  .hm-items :global(.hm-ref:focus-visible) {
     outline: 2px solid var(--accent);
-    outline-offset: 1px;
+    outline-offset: 2px;
   }
 
-  @media (prefers-reduced-motion: reduce) {
-    .hm-btn,
-    .hm-btn-primary {
-      transition: none;
+  @media (min-width: 64rem) {
+    .hm-content {
+      display: grid;
+      grid-template-columns: 16.5rem minmax(0, 1fr);
+      align-items: start;
+      gap: 3.5rem;
     }
-    .hm-groups :global(.hm-textbtn),
-    .hm-groups :global(.hm-ref) {
-      transition: none;
+    .hm-side {
+      position: sticky;
+      top: 1.5rem;
+      gap: 1.75rem;
+      max-height: calc(100vh - 3rem);
+      overflow-y: auto;
+      padding: 0.25rem;
+    }
+    .hm-filters {
+      display: grid;
+      gap: 0.25rem;
+    }
+    .hm-filters :global(.hm-filter) {
+      min-height: 3rem;
+      font-size: 1rem;
+      border-color: transparent;
+      border-radius: 12px;
+    }
+    .hm-items :global(.hm-item) {
+      padding: 1.5rem 1.75rem;
+    }
+    .hm-items :global(.hm-text) {
+      font-size: 1.5rem;
     }
   }
 </style>

@@ -1,21 +1,29 @@
-# 12 — Rediseño "Hoy" (primera parte) y color litúrgico
+# 12 — Rediseño "Hoy" y color litúrgico
 
 **Diseño aprobado:** lienzo "Biblia Straubinger: rediseño", página "App completa"
 (https://claude.ai/artifact/DLyNSvktydZmFCjm21RcyZ). Se mantienen las tipografías
 y los colores que ya tenía el sitio.
 
-## Qué incluye esta parte
+## Primera parte
 
 - **Menú** (`SiteNav`): barra superior en pantallas anchas, inferior fija en móvil.
   Sustituye a los botones flotantes de tema y cuenta.
 - **Portada:** la fecha, los siete días alrededor de hoy y las lecturas del día.
 - **Lector:** la nota se abre junto al texto (`NotePanel`), en un panel lateral o
   una hoja inferior. Anterior y siguiente quedan al final del capítulo.
-- **Color litúrgico:** interruptor en la portada, desactivado por defecto.
+- **Color litúrgico:** interruptor en la portada y en Ajustes, desactivado por defecto.
 
-**Para la segunda parte:** páginas Biblia y Ajustes, y el aspecto nuevo de Guardado,
-Liturgia, introducciones y 404. Mientras tanto, "Biblia" abre el selector de libros,
-y el tema y la cuenta están en el menú.
+## Segunda parte
+
+- **Biblia** (`/biblia/`): los 73 libros por grupos y, al elegir uno, sus capítulos.
+  El ancla decide el libro (`/biblia/#lucas`), así que funciona sin JavaScript y con
+  el botón Atrás. Sustituye a la ventana de libros, que iba en el HTML de cada página.
+- **Ajustes** (`/ajustes/`): tema, color litúrgico, tamaño del texto y cuenta. Fuera
+  del sitemap. Sustituye al botón de tema y al menú de cuenta.
+- **Guardado:** filtros por colección y por libro, de 30 en 30.
+- **Liturgia:** la fecha, la semana (`WeekStrip`, compartida con la portada) y el
+  índice al lado; las notas de cada lectura, plegadas y con el número de su versículo.
+- **Introducciones, prólogo y 404** con el mismo aspecto.
 
 ## Color litúrgico
 
@@ -50,6 +58,9 @@ la Inmaculada se celebra el día 8 aunque caiga en domingo.
 - Las notas siguen en el HTML, ocultas con la clase `js` de `<html>`, para los
   buscadores y para quien no tenga JavaScript. `#footnote-N` abre su nota.
 - `getBookCatalog` se calcula una vez por build: de 4 min 35 s a 16 s.
+
+- El aviso de inicio de sesión fallido (`?error=`) vive en `authState`: sale en las
+  páginas que usan la sesión, que son las que inician el login.
 
 ## Pruebas
 
