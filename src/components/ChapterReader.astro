@@ -64,13 +64,10 @@ const firstVerseIndex = items.findIndex((item) => item.kind === 'verse');
   .chapter {
     /* Prosa continua: los versículos fluyen dentro del mismo bloque. */
     font-family: var(--font-body);
-    /* El cuerpo escala con la preferencia del usuario (A- / A+). La versal
-       (.dropcap) queda fija en 4rem —ver Verse.astro—, no hereda esta escala. */
-    font-size: calc(1.25rem * var(--verse-font-scale));
-    line-height: 1.8;
+    /* El cuerpo escala con la preferencia del usuario (A- / A+). */
+    font-size: calc(1.375rem * var(--verse-font-scale));
+    line-height: 1.6;
     color: var(--text);
-    text-align: justify;
-    hyphens: auto;
   }
 
   /* Los versículos son inline dentro del flujo de prosa, separados por espacio. */
@@ -88,15 +85,15 @@ const firstVerseIndex = items.findIndex((item) => item.kind === 'verse');
      capitular ya lee como parte del resaltado, sin ensuciarse. */
   .chapter :global(.verse.is-highlighted) {
     background: color-mix(in srgb, var(--accent) 15%, transparent);
-    padding: 0.05em 0.12em;
-    margin: 0 -0.12em;
-    border-radius: 2px;
+    padding: 0.1em 0.15em;
+    margin: 0 -0.15em;
+    border-radius: 4px;
     -webkit-box-decoration-break: clone;
     box-decoration-break: clone;
     cursor: pointer;
   }
   /* Sobre ese fondo el acento solo no llega al contraste mínimo (4,5:1). */
-  .chapter :global(.verse.is-highlighted :is(.verse-num, .footnote-ref)) {
+  .chapter :global(.verse.is-highlighted .verse-num) {
     color: color-mix(in srgb, var(--accent) 80%, var(--text));
   }
 
@@ -107,9 +104,8 @@ const firstVerseIndex = items.findIndex((item) => item.kind === 'verse');
     font-weight: 600;
     color: var(--text);
     text-align: left;
-    margin: 2.75rem 0 1rem;
-    padding-bottom: 0.5rem;
-    border-bottom: 1px solid var(--border);
+    line-height: 1.25;
+    margin: 2.5rem 0 0.75rem;
   }
   .division:first-child {
     margin-top: 0;
@@ -118,7 +114,8 @@ const firstVerseIndex = items.findIndex((item) => item.kind === 'verse');
   /* Sección: subtítulo editorial menor. */
   .section {
     font-family: var(--font-display);
-    font-size: 1.2rem;
+    font-size: 1.25rem;
+    line-height: 1.35;
     font-weight: 500;
     font-style: italic;
     color: var(--text-secondary);
@@ -127,5 +124,14 @@ const firstVerseIndex = items.findIndex((item) => item.kind === 'verse');
   }
   .section:first-child {
     margin-top: 0;
+  }
+  .division + .section {
+    margin-top: 0;
+  }
+
+  @media (min-width: 64rem) {
+    .chapter {
+      font-size: calc(1.5rem * var(--verse-font-scale));
+    }
   }
 </style>

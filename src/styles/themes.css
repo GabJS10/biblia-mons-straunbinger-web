@@ -15,6 +15,13 @@
  *   --accent          acento: links, números de versículo, acciones
  *   --border          líneas finas / hairlines (divisores, contornos)
  *   --bg-raised       superficies elevadas sutiles (celdas, botones neutros)
+ *   --panel           superficie de identidad: barra superior y panel de la fecha
+ *   --panel-text      texto sobre --panel
+ *   --panel-strong    lo destacado sobre --panel (el número del día)
+ *
+ * `data-color` (color litúrgico, opcional) solo cambia --accent. Lo pone el
+ * script inline de Layout.astro según `lib/colorLiturgico.ts`. El dorado es el
+ * acento de siempre, así que no necesita regla.
  */
 
 /* Tema claro (por defecto). */
@@ -26,6 +33,9 @@
   --accent: #8a5d12;
   --border: #e4e0d5;
   --bg-raised: #f1ede3;
+  --panel: var(--accent);
+  --panel-text: var(--bg);
+  --panel-strong: var(--bg);
 }
 
 /* Tema oscuro — negro real, no gris oscuro. */
@@ -36,6 +46,10 @@
   --accent: #d4a72c;
   --border: #1c1c1a;
   --bg-raised: #0d0d0c;
+  /* Una superficie grande de acento deslumbraría sobre negro. */
+  --panel: var(--bg-raised);
+  --panel-text: var(--text);
+  --panel-strong: var(--accent);
 }
 
 /* Tema lectura — paleta cálida sepia/papel envejecido, bajo contraste,
@@ -47,4 +61,21 @@
   --accent: #8a5a2b;
   --border: #e0d3b8;
   --bg-raised: #eee3c9;
+  --panel: var(--accent);
+  --panel-text: var(--bg);
+  --panel-strong: var(--bg);
 }
+
+/* Color litúrgico: cada tono pasa de 4,5:1 sobre --bg y --bg-raised de su tema. */
+[data-theme='light'][data-color='morado'] { --accent: #5b3a86; }
+[data-theme='dark'][data-color='morado'] { --accent: #b99ee8; }
+[data-theme='reading'][data-color='morado'] { --accent: #62407a; }
+[data-theme='light'][data-color='verde'] { --accent: #2f6b3f; }
+[data-theme='dark'][data-color='verde'] { --accent: #7fc08f; }
+[data-theme='reading'][data-color='verde'] { --accent: #3d6335; }
+[data-theme='light'][data-color='rojo'] { --accent: #a3262a; }
+[data-theme='dark'][data-color='rojo'] { --accent: #f08a82; }
+[data-theme='reading'][data-color='rojo'] { --accent: #98302a; }
+[data-theme='light'][data-color='rosa'] { --accent: #a1436b; }
+[data-theme='dark'][data-color='rosa'] { --accent: #eb9bbb; }
+[data-theme='reading'][data-color='rosa'] { --accent: #944062; }

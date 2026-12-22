@@ -1,0 +1,182 @@
+---
+/**
+ * Muestra la nota pulsada sin perder el versículo de vista: panel lateral en
+ * pantallas anchas, hoja inferior en móvil.
+ *
+ * El texto sale de `FootnotesSection`, que sigue en el HTML para quien no tenga
+ * JavaScript y para los buscadores (la clase `js` de <html> la oculta).
+ */
+---
+
+<aside class="note-side" aria-label="Notas de Mons. Straubinger">
+  <p class="note-hint" data-note-hint>Pulsa un número del texto para leer aquí la nota de Mons. Straubinger.</p>
+  <section class="note-panel" data-note-panel hidden>
+    <header class="note-head">
+      <h2 class="note-title" data-note-title tabindex="-1"></h2>
+      <button type="button" class="note-close" data-note-close aria-label="Cerrar nota">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
+      </button>
+    </header>
+    <p class="note-body" data-note-body></p>
+  </section>
+</aside>
+
+<script>
+  const chapter = document.querySelector<HTMLElement>('.chapter')!;
+  const panel = document.querySelector<HTMLElement>('[data-note-panel]')!;
+  const hint = document.querySelector<HTMLElement>('[data-note-hint]')!;
+  const title = panel.querySelector<HTMLElement>('[data-note-title]')!;
+  const body = panel.querySelector<HTMLElement>('[data-note-body]')!;
+  let active: HTMLAnchorElement | null = null;
+
+  function close() {
+    active?.removeAttribute('aria-expanded');
+    active?.focus({ preventScroll: true });
+    active = null;
+    panel.hidden = true;
+    hint.hidden = false;
+  }
+
+  function open(ref: HTMLAnchorElement) {
+    const note = document.getElementById(ref.hash.slice(1));
+    if (!note) return;
+    active?.removeAttribute('aria-expanded');
+    active = ref;
+    ref.setAttribute('aria-expanded', 'true');
+    title.textContent = ref.getAttribute('aria-label');
+    body.textContent = note.querySelector('.footnote-text')!.textContent;
+    panel.hidden = false;
+    hint.hidden = true;
+    panel.scrollTop = 0;
+    title.focus({ preventScroll: true });
+    // En móvil la hoja puede tapar el versículo que se está leyendo.
+    const box = ref.getBoundingClientRect();
+    const sheet = panel.getBoundingClientRect();
+    const covered = box.bottom > sheet.top && box.right > sheet.left && box.left < sheet.right;
+    if (covered || box.top < 0) scrollBy({ top: box.top - 120 });
+  }
+
+  chapter.addEventListener('click', (event) => {
+    const ref = (event.target as HTMLElement).closest<HTMLAnchorElement>('.footnote-ref');
+    if (!ref || event.ctrlKey || event.metaKey || event.shiftKey) return;
+    event.preventDefault();
+    if (ref === active) close();
+    else open(ref);
+  });
+  panel.querySelector('[data-note-close]')!.addEventListener('click', close);
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && active && !document.querySelector('dialog[open]')) close();
+  });
+
+  // Enlace directo a una nota: su sitio en la página está oculto.
+  if (location.hash.startsWith('#footnote-')) {
+    const refs = chapter.querySelectorAll<HTMLAnchorElement>('.footnote-ref');
+    const ref = Array.from(refs).find((r) => r.hash === location.hash);
+    if (ref) {
+      ref.scrollIntoView({ block: 'center' });
+      open(ref);
+    }
+  }
+</script>
+
+<style>
+  .note-side {
+    font-family: var(--font-sans);
+  }
+  .note-hint {
+    display: none;
+    margin: 0;
+    padding: 1.4rem 1.5rem;
+    font-size: 0.9375rem;
+    color: var(--text-secondary);
+    border: 1px dashed var(--border);
+    border-radius: 18px;
+  }
+  .note-panel {
+    position: fixed;
+    inset: auto 0 0;
+    z-index: 55; /* sobre el menú inferior */
+    max-height: 55vh;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding: 1.25rem 1.25rem calc(1.75rem + env(safe-area-inset-bottom));
+    background: var(--bg-raised);
+    border-top: 2px solid var(--accent);
+    border-radius: 20px 20px 0 0;
+  }
+  .note-panel[hidden],
+  .note-hint[hidden] {
+    display: none;
+  }
+  .note-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 0.75rem;
+  }
+  .note-title {
+    margin: 0;
+    font-size: 0.9375rem;
+    font-weight: 600;
+    color: var(--accent);
+  }
+  .note-title:focus {
+    outline: none; /* recibe el foco por código, no es un control */
+  }
+  .note-close {
+    display: grid;
+    place-items: center;
+    width: 2.75rem;
+    height: 2.75rem;
+    margin: -0.6rem -0.75rem -0.6rem 0;
+    padding: 0;
+    color: var(--text-secondary);
+    background: none;
+    border: 0;
+    cursor: pointer;
+  }
+  .note-close:hover {
+    color: var(--accent);
+  }
+  .note-close:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: -4px;
+    border-radius: 8px;
+  }
+  .note-close svg {
+    width: 1.375rem;
+    height: 1.375rem;
+  }
+  .note-body {
+    margin: 0;
+    font-family: var(--font-body);
+    font-size: calc(1.25rem * var(--verse-font-scale));
+    line-height: 1.5;
+    overflow-wrap: break-word;
+  }
+
+  /* Sitio para subir el final del capítulo por encima de la hoja. */
+  @media (max-width: 63.99rem) {
+    :global(body:has(.note-panel:not([hidden]))) {
+      padding-bottom: 60vh;
+    }
+  }
+
+  /* Mismo ancho a partir del cual la página de capítulo pasa a dos columnas. */
+  @media (min-width: 64rem) {
+    .note-side {
+      position: sticky;
+      top: 2.75rem;
+    }
+    .note-hint {
+      display: block;
+    }
+    .note-panel {
+      position: static;
+      max-height: calc(100vh - 5.5rem);
+      padding: 1.4rem 1.5rem;
+      border: 1px solid var(--border);
+      border-radius: 18px;
+    }
+  }
+</style>

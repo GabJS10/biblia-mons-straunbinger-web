@@ -1,16 +1,21 @@
 ---
 import '../styles/global.css';
-import ThemeToggle from '../components/ThemeToggle.astro';
-import AuthWidget from '../components/AuthWidget.astro';
+import BookPickerModal from '../components/BookPickerModal.astro';
+import SiteNav from '../components/SiteNav.astro';
+import { getBookCatalog } from '../lib/bookCatalog';
+import { colorLiturgico } from '../lib/colorLiturgico';
 
 interface Props {
   title?: string;
   description?: string;
+  /** La página coloca `SiteNav` por su cuenta (la portada). */
+  ownNav?: boolean;
 }
 
 const base = 'La Santa Biblia traducida y comentada por Mons. Juan Straubinger: texto completo con sus notas, en línea.';
-const { title = 'Biblia Straubinger', description = Astro.props.title ? `${Astro.props.title}. ${base}` : base } = Astro.props;
+const { title = 'Biblia Straubinger', description = Astro.props.title ? `${Astro.props.title}. ${base}` : base, ownNav = false } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site);
+const books = await getBookCatalog();
 ---
 
 <!doctype html>
@@ -27,6 +32,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
         wrong theme. `is:inline` deja el script tal cual en el <head> y bloquea
         el pintado hasta ejecutarse. */}
     <script is:inline>
+      document.documentElement.classList.add('js');
       let t, fs;
       try {
         t = localStorage.getItem('theme');
@@ -44,10 +50,22 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
         document.documentElement.style.setProperty('--verse-font-scale', String(fs));
       }
     </script>
+    {/* Color litúrgico, también antes del primer pintado. */}
+    <script is:inline set:html={`{
+      const color = ${colorLiturgico.toString()};
+      try {
+        if (localStorage.getItem('liturgicalColor') === '1') {
+          document.documentElement.dataset.color = color(new Date()).color;
+        }
+      } catch {
+        /* storage bloqueado: sin color litúrgico */
+      }
+    }`} />
   </head>
   <body>
-    <ThemeToggle />
-    <AuthWidget />
+    {!ownNav && <SiteNav />}
     <slot />
+    {/* Lo abre cualquier `data-open-picker`; el menú tiene uno en cada página. */}
+    <BookPickerModal books={books} />
   </body>
 </html>

@@ -1,0 +1,152 @@
+---
+/**
+ * Menú principal: barra superior en pantallas anchas y barra inferior fija en
+ * móvil (mismo HTML, solo cambia el CSS). Reemplaza a los controles flotantes.
+ *
+ * `plain`: sin fondo ni nombre del sitio, para la portada, que ya los tiene en
+ * su panel.
+ */
+import AuthWidget from './AuthWidget.astro';
+import ThemeToggle from './ThemeToggle.astro';
+
+interface Props {
+  plain?: boolean;
+}
+
+const { plain = false } = Astro.props;
+const path = Astro.url.pathname;
+const current =
+  path === '/' || path.startsWith('/liturgia')
+    ? 'hoy'
+    : path.startsWith('/mis-resaltados')
+      ? 'guardado'
+      : path.startsWith('/404')
+        ? ''
+        : 'biblia';
+---
+
+<header class:list={['site-nav', { 'site-nav--plain': plain }]}>
+  {!plain && <a class="brand" href="/">Biblia Straubinger</a>}
+  <nav class="items" aria-label="Principal">
+    <a class="nav-item" href="/" aria-current={current === 'hoy' ? 'true' : undefined}>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2" /><path d="M4 10h16M9 3v4M15 3v4" /></svg>
+      Hoy
+    </a>
+    <button type="button" class="nav-item" data-open-picker aria-haspopup="dialog" aria-current={current === 'biblia' ? 'true' : undefined}>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z" /><path d="M5 17a3 3 0 0 1 3-3h11" /></svg>
+      Biblia
+    </button>
+    <a class="nav-item" href="/mis-resaltados/" aria-current={current === 'guardado' ? 'true' : undefined}>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4h10v16l-5-4-5 4z" /></svg>
+      Guardado
+    </a>
+    <ThemeToggle />
+    <AuthWidget />
+  </nav>
+</header>
+
+<style>
+  .site-nav {
+    --item: var(--panel-text);
+    --item-current: var(--panel-strong);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.25rem 2rem;
+    padding: 0.75rem clamp(1.25rem, 5vw, 4rem);
+    font-family: var(--font-sans);
+    background: var(--panel);
+  }
+  .site-nav--plain {
+    --item: var(--text-secondary);
+    --item-current: var(--accent);
+    padding: 0;
+    background: none;
+  }
+
+  .brand {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.75rem;
+    font-family: var(--font-display);
+    font-size: 1.375rem;
+    font-weight: 600;
+    white-space: nowrap;
+    color: var(--panel-text);
+    text-decoration: none;
+  }
+
+  .items {
+    display: flex;
+    align-items: center;
+    gap: 0 1.5rem;
+  }
+
+  /* `:global`: ThemeToggle y AuthWidget son también elementos del menú. */
+  .items :global(.nav-item) {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    min-width: 3rem;
+    min-height: 3rem;
+    padding: 0;
+    font-family: inherit;
+    font-size: 0.9375rem;
+    line-height: 1.2;
+    color: var(--item);
+    text-decoration: none;
+    background: none;
+    border: 0;
+    cursor: pointer;
+  }
+  .items :global(.nav-item[aria-current]) {
+    font-weight: 600;
+    color: var(--item-current);
+  }
+  .items :global(.nav-item:hover) {
+    text-decoration: underline;
+    text-underline-offset: 0.3em;
+  }
+  .brand:focus-visible,
+  .items :global(.nav-item:focus-visible) {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+  .items :global(.nav-item > svg) {
+    flex: none;
+    width: 1.375rem;
+    height: 1.375rem;
+  }
+
+  /* El `body` reserva el hueco de esta barra (ver global.css). */
+  @media (max-width: 47.99rem) {
+    .site-nav {
+      --item: var(--text-secondary);
+      --item-current: var(--accent);
+      position: fixed;
+      inset: auto 0 0;
+      z-index: 50;
+      padding: 0.25rem 0.25rem calc(0.25rem + env(safe-area-inset-bottom));
+      background: var(--bg-raised);
+      border-top: 1px solid var(--border);
+    }
+    .brand {
+      display: none;
+    }
+    .items {
+      flex: 1;
+      gap: 0;
+    }
+    .items > :global(*) {
+      flex: 1 1 0;
+    }
+    .items :global(.nav-item) {
+      flex-direction: column;
+      gap: 0.2rem;
+      min-height: 3.25rem;
+      font-size: 0.75rem;
+    }
+  }
+</style>
