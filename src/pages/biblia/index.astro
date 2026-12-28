@@ -85,13 +85,32 @@ const groups = GROUPS.map(([title, last]) => {
 <script>
   // Marca el libro abierto; sin ancla, el primero, que es el que se ve al lado.
   const links = document.querySelectorAll<HTMLAnchorElement>('.book');
+  const nt = document.querySelector<HTMLInputElement>('[data-nt]')!;
+  const at = document.querySelector<HTMLInputElement>('[name="testamento"]:not([data-nt])')!;
+  // El testamento elegido va en la dirección: sobrevive a recargar y se puede compartir.
+  function showTestament(isNew: boolean) {
+    nt.checked = isNew;
+    at.checked = !isNew;
+    const url = new URL(location.href);
+    if (isNew) url.searchParams.set('testamento', 'nuevo');
+    else url.searchParams.delete('testamento');
+    if (url.href !== location.href) history.replaceState(history.state, '', url);
+  }
+  showTestament(new URLSearchParams(location.search).get('testamento') === 'nuevo');
+  for (const radio of [at, nt]) {
+    radio.addEventListener('change', () => showTestament(nt.checked));
+  }
   function mark() {
     const hash = location.hash;
-    const current = Array.from(links).find((a) => a.hash === hash) ?? links[0];
+    const open = Array.from(links).find((a) => a.hash === hash);
+    // Al volver a la lista (también con Atrás), que se vea la del libro abierto.
+    showTestament(open ? open.closest<HTMLElement>('.group')!.dataset.testament === 'NT' : nt.checked);
+    const current = open ?? links[0];
     links.forEach((a) => a.toggleAttribute('data-current', a === current));
     links.forEach((a) => (a === current ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current')));
   }
-  addEventListener('hashchange', mark);
+  // No `hashchange`: con Atrás no salta si además cambia `testamento`.
+  addEventListener('popstate', mark);
   mark();
 </script>
 
@@ -219,13 +238,15 @@ const groups = GROUPS.map(([title, last]) => {
     min-height: 3.25rem;
     padding: 0 1.125rem;
     font-weight: 600;
-    color: var(--bg);
+    color: var(--text);
     text-decoration: none;
-    background: var(--accent);
+    background: var(--bg);
+    border: 1px solid var(--border);
     border-radius: 12px;
   }
   .intro:hover {
-    text-decoration: underline;
+    color: var(--accent);
+    border-color: var(--accent);
   }
   .back {
     justify-self: start;
@@ -272,11 +293,10 @@ const groups = GROUPS.map(([title, last]) => {
       overflow-y: auto;
       padding: 1.625rem;
       background: var(--bg-raised);
-      border: 1px solid var(--border);
       border-radius: 18px;
     }
     .chapters {
-      scroll-margin-top: calc(8.875rem + 1px); /* `top` + relleno y borde del panel */
+      scroll-margin-top: 8.875rem; /* `top` + relleno del panel */
     }
     .detail:not(:has(:target)) .chapters:first-child {
       display: grid;

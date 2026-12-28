@@ -14,7 +14,7 @@
  *   - Delega el click en el contenedor de versículos: si el versículo ya está en
  *     un resaltado (`data-highlight-id`) abre el picker en modo "editar" para
  *     ESE rango completo; si no, crea uno nuevo de un solo versículo. Sin sesión
- *     lanza el login de Google. Ignora clicks en notas al pie y letra capitular.
+ *     el diálogo ofrece iniciarla. Ignora clicks en notas al pie y letra capitular.
  *   - Hace insert/update/delete optimista contra Supabase, revirtiendo si falla.
  *     La creación de rangos de varios versículos por selección de texto llega en
  *     el Paso 9b; aquí el tap simple crea siempre `verse_start === verse_end`.
@@ -24,17 +24,24 @@
  */
 ---
 
-<dialog id="highlight-picker" class="hp" aria-label="Resaltar versículo">
+<dialog id="highlight-picker" class="hp" aria-label="Guardar versículo">
   <div class="hp-shell">
     <header class="hp-header">
       <h2 class="hp-title" data-hp-title></h2>
-      <button type="button" class="hp-close" data-hp-close aria-label="Cerrar">✕</button>
+      <button type="button" class="hp-close" data-hp-close aria-label="Cerrar">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
+      </button>
     </header>
 
     <p class="hp-error" data-hp-error hidden></p>
 
     <div class="hp-body">
-      <button type="button" class="hp-remove" data-hp-remove hidden>Quitar resaltado</button>
+      <div class="hp-signin" data-hp-signin hidden>
+        <p>Inicia sesión para guardar versículos y verlos en todos tus dispositivos.</p>
+        <button type="button" class="btn btn--main" data-hp-signin-btn>Iniciar sesión con Google</button>
+      </div>
+
+      <button type="button" class="hp-remove" data-hp-remove hidden>Quitar de guardados</button>
 
       <div class="hp-options" data-hp-options>
         {/* "Sin colección" + colecciones del usuario, inyectadas por JS. */}
@@ -50,7 +57,7 @@
           autocomplete="off"
           maxlength="80"
         />
-        <button type="submit" class="hp-create-btn">Crear</button>
+        <button type="submit" class="pill pill--main">Crear</button>
       </form>
     </div>
   </div>
@@ -83,6 +90,7 @@
     const titleEl = dialog.querySelector<HTMLElement>('[data-hp-title]')!;
     const errorEl = dialog.querySelector<HTMLElement>('[data-hp-error]')!;
     const removeBtn = dialog.querySelector<HTMLButtonElement>('[data-hp-remove]')!;
+    const signinEl = dialog.querySelector<HTMLElement>('[data-hp-signin]')!;
     const optionsEl = dialog.querySelector<HTMLElement>('[data-hp-options]')!;
     const createForm = dialog.querySelector<HTMLFormElement>('[data-hp-create]')!;
     const nameInput = dialog.querySelector<HTMLInputElement>('[data-hp-name]')!;
@@ -188,6 +196,8 @@
     async function open(title: string, existing: Highlight | null, errorMsg?: string) {
       titleEl.textContent = title;
       removeBtn.hidden = !existing;
+      signinEl.hidden = !!userId;
+      optionsEl.hidden = createForm.hidden = !userId;
 
       if (errorMsg) {
         errorEl.textContent = errorMsg;
@@ -206,6 +216,7 @@
       if (!dialog!.open) dialog!.showModal();
 
       const current = ++openCount;
+      if (!userId) return;
       let collections: Awaited<ReturnType<typeof getCollections>> = [];
       try {
         collections = await getCollections();
@@ -354,11 +365,7 @@
       const n = Number(verse.id.replace('verse-', ''));
       if (!Number.isFinite(n)) return;
 
-      if (userId === undefined) return; // no mandar al login a quien quizá ya entró
-      if (!userId) {
-        void signInWithGoogle(); // sin sesión: el login vuelve a esta página
-        return;
-      }
+      if (userId === undefined) return; // no pedir la sesión a quien quizá ya entró
 
       // Ya resaltado: editar el resaltado COMPLETO al que pertenece el versículo.
       const hid = verse.dataset.highlightId;
@@ -390,6 +397,9 @@
       void assign(collectionId, target);
     });
 
+    signinEl
+      .querySelector('[data-hp-signin-btn]')!
+      .addEventListener('click', () => void signInWithGoogle()); // vuelve a esta página
     removeBtn.addEventListener('click', () => void removeHighlight());
 
     // Botón X de la cabecera (mismo cierre que backdrop/Escape).
@@ -429,10 +439,11 @@
 
     // Apertura en modo rango desde `RangeSelectionToolbar` (isla aparte): se
     // comunica por CustomEvent en `document` en vez de un global en `window`.
-    // La toolbar solo dispara con sesión iniciada; el rango ya viene calculado.
+    // El rango ya viene calculado.
     document.addEventListener('highlightpicker:open-range', (event) => {
       const detail = (event as CustomEvent<{ verseStart: number; verseEnd: number }>).detail;
-      if (!detail || !userId) return;
+      if (!detail || userId === undefined) return;
+      event.preventDefault(); // aceptado: la barra ya puede quitar la selección
       void openCreateRange(detail.verseStart, detail.verseEnd);
     });
 
@@ -549,7 +560,7 @@
     width: 2.75rem;
     height: 2.75rem;
     flex: none;
-    font-size: 1rem;
+    padding: 0;
     color: var(--text-secondary);
     background: transparent;
     border: 0;
@@ -559,6 +570,11 @@
   }
   .hp-close:hover {
     color: var(--accent);
+  }
+
+  .hp-close svg {
+    width: 1.375rem;
+    height: 1.375rem;
   }
 
   /* ---------- Cuerpo ---------- */
@@ -579,6 +595,20 @@
     overflow-y: auto;
   }
 
+  .hp-body [hidden] {
+    display: none;
+  }
+  .hp-signin {
+    display: grid;
+    gap: 1.25rem;
+  }
+  .hp-signin p {
+    margin: 0;
+    font-family: var(--font-body);
+    font-size: 1.25rem;
+    line-height: 1.45;
+  }
+
   .hp-remove {
     order: 1;
     min-height: 2.75rem;
@@ -590,9 +620,6 @@
     background: transparent;
     border: 0;
     cursor: pointer;
-  }
-  .hp-remove[hidden] {
-    display: none;
   }
 
   .hp-options {
@@ -669,25 +696,8 @@
   .hp-name::placeholder {
     color: var(--text-secondary);
   }
-  .hp-create-btn {
-    flex: none;
-    padding: 0 1.25rem;
-    font-family: var(--font-sans);
-    font-size: 0.9375rem;
-    font-weight: 600;
-    color: var(--bg);
-    background: var(--accent);
-    border: 0;
-    border-radius: 1.5rem;
-    cursor: pointer;
-  }
-  .hp-create-btn:hover {
-    text-decoration: underline;
-  }
-
   .hp-close:focus-visible,
-  .hp-remove:focus-visible,
-  .hp-create-btn:focus-visible {
+  .hp-remove:focus-visible {
     outline: 2px solid var(--accent);
     outline-offset: 2px;
   }

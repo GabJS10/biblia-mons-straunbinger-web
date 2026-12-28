@@ -1,29 +1,36 @@
 {
-  "version": 1,
   "skills": {
     "astro": {
-      "source": "astrolicious/agent-skills",
-      "sourceType": "github",
+      "computedHash": "125dee2aaf517f986de72356842011af0b1641a13bf8c71f226dee2e41c38fe6",
       "skillPath": "skills/astro/SKILL.md",
-      "computedHash": "ebefe26b231d32379c14e41a46c2de7b4b0184543bedab7febdabe4fb21fba4e"
+      "source": "astrolicious/agent-skills",
+      "sourceType": "github"
+    },
+    "deslop-ui": {
+      "commit": "0215c2b578d84263fdcf993e3200d635beeb04e6",
+      "computedHash": "6553325893c3019e49206d2d343ff8c6398cae132b87bef7fc6e7b3dc0a76583",
+      "skillPath": "skills/deslop-ui/SKILL.md",
+      "source": "gwevans/skills",
+      "sourceType": "github"
     },
     "frontend-design": {
-      "source": "anthropics/skills",
-      "sourceType": "github",
+      "computedHash": "e1481fcd7484d1bc55f2ca7170b788d7357821f5595d27e7132ec7df6841b0cf",
       "skillPath": "skills/frontend-design/SKILL.md",
-      "computedHash": "4eabc66183767153e404b39d1b839b1c37f2d82d86f0a0d7e880a579d8d62336"
+      "source": "anthropics/skills",
+      "sourceType": "github"
     },
     "supabase": {
-      "source": "supabase/agent-skills",
-      "sourceType": "github",
+      "computedHash": "6c585d307b020d6b9f06c61002eabd7dcb78c88171f8ed0717c4311595cf0461",
       "skillPath": "skills/supabase/SKILL.md",
-      "computedHash": "886743d08edece523e48b5c6c737afa29029503bdd3b28a722795712cedfcd91"
+      "source": "supabase/agent-skills",
+      "sourceType": "github"
     },
     "supabase-postgres-best-practices": {
-      "source": "supabase/agent-skills",
-      "sourceType": "github",
+      "computedHash": "3eb972c2d7c818e544e35cc33ea8d7147d4d78ae08142ef40037b0fbac7a2505",
       "skillPath": "skills/supabase-postgres-best-practices/SKILL.md",
-      "computedHash": "e14e276241805c97dbcfe40dcbea1a3035269cc7293cac4b1832dda41a835e60"
+      "source": "supabase/agent-skills",
+      "sourceType": "github"
     }
-  }
+  },
+  "version": 2
 }

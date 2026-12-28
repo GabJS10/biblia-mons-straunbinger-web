@@ -32,7 +32,17 @@ const names = Object.fromEntries((await getBookCatalog()).map((b) => [b.slug, b.
         <h2>Lecturas de hoy</h2>
         <p class="status" role="status" data-status></p>
         <noscript><p class="status">Activa JavaScript para ver las lecturas del día.</p></noscript>
-        <div class="cards" data-cards data-names={JSON.stringify(names)}></div>
+        <div class="cards" data-cards data-names={JSON.stringify(names)}>
+          {/* Hueco de las lecturas mientras llegan: mismas tarjetas, sin texto. */}
+          {
+            ['Evangelio', 'Primera lectura', 'Salmo'].map((label, i) => (
+              <div class:list={['card', 'card--loading', { 'card--main': i === 0 }]} aria-hidden="true">
+                <span class="card-head"><span class="card-label">{label}</span></span>
+                <span class="card-text">&nbsp;<br />&nbsp;<br />&nbsp;</span>
+              </div>
+            ))
+          }
+        </div>
         <div class="actions">
           <a class="btn btn--main" href="/liturgia/">Leer las lecturas de hoy</a>
           <a class="btn" data-continue href="/prologo/">Empezar por el prólogo</a>
@@ -42,11 +52,7 @@ const names = Object.fromEntries((await getBookCatalog()).map((b) => [b.slug, b.
         <p>
           La Santa Biblia traducida y comentada por Mons. Juan Straubinger, con sus notas originales.
         </p>
-        <p>
-          <a href="/prologo/">Prólogo</a> ·
-          Citas del día: <a href="https://evangelizo.org" target="_blank" rel="noopener noreferrer">Evangelizo.org</a> ·
-          Creado por <a href="https://www.linkedin.com/in/gabriel-ballesteros-3114b916a/" target="_blank" rel="noopener noreferrer">Gabriel Ballesteros</a>
-        </p>
+        <p><a href="/prologo/">Leer el prólogo</a></p>
       </footer>
     </div>
   </div>
@@ -118,6 +124,7 @@ const names = Object.fromEntries((await getBookCatalog()).map((b) => [b.slug, b.
   }
 
   const status = find('status');
+  status.classList.add('status--loading');
   status.textContent = 'Cargando lecturas…';
   getDayTitle(iso)
     .then((title) => (find('day-title').textContent = title))
@@ -125,7 +132,8 @@ const names = Object.fromEntries((await getBookCatalog()).map((b) => [b.slug, b.
   Promise.allSettled(READINGS.map(([code, label], i) => card(code, label, `l${i + 1}`))).then((results) => {
     const cards = results.map((r) => (r.status === 'fulfilled' ? r.value : null));
     // El evangelio, que es la última lectura, encabeza la portada.
-    find('cards').append(...[cards.at(-1), ...cards.slice(0, -1)].filter((c) => c != null));
+    find('cards').replaceChildren(...[cards.at(-1), ...cards.slice(0, -1)].filter((c) => c != null));
+    status.classList.remove('status--loading');
     status.textContent = results.some((r) => r.status === 'rejected')
       ? 'No se pudo obtener alguna lectura. Inténtalo de nuevo en unos minutos.'
       : '';
@@ -210,6 +218,17 @@ const names = Object.fromEntries((await getBookCatalog()).map((b) => [b.slug, b.
     color: var(--text-secondary);
   }
   .status:empty {
+    display: none;
+  }
+  /* Solo para lectores de pantalla: a la vista ya están las tarjetas vacías. */
+  .status:global(.status--loading) {
+    position: absolute;
+    clip-path: inset(50%);
+  }
+  .card--loading .card-text {
+    visibility: hidden; /* el recorte por líneas pinta "…" */
+  }
+  :global(html:not(.js)) .card--loading {
     display: none;
   }
   .cards {

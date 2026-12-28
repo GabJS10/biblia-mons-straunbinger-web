@@ -1,6 +1,6 @@
 ---
 /**
- * Botón flotante "Resaltar" para crear un resaltado de RANGO por selección de
+ * Botón flotante "Guardar" para crear un resaltado de RANGO por selección de
  * texto nativa (Paso 9b). Isla vanilla TypeScript, una sola instancia por página
  * de capítulo (junto a `HighlightPicker`). Arranca oculto.
  *
@@ -10,9 +10,9 @@
  *     qué `.verse` toca (`range.intersectsNode`) y deriva `verseStart`/`verseEnd`
  *     (mín/máx de los números `id="verse-N"`). Posiciona el botón sobre la
  *     selección (`getBoundingClientRect`, `position: fixed`).
- *   - Al hacer click: sin sesión lanza el login de Google; con sesión abre el
- *     picker en modo rango (CustomEvent `highlightpicker:open-range`), colapsa la
- *     selección nativa y oculta el botón.
+ *   - Al hacer click abre el picker en modo rango (CustomEvent
+ *     `highlightpicker:open-range`), colapsa la selección nativa y oculta el
+ *     botón. Sin sesión, es el picker quien ofrece iniciarla.
  *   - Se oculta al colapsar la selección, con Escape, y al hacer scroll/resize
  *     (para no quedar flotando en una posición obsoleta).
  *
@@ -21,18 +21,15 @@
  */
 ---
 
-<button type="button" class="range-highlight-btn" data-range-btn hidden aria-label="Resaltar la selección">
+<button type="button" class="range-highlight-btn" data-range-btn hidden aria-label="Guardar la selección">
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
     <path d="M4 20h16" />
     <path d="M6 15.5 15.5 6l2.5 2.5L8.5 18l-3 .5.5-3z" />
   </svg>
-  <span>Resaltar</span>
+  <span>Guardar</span>
 </button>
 
 <script>
-  import { signInWithGoogle } from '../lib/supabase';
-  import { subscribeUser } from '../lib/authState';
-
   const btn = document.querySelector<HTMLButtonElement>('[data-range-btn]');
   const chapter = document.querySelector<HTMLElement>('.chapter');
 
@@ -42,7 +39,6 @@
     // NO es cuerpo de lectura resaltable, así que se excluye del rango válido.
     const footnotes = chapter.querySelector<HTMLElement>('.footnotes');
 
-    let userId: string | null | undefined; // `undefined`: aún no se sabe
     // Rango calculado en el momento de la selección; se conserva para el click
     // aunque la selección se pierda al enfocar el botón.
     let pending: { verseStart: number; verseEnd: number } | null = null;
@@ -141,23 +137,15 @@
     btn.addEventListener('mousedown', (event) => event.preventDefault());
 
     btn.addEventListener('click', () => {
-      if (userId === undefined) return;
-      if (!userId) {
-        void signInWithGoogle(); // sin sesión: mismo login que el resto
-        return;
-      }
       if (!pending) return;
-      document.dispatchEvent(
-        new CustomEvent('highlightpicker:open-range', { detail: pending }),
+      // El picker cancela el evento al aceptarlo. Si aún no sabe si hay sesión, la
+      // selección y el botón se quedan para volver a intentarlo.
+      const ignored = document.dispatchEvent(
+        new CustomEvent('highlightpicker:open-range', { detail: pending, cancelable: true }),
       );
+      if (ignored) return;
       window.getSelection()?.removeAllRanges();
       hide();
-    });
-
-    // ---------- Sesión ----------
-    // Estado de sesión compartido (una sola suscripción entre islas).
-    subscribeUser((uid) => {
-      userId = uid;
     });
   }
 </script>

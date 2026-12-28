@@ -43,7 +43,7 @@ const start = resumen(chapter.verses.map((v) => v.text).join(' '), 112 - name.le
 >
   <div class="reader">
     <div class="reader-column">
-      <ReaderHeader eyebrow={book.book} title={`Capítulo ${chapterId}`} />
+      <ReaderHeader title={name} bookSlug={slug} />
 
       <main class="reader-body">
         <ChapterReader book={book} chapter={chapter} bookSlug={slug} chapterId={chapterId} />

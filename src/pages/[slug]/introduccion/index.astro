@@ -33,7 +33,7 @@ const { prev, next } = await getAdjacent(Astro.url.pathname);
   description={`${entry.data.title}, de Mons. Juan Straubinger. ${resumen(plainMarkdown(entry.body ?? ''), 130 - entry.data.title.length)}`}
 >
   <div class="reader">
-    <ReaderHeader eyebrow="Introducción" title={entry.data.title} />
+    <ReaderHeader title={entry.data.title} bookSlug={entry.data.book} />
 
     <main class="reader-body prose">
       <Content />

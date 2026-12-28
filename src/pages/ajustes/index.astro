@@ -40,16 +40,19 @@ const COLORS = [
     <section>
       <h2>Color</h2>
       <LiturgicalColorSwitch />
-      <ul class="legend">
-        {
-          COLORS.map(([id, name, when]) => (
-            <li>
-              <span class="swatch" data-theme="light" data-color={id} data-swatch aria-hidden="true" />
-              <span><strong>{name}:</strong> {when}</span>
-            </li>
-          ))
-        }
-      </ul>
+      <details>
+        <summary>Ver el color de cada tiempo</summary>
+        <ul class="legend">
+          {
+            COLORS.map(([id, name, when]) => (
+              <li>
+                <span class="swatch" data-theme="light" data-color={id} data-swatch aria-hidden="true" />
+                <span><strong>{name}:</strong> {when}</span>
+              </li>
+            ))
+          }
+        </ul>
+      </details>
     </section>
 
     <section>
@@ -131,7 +134,7 @@ const COLORS = [
       showAccount(`Has entrado como ${session.user.email}.`, true);
     } else {
       clearCollectionsCache();
-      showAccount('Inicia sesión para resaltar versículos y verlos en todos tus dispositivos.', false);
+      showAccount('Inicia sesión para guardar versículos y verlos en todos tus dispositivos.', false);
     }
   });
   setTimeout(() => {
@@ -198,10 +201,18 @@ const COLORS = [
     color: var(--accent);
   }
 
+  summary {
+    min-height: 2.75rem;
+    font-size: 0.9375rem;
+    font-weight: 600;
+    line-height: 2.75rem;
+    color: var(--accent);
+    cursor: pointer;
+  }
   .legend {
     display: grid;
     gap: 0.6rem;
-    margin: 0;
+    margin: 0.5rem 0 0;
     padding: 0;
     font-size: 0.9375rem;
     line-height: 1.35;
@@ -262,6 +273,7 @@ const COLORS = [
     color: var(--text-secondary);
   }
   .theme:focus-visible,
+  summary:focus-visible,
   .line:focus-visible {
     outline: 2px solid var(--accent);
     outline-offset: 3px;

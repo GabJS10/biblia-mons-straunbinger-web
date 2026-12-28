@@ -24,17 +24,17 @@ const names = Object.fromEntries((await getBookCatalog()).map((b) => [b.slug, b.
       <WeekStrip />
       <a class="today-link" href="/liturgia/" data-today hidden>Volver a hoy</a>
       <nav class="index" aria-label="Lecturas" data-index></nav>
-      <p class="credit">
-        Citas del día: <a href="https://evangelizo.org" target="_blank" rel="noopener noreferrer">Evangelizo.org</a>.
-        Texto y notas: Mons. Juan Straubinger.
-      </p>
     </header>
 
-    <main>
+    <main data-main>
       <p class="status" role="status" data-status></p>
       <button type="button" class="pill" data-retry hidden>Reintentar</button>
       <noscript><p class="status">Activa JavaScript para ver las lecturas del día.</p></noscript>
       <div class="readings" data-readings></div>
+      <p class="credit">
+        Citas del día: <a href="https://evangelizo.org" target="_blank" rel="noopener noreferrer">Evangelizo.org</a>.
+        Texto y notas: Mons. Juan Straubinger.
+      </p>
     </main>
   </div>
 </Layout>
@@ -88,17 +88,25 @@ const names = Object.fromEntries((await getBookCatalog()).map((b) => [b.slug, b.
       );
     }
 
-    const text = el('p', 'reading-text');
+    const chapterIds = [...new Set(segments.map((s) => s.chapter))];
+    const several = chapterIds.length > 1;
+    const text = el('div', '');
     const notes = el('details', 'notes');
     let noteCount = 0;
     try {
-      const ids = [...new Set(segments.map((s) => s.chapter))];
       const chapters = new Map(
-        await Promise.all(ids.map(async (c) => [c, await getVerses(slug, c)] as const)),
+        await Promise.all(chapterIds.map(async (c) => [c, await getVerses(slug, c)] as const)),
       );
       // "2-3ab.3cd-4" repite el versículo 3, que aquí se muestra entero una vez.
       const shown = new Set<Verse>();
+      let paragraph!: HTMLElement;
+      let previous = '';
       for (const segment of segments) {
+        if (segment.chapter !== previous) {
+          if (several) text.append(el('h3', 'reading-chapter', `Capítulo ${segment.chapter}`));
+          text.append((paragraph = el('p', 'reading-text')));
+          previous = segment.chapter;
+        }
         for (const verse of selectVerses(chapters.get(segment.chapter)!, segment)) {
           if (shown.has(verse)) continue;
           shown.add(verse);
@@ -107,10 +115,10 @@ const names = Object.fromEntries((await getBookCatalog()).map((b) => [b.slug, b.
           for (const note of verse.notes ?? []) {
             noteCount++;
             const item = el('p', 'note');
-            item.append(el('strong', 'note-num', String(verse.number)), ` ${note}`);
+            item.append(el('strong', 'note-num', several ? `${segment.chapter},${verse.number}` : String(verse.number)), ` ${note}`);
             notes.append(item);
           }
-          text.append(span, ' ');
+          paragraph.append(span, ' ');
         }
       }
     } catch {
@@ -118,13 +126,14 @@ const names = Object.fromEntries((await getBookCatalog()).map((b) => [b.slug, b.
     }
 
     section.append(text);
-    const chapterIds = [...new Set(segments.map((s) => s.chapter))];
+    const links = el('div', 'reading-links');
+    head.append(links);
     for (const chapter of chapterIds) {
       const first = segments.find((s) => s.chapter === chapter)!.from;
-      const link = el('a', 'reading-link', chapterIds.length > 1 ? `Ver capítulo ${chapter}` : 'Ver capítulo');
+      const link = el('a', 'reading-link', several ? `Ver capítulo ${chapter}` : 'Ver capítulo');
       link.href = `/${slug}/${chapter}/${wholeChapter ? '' : `#verse-${first}`}`;
       link.setAttribute('aria-label', `Ver capítulo: ${names[slug]} ${chapter}`);
-      head.append(link);
+      links.append(link);
     }
     if (noteCount) {
       notes.prepend(el('summary', '', `Notas de Mons. Straubinger (${noteCount})`));
@@ -148,6 +157,7 @@ const names = Object.fromEntries((await getBookCatalog()).map((b) => [b.slug, b.
       return;
     }
     status.textContent = 'Cargando lecturas…';
+    find('main').ariaBusy = 'true'; // reserva el alto: que los créditos no salten
     const iso = toISO(date);
     // El título es prescindible: no se espera por él.
     getDayTitle(iso)
@@ -166,6 +176,7 @@ const names = Object.fromEntries((await getBookCatalog()).map((b) => [b.slug, b.
         }
       }),
     );
+    find('main').ariaBusy = null;
     const shown = sections.filter((s) => s !== null);
     readings.replaceChildren(...shown);
     find('index').replaceChildren(
@@ -229,12 +240,18 @@ const names = Object.fromEntries((await getBookCatalog()).map((b) => [b.slug, b.
   .index {
     display: none;
   }
+  .day {
+    margin-bottom: 1.75rem;
+  }
   .credit {
-    margin: 1rem 0 1.75rem;
+    margin: 3rem 0 0;
     font-size: 0.875rem;
     color: var(--text-secondary);
   }
 
+  main[aria-busy] {
+    min-height: 100vh;
+  }
   .status,
   .readings :global(.notice) {
     margin: 0 0 1rem;
@@ -285,6 +302,18 @@ const names = Object.fromEntries((await getBookCatalog()).map((b) => [b.slug, b.
   }
   .readings :global(.reading-verses) {
     display: inline-block; /* salta entera de línea y solo se parte si no cabe */
+  }
+  .readings :global(.reading-links) {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 1.25rem;
+  }
+  .readings :global(.reading-chapter) {
+    margin: 1.5rem 0 0.5rem;
+    font-family: var(--font-display);
+    font-size: 1.25rem;
+    font-weight: 600;
+    line-height: 1.35;
   }
   .readings :global(.reading-link) {
     display: inline-flex;

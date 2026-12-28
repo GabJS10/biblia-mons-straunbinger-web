@@ -1,27 +1,27 @@
 ---
 /**
- * Cabecera de las páginas del lector: título, tamaño de texto y "Elegir libro".
+ * Cabecera de las páginas del lector: título, tamaño de texto y enlace al índice
+ * (con `bookSlug`, a los capítulos de ese libro).
  * El menú general está en `SiteNav` y anterior/siguiente en `ChapterNav`.
  */
 import FontSizeControl from './FontSizeControl.astro';
 
 interface Props {
-  eyebrow: string;
   title: string;
+  bookSlug?: string;
 }
 
-const { eyebrow, title } = Astro.props;
+const { title, bookSlug } = Astro.props;
 ---
 
 <header class="reader-header">
   <div class="reader-topline">
-    <div class="reader-heading">
-      <p class="reader-eyebrow">{eyebrow}</p>
-      <h1 class="page-title">{title}</h1>
-    </div>
+    <h1 class="page-title">{title}</h1>
     <div class="reader-actions">
       <FontSizeControl />
-      <a class="btn-picker" href="/biblia/">Elegir libro</a>
+      <a class="pill" href={bookSlug ? `/biblia/#${bookSlug}` : '/biblia/'}>
+        {bookSlug ? 'Elegir capítulo' : 'Elegir libro'}
+      </a>
     </div>
   </div>
 </header>
@@ -45,36 +45,7 @@ const { eyebrow, title } = Astro.props;
     flex-wrap: wrap;
     gap: 0.625rem;
   }
-  .reader-heading {
+  .page-title {
     min-width: 0;
-  }
-
-  .reader-eyebrow {
-    margin: 0 0 0.25rem;
-    font-family: var(--font-sans);
-    font-size: 1rem;
-    font-weight: 600;
-    color: var(--text-secondary);
-  }
-  .btn-picker {
-    display: inline-flex;
-    align-items: center;
-    min-height: 2.875rem;
-    padding: 0 1.25rem;
-    font-family: var(--font-sans);
-    font-size: 0.9375rem;
-    font-weight: 600;
-    color: var(--accent);
-    text-decoration: none;
-    border: 1px solid var(--accent);
-    border-radius: 1.5rem;
-  }
-  .btn-picker:hover {
-    color: var(--bg);
-    background: var(--accent);
-  }
-  .btn-picker:focus-visible {
-    outline: 2px solid var(--accent);
-    outline-offset: 2px;
   }
 </style>
