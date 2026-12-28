@@ -443,6 +443,7 @@
     document.addEventListener('highlightpicker:open-range', (event) => {
       const detail = (event as CustomEvent<{ verseStart: number; verseEnd: number }>).detail;
       if (!detail || userId === undefined) return;
+      event.preventDefault(); // aceptado: la barra ya puede quitar la selección
       void openCreateRange(detail.verseStart, detail.verseEnd);
     });
 

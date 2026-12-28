@@ -138,9 +138,12 @@
 
     btn.addEventListener('click', () => {
       if (!pending) return;
-      document.dispatchEvent(
-        new CustomEvent('highlightpicker:open-range', { detail: pending }),
+      // El picker cancela el evento al aceptarlo. Si aún no sabe si hay sesión, la
+      // selección y el botón se quedan para volver a intentarlo.
+      const ignored = document.dispatchEvent(
+        new CustomEvent('highlightpicker:open-range', { detail: pending, cancelable: true }),
       );
+      if (ignored) return;
       window.getSelection()?.removeAllRanges();
       hide();
     });

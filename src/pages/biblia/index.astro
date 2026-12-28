@@ -87,30 +87,30 @@ const groups = GROUPS.map(([title, last]) => {
   const links = document.querySelectorAll<HTMLAnchorElement>('.book');
   const nt = document.querySelector<HTMLInputElement>('[data-nt]')!;
   const at = document.querySelector<HTMLInputElement>('[name="testamento"]:not([data-nt])')!;
+  // El testamento elegido va en la dirección: sobrevive a recargar y se puede compartir.
   function showTestament(isNew: boolean) {
     nt.checked = isNew;
     at.checked = !isNew;
+    const url = new URL(location.href);
+    if (isNew) url.searchParams.set('testamento', 'nuevo');
+    else url.searchParams.delete('testamento');
+    if (url.href !== location.href) history.replaceState(history.state, '', url);
   }
-  // El testamento elegido va en la dirección: sobrevive a recargar y se puede compartir.
   showTestament(new URLSearchParams(location.search).get('testamento') === 'nuevo');
   for (const radio of [at, nt]) {
-    radio.addEventListener('change', () => {
-      const url = new URL(location.href);
-      if (nt.checked) url.searchParams.set('testamento', 'nuevo');
-      else url.searchParams.delete('testamento');
-      history.replaceState(history.state, '', url);
-    });
+    radio.addEventListener('change', () => showTestament(nt.checked));
   }
   function mark() {
     const hash = location.hash;
     const open = Array.from(links).find((a) => a.hash === hash);
-    // Al volver a la lista, que se vea la del libro abierto.
-    if (open) showTestament(open.closest<HTMLElement>('.group')!.dataset.testament === 'NT');
+    // Al volver a la lista (también con Atrás), que se vea la del libro abierto.
+    showTestament(open ? open.closest<HTMLElement>('.group')!.dataset.testament === 'NT' : nt.checked);
     const current = open ?? links[0];
     links.forEach((a) => a.toggleAttribute('data-current', a === current));
     links.forEach((a) => (a === current ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current')));
   }
-  addEventListener('hashchange', mark);
+  // No `hashchange`: con Atrás no salta si además cambia `testamento`.
+  addEventListener('popstate', mark);
   mark();
 </script>
 
