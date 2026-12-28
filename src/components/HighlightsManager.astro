@@ -19,27 +19,30 @@ const { bookNames } = Astro.props;
   <div class="hm-signedout" data-hm-signedout hidden>
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4h10v16l-5-4-5 4z" /></svg>
     <h2>Guarda los versículos que quieras recordar</h2>
-    <p>Inicia sesión para ver y organizar los versículos que has resaltado.</p>
+    <p>Inicia sesión para verlos en todos tus dispositivos y organizarlos en colecciones.</p>
     <button type="button" class="btn btn--main" data-hm-signin>Iniciar sesión con Google</button>
   </div>
 
   {/* Cargando */}
-  <p class="hm-loading" data-hm-loading>Cargando tus resaltados…</p>
+  <p class="hm-loading" data-hm-loading>Cargando tus versículos guardados…</p>
 
   {/* Error de carga */}
   <p class="hm-loaderror" data-hm-error hidden>
-    No se pudieron cargar tus resaltados. Revisa tu conexión y recarga la página.
+    No se pudieron cargar tus versículos guardados. Revisa tu conexión y recarga la página.
   </p>
 
   {/* Con sesión */}
   <div class="hm-content" data-hm-content hidden>
     <aside class="hm-side">
       <div class="hm-filters" role="group" aria-label="Colecciones" data-hm-filters></div>
-      <form class="hm-create" data-hm-create>
-        <label for="hm-newname">Nueva colección</label>
-        <input id="hm-newname" type="text" class="hm-input" data-hm-newname placeholder="Nombre" autocomplete="off" maxlength="80" />
-        <button type="submit" class="pill pill--main">Crear</button>
-      </form>
+      <details class="hm-new" data-hm-new>
+        <summary class="pill">Nueva colección</summary>
+        <form class="hm-create" data-hm-create>
+          <label for="hm-newname">Nombre</label>
+          <input id="hm-newname" type="text" class="hm-input" data-hm-newname autocomplete="off" maxlength="80" />
+          <button type="submit" class="pill pill--main">Crear</button>
+        </form>
+      </details>
     </aside>
 
     <div class="hm-main">
@@ -101,6 +104,9 @@ const { bookNames } = Astro.props;
     const createForm = root.querySelector<HTMLFormElement>('[data-hm-create]')!;
     const newNameInput = root.querySelector<HTMLInputElement>('[data-hm-newname]')!;
 
+    const newDetails = root.querySelector<HTMLDetailsElement>('[data-hm-new]')!;
+    newDetails.addEventListener('toggle', () => newDetails.open && newNameInput.focus());
+
     // Estado local.
     let userId: string | null | undefined; // `undefined`: aún no se sabe
     let collections: Collection[] = [];
@@ -123,9 +129,21 @@ const { bookNames } = Astro.props;
 
     // ---------- Render ----------
     const PAGE = 30; // hay quien tiene cientos: cada tarjeta pide su texto
-    let filter = 'all'; // 'all', 'none' (sin colección) o el id de una colección
-    let book = ''; // slug, o '' para todos
+    // Los filtros van en la dirección: sobreviven a recargar. `render` descarta
+    // los que ya no existan.
+    const params = new URLSearchParams(location.search);
+    let filter = params.get('coleccion') ?? 'all'; // 'all', 'none' (sin colección) o el id de una colección
+    let book = params.get('libro') ?? ''; // slug, o '' para todos
     let limit = PAGE;
+
+    function saveFilters() {
+      const url = new URL(location.href);
+      if (filter === 'all') url.searchParams.delete('coleccion');
+      else url.searchParams.set('coleccion', filter);
+      if (book) url.searchParams.set('libro', book);
+      else url.searchParams.delete('libro');
+      history.replaceState(history.state, '', url);
+    }
 
     // Los de colecciones que no están en la lista (creadas en otro dispositivo
     // entre las dos consultas) cuentan como sueltos: que ninguno quede sin mostrar.
@@ -174,6 +192,7 @@ const { bookNames } = Astro.props;
       // Libros en el orden de la Biblia, que es el de `bookNames`.
       const books = Object.keys(bookNames).filter((slug) => inCollection.some((h) => h.book_slug === slug));
       if (!books.includes(book)) book = '';
+      saveFilters();
       bookEl.replaceChildren(
         new Option('Todos los libros', ''),
         ...books.map((slug) => new Option(bookNames[slug], slug)),
@@ -187,7 +206,7 @@ const { bookNames } = Astro.props;
       emptyEl.hidden = items.length > 0;
       emptyEl.textContent = highlights.length
         ? 'Sin versículos todavía.'
-        : 'Aún no tienes versículos resaltados. Abre un capítulo en el lector y toca un versículo para resaltarlo.';
+        : 'Aún no tienes versículos guardados. Abre un capítulo y toca un versículo para guardarlo.';
     }
 
     bookEl.addEventListener('change', () => {
@@ -219,9 +238,6 @@ const { bookNames } = Astro.props;
       link.href = verseHref(h);
       link.textContent = reference(h);
 
-      const controls = document.createElement('div');
-      controls.className = 'hm-item-controls';
-      controls.append(moveSelect(h), shareMenu(h), removeButton(h));
 
       const text = document.createElement('p');
       text.className = 'hm-text';
@@ -229,25 +245,27 @@ const { bookNames } = Astro.props;
         .then((t) => (text.textContent = t))
         .catch(() => text.remove());
 
-      card.append(link, text, controls);
+      card.append(link, text, itemMenu(h));
       return card;
     }
 
-    const SHARE_ICON =
-      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V4M8 7l4-4 4 4M5 13v6h14v-6"/></svg>';
-
-    // "Compartir" despliega los dos formatos de imagen.
-    function shareMenu(h: Highlight): HTMLDetailsElement {
+    // Todo lo que se puede hacer con un versículo, plegado: hay hasta 30 por página.
+    function itemMenu(h: Highlight): HTMLDetailsElement {
       const details = document.createElement('details');
-      details.className = 'hm-share';
+      details.className = 'hm-menu';
       const summary = document.createElement('summary');
       summary.className = 'pill';
-      summary.innerHTML = `${SHARE_ICON}Compartir`;
-      details.append(
-        summary,
-        shareButton(h, 'square', 'Imagen cuadrada'),
-        shareButton(h, 'story', 'Imagen vertical'),
+      summary.textContent = 'Opciones';
+      summary.setAttribute('aria-label', `Opciones de ${reference(h)}`);
+      const options = document.createElement('div');
+      options.className = 'hm-options';
+      options.append(
+        moveSelect(h),
+        shareButton(h, 'square', 'Descargar imagen cuadrada'),
+        shareButton(h, 'story', 'Descargar imagen vertical'),
+        removeButton(h),
       );
+      details.append(summary, options);
       return details;
     }
 
@@ -260,7 +278,7 @@ const { bookNames } = Astro.props;
       btn.type = 'button';
       btn.className = 'pill';
       btn.textContent = label;
-      btn.setAttribute('aria-label', `Descargar ${label.toLowerCase()} de ${reference(h)}`);
+      btn.setAttribute('aria-label', `${label} de ${reference(h)}`);
 
       btn.addEventListener('click', async () => {
         btn.disabled = true;
@@ -306,7 +324,7 @@ const { bookNames } = Astro.props;
           console.error('No se pudo mover el resaltado', err);
           sel.value = prev ?? '';
           sel.disabled = false;
-          alert('No se pudo mover el resaltado. Revisa tu conexión.');
+          alert('No se pudo mover el versículo. Revisa tu conexión.');
         }
       });
       return sel;
@@ -317,9 +335,9 @@ const { bookNames } = Astro.props;
       btn.type = 'button';
       btn.className = 'pill';
       btn.textContent = 'Quitar';
-      btn.setAttribute('aria-label', `Quitar resaltado de ${reference(h)}`);
+      btn.setAttribute('aria-label', `Quitar ${reference(h)} de guardados`);
       btn.addEventListener('click', async () => {
-        if (!confirm(`¿Quitar el resaltado de ${reference(h)}?`)) return;
+        if (!confirm(`¿Quitar ${reference(h)} de guardados?`)) return;
         try {
           await deleteHighlight(h.id);
           highlights = highlights.filter((x) => x.id !== h.id);
@@ -327,7 +345,7 @@ const { bookNames } = Astro.props;
           titleEl.focus({ preventScroll: true });
         } catch (err) {
           console.error('No se pudo quitar el resaltado', err);
-          alert('No se pudo quitar el resaltado. Revisa tu conexión.');
+          alert('No se pudo quitar el versículo. Revisa tu conexión.');
         }
       });
       return btn;
@@ -417,6 +435,7 @@ const { bookNames } = Astro.props;
         const col = await createCollection(name, userId);
         collections.push(col);
         newNameInput.value = '';
+        newDetails.open = false;
         filter = col.id;
         render();
       } catch (err) {
@@ -555,6 +574,7 @@ const { bookNames } = Astro.props;
     border-color: var(--accent);
   }
   .hm-create {
+    margin-top: 0.75rem;
     display: grid;
     grid-template-columns: 1fr auto;
     gap: 0.5rem;
@@ -574,13 +594,6 @@ const { bookNames } = Astro.props;
     background: var(--bg);
     border: 1px solid var(--text-secondary);
     border-radius: 12px;
-  }
-  .hm-input::placeholder {
-    color: var(--text-secondary);
-  }
-  .pill--main {
-    color: var(--bg);
-    background: var(--accent);
   }
 
   /* ---------- Versículos ---------- */
@@ -651,19 +664,19 @@ const { bookNames } = Astro.props;
     font-size: 1.3125rem;
     line-height: 1.4;
   }
-  .hm-items :global(.hm-item-controls),
-  .hm-items :global(.hm-share[open]) {
+  .hm-items :global(.hm-options) {
+    margin-top: 0.75rem;
     display: flex;
     flex-wrap: wrap;
     gap: 0.5rem;
   }
-  .hm-items :global(summary) {
+  .hm :global(summary) {
     list-style: none;
   }
-  .hm-items :global(summary::-webkit-details-marker) {
+  .hm :global(summary::-webkit-details-marker) {
     display: none;
   }
-  .hm-items :global(.hm-share[open] > summary) {
+  .hm :global(details[open] > summary) {
     border-color: var(--accent);
   }
   /* Select real con aspecto de píldora; la flecha es un SVG de fondo con un gris

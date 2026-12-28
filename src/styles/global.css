@@ -124,6 +124,10 @@ a {
 .pill:hover {
   border-color: var(--accent);
 }
+.pill--main {
+  color: var(--bg);
+  background: var(--accent);
+}
 .pill svg {
   flex: none;
   width: 1.125rem;

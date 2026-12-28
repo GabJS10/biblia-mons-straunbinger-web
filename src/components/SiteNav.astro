@@ -32,7 +32,7 @@ const section =
       SECTIONS.map(({ name, href, icon }) => (
         <a class="nav-item" href={href} aria-current={name !== section ? undefined : path === href ? 'page' : 'true'}>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d={icon} /></svg>
-          {name}
+          <span data-name={name}>{name}</span>
         </a>
       ))
     }
@@ -91,6 +91,15 @@ const section =
   .nav-item[aria-current] {
     font-weight: 600;
     color: var(--item-current);
+  }
+  /* Reserva el ancho de la negrita: que al cambiar de sección no se mueva el resto. */
+  .nav-item > span::after {
+    content: attr(data-name);
+    display: block;
+    height: 0;
+    overflow: hidden;
+    font-weight: 600;
+    visibility: hidden;
   }
   .nav-item:hover {
     text-decoration: underline;

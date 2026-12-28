@@ -18,7 +18,7 @@ const title = prologue?.data.title ?? 'Prólogo';
 
 <Layout title={`${title} — Biblia Straubinger`}>
   <div class="reader">
-    <ReaderHeader eyebrow="Prólogo" title={title} />
+    <ReaderHeader title={title} />
 
     <main class="reader-body prose">
       {Content ? <Content /> : <p class="placeholder">Prólogo próximamente.</p>}

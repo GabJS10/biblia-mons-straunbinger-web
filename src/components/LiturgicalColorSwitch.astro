@@ -8,7 +8,7 @@
 <button type="button" class="lc-switch" role="switch" aria-checked="false" data-liturgical-switch>
   <span class="lc-text">
     <span class="lc-name">Color litúrgico</span>
-    <span class="lc-today" data-today>&nbsp;</span>
+    <span class="lc-today" data-today></span>
   </span>
   <span class="lc-track" aria-hidden="true"><span class="lc-thumb"></span></span>
 </button>
@@ -23,9 +23,7 @@
   function sync() {
     const on = root.dataset.color !== undefined;
     btn.setAttribute('aria-checked', String(on));
-    btn.querySelector('[data-today]')!.textContent = on
-      ? `Hoy, ${today.nombre}`
-      : 'Desactivado: siempre ocre';
+    btn.querySelector('[data-today]')!.textContent = on ? `Hoy, ${today.nombre}` : '';
   }
   btn.addEventListener('click', () => {
     const on = root.dataset.color === undefined;
